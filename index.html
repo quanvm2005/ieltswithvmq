@@ -64,7 +64,7 @@ button:disabled{opacity:.5;cursor:default;transform:none}
 .wordlist{border:1.5px dashed var(--line);border-radius:10px;padding:10px 14px;margin:0 0 10px;font-size:.95rem;white-space:pre-line}
 .q{display:grid;grid-template-columns:36px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
 .num{width:32px;height:30px;border-radius:9px;background:var(--tint);color:var(--accent);display:grid;place-items:center;font-weight:700;font-size:.9rem}
-.q.right .num{background:var(--ok);color:var(--sheet)}.q.wrong .num{background:var(--no);color:var(--sheet)}
+.q.nokey .num{background:var(--line);color:var(--ink)}.q.right .num{background:var(--ok);color:var(--sheet)}.q.wrong .num{background:var(--no);color:var(--sheet)}
 .q p{margin:0 0 6px}
 .q label.opt{display:flex;gap:8px;align-items:flex-start;padding:4px 0;cursor:pointer}
 input[type=text],input[type=email],input[type=password],select,textarea{font:inherit;color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:10px;padding:7px 11px;max-width:100%}
@@ -140,7 +140,7 @@ details summary{margin:-4px 0}details ul{margin:12px 0 0;padding-left:20px}detai
 .review .q p:first-child{margin-bottom:4px}
 mark.hl{color:#1b1f3b;border-radius:3px;padding:0 1px}mark.hl.yellow{background:#ffe066}mark.hl.green{background:#9ff0c4}mark.hl.pink{background:#ffbfdb}
 body.hl-on mark.hl{cursor:pointer}body.hl-on #app{cursor:text}
-.hltool{position:fixed;left:18px;bottom:18px;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;max-width:calc(100vw - 100px);background:var(--sheet);border:2px solid #ffd43b;border-radius:28px;padding:6px;box-shadow:0 8px 24px rgba(15,20,50,.18)}
+.hltool{position:fixed;left:200px;bottom:18px;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;max-width:calc(100vw - 100px);background:var(--sheet);border:2px solid #ffd43b;border-radius:28px;padding:6px;box-shadow:0 8px 24px rgba(15,20,50,.18)}
 body[data-page=home] .hltool{display:none}
 .hlmain{display:flex;align-items:center;gap:8px;border:0;background:#ffe066;color:#1b1f3b;font-size:1.02rem;font-weight:800;padding:11px 20px}.hlmain:hover{background:#ffd43b}.hlmain svg{width:20px;height:20px;display:block}
 .hltool.new .hlmain{animation:hlpulse 1.6s ease-out infinite}
@@ -212,8 +212,6 @@ body.locked nav,body.locked #signout,body[data-page=gate] .hltool,body[data-page
 .goldpill .coin svg{width:24px;height:24px;display:block}.goldpill b{min-width:1.6em;text-align:right}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .calm{display:flex;align-items:center;gap:8px;margin-top:6px;font-weight:600}.calm input{width:18px;height:18px}
-#dock{position:fixed;left:18px;bottom:18px;z-index:20;display:flex;align-items:flex-end;gap:10px;max-width:calc(100vw - 36px);flex-wrap:wrap-reverse}
-#dock .hltool{position:static;max-width:none}
 .dictbtn{display:flex;align-items:center;gap:8px;border:0;background:var(--ink);color:var(--sheet);font-size:1.02rem;font-weight:800;padding:13px 20px;box-shadow:0 8px 24px rgba(15,20,50,.18)}.dictbtn svg{width:20px;height:20px;display:block}
 .dictbtn:hover{outline:3px solid color-mix(in srgb,var(--ink) 30%,transparent)}.dictbtn[aria-expanded=true]{outline:3px solid var(--accent);outline-offset:2px}
 .dictpanel{position:fixed;left:18px;bottom:84px;z-index:21;width:min(400px,calc(100vw - 36px));max-height:min(70vh,560px);overflow:auto;background:var(--sheet);border:1.5px solid var(--line);border-radius:18px;padding:14px 16px 16px;box-shadow:0 18px 48px rgba(15,20,50,.25)}
@@ -224,7 +222,7 @@ body.locked nav,body.locked #signout,body[data-page=gate] .hltool,body[data-page
 .dlabel{display:block;font-size:.8rem;font-weight:700;color:var(--soft);margin-bottom:2px}.dvi{margin:10px 0 4px;font-weight:600}
 .dsenses{margin:8px 0;padding-left:22px}.dsenses li{margin-bottom:8px}.dsenses i{color:var(--soft)}.dex{display:block;font-family:'Source Serif 4',serif;font-style:italic;color:var(--soft)}
 .dcoll{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}.dcoll .dlabel{width:100%}.dcoll .chip{font-size:.9rem;padding:3px 11px;background:var(--tint);color:var(--ink);border:1px solid var(--line);border-radius:999px;display:inline-block}
-body.exam-on .dictbtn,body.exam-on .dictpanel,body.paused #dock,body.paused .dictpanel,body[data-page=gate] #dock,body.locked #dock{display:none!important}
+body.exam-on .dictw,body.exam-on .dictpanel,body.exam-on .tab-dict,body.paused .floattool,body.paused .dictpanel,body.paused .tooltab,body[data-page=gate] .floattool,body[data-page=gate] .tooltab,body.locked .floattool,body.locked .tooltab,body[data-page=home] .tab-hl,body[data-page=manage] .tab-hl{display:none!important}
 @media(max-width:600px){.dictbtn span:last-child{display:none}.dictbtn{padding:13px 15px}.dictpanel{left:10px;right:10px;width:auto;bottom:80px}}
 .pausecover{position:fixed;inset:0;z-index:50;background:var(--paper);display:grid;place-items:center;padding:20px}
 .pausecard{text-align:center;max-width:440px}.pauseicon{display:block;width:72px;margin:0 auto 10px;color:var(--accent)}.pauseicon svg{display:block;width:100%}
@@ -241,6 +239,76 @@ body.exam-on .dictbtn,body.exam-on .dictpanel,body.paused #dock,body.paused .dic
 .spbar label{display:flex;align-items:center;gap:8px;font-weight:600}
 .dlbox{margin-top:16px}.dlbox .bar{margin:8px 0 0}.dllabel{min-width:120px;font-weight:600}
 .upstatus{min-height:1.4em}label.busy{opacity:.6;pointer-events:none}textarea.dropping{outline:3px dashed var(--accent);outline-offset:3px}
+.modecards{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:10px;margin:4px 0 10px}
+.modecard{display:flex;align-items:center;gap:12px;text-align:left;padding:12px 16px;border-radius:16px;border:2px solid var(--line);background:var(--sheet);color:var(--ink);font-weight:500}
+.modecard b{display:block;font-size:1.1rem}.modecard small{display:block;color:var(--soft);font-size:.85rem;line-height:1.3}
+.mcicon{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--tint);color:var(--accent)}.mcicon svg{width:24px;height:24px}
+.modecard[aria-pressed=true]{border-color:var(--accent);background:var(--accent);color:var(--on);box-shadow:0 8px 22px color-mix(in srgb,var(--accent) 35%,transparent)}
+.modecard[aria-pressed=true] small{color:inherit;opacity:.9}.modecard[aria-pressed=true] .mcicon{background:color-mix(in srgb,var(--on) 22%,transparent);color:var(--on)}
+.modecard:disabled{opacity:.5;cursor:not-allowed}.modecard:not([aria-pressed=true]):not(:disabled):hover{border-color:var(--accent)}
+.clockrow{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;margin-bottom:6px}
+.cta{display:inline-flex;align-items:center;gap:10px;font-size:1.08rem;font-weight:800;padding:13px 26px;border-radius:999px;border:0;background:var(--accent);color:var(--on);box-shadow:0 8px 22px color-mix(in srgb,var(--accent) 40%,transparent)}
+.cta:hover{filter:brightness(1.07);transform:translateY(-1px)}.ctaicon svg{width:22px;height:22px;display:block}.ctabar{margin-top:18px}
+@media(max-width:600px){.modecards{grid-template-columns:1fr 1fr}.modecard{padding:10px;gap:8px}.mcicon{width:32px;height:32px}.modecard small{display:none}}
+.dropzone{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:38px 20px;border:2.5px dashed var(--line);border-radius:22px;background:var(--sheet);cursor:pointer;transition:border-color .15s,background .15s}
+.dropzone:hover,.dropzone.dropping{border-color:var(--accent);background:var(--tint)}.dropzone b{font-size:1.2rem}.dzicon{width:64px;color:var(--accent)}.dzicon svg{display:block;width:100%}
+.dropzone.busy{opacity:.6;pointer-events:none}.dropzone:focus-within{outline:3px solid var(--accent);outline-offset:3px}
+.taskcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:8px}
+.taskcard{display:flex;flex-direction:column;gap:6px;padding:24px;border-radius:22px;border:2px solid var(--line);background:var(--sheet);color:var(--ink);text-decoration:none;transition:border-color .15s,transform .15s}
+.taskcard:hover,.taskcard:focus-visible{border-color:var(--accent);transform:translateY(-2px)}.taskcard b{font-size:1.6rem;line-height:1.1}
+.taskart{width:88px;color:var(--accent);margin-bottom:6px}.taskart svg{display:block;width:100%}.taskfacts{font-weight:700;color:var(--accent)}
+.wgroup{margin-top:18px}.wgroup h3{margin:0 0 4px}
+.nysky{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:.7}
+.fall{position:absolute;top:-30px;animation:fall var(--d) linear infinite}.fall i{display:block;background:var(--c);animation:flutter var(--s) ease-in-out infinite alternate}
+.fall.strip i{width:12px;height:6px;border-radius:2px}.fall.dot i{width:8px;height:8px;border-radius:50%}
+.fall.star i{width:14px;height:14px;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+@keyframes fall{from{transform:translateY(-5vh)}to{transform:translateY(110vh)}}
+@keyframes flutter{from{transform:translateX(calc(var(--x) * -1)) rotate(0deg) rotateY(0deg)}to{transform:translateX(var(--x)) rotate(320deg) rotateY(180deg)}}body.nypage main,body.nypage footer{position:relative;z-index:1}
+.nyhero{position:relative;border-radius:24px;overflow:hidden;min-height:280px;display:flex;align-items:flex-end;margin:6px 0 20px;cursor:pointer;color:#fff;box-shadow:0 14px 40px rgba(20,18,58,.3)}
+.nyart{position:absolute;inset:0}.nyart svg{width:100%;height:100%;display:block}
+.nyherotext{position:relative;padding:26px 28px;max-width:640px;background:linear-gradient(90deg,rgba(20,18,58,.85),rgba(20,18,58,0))}.nyherotext h2{color:#fff;margin:0 0 6px;font-size:clamp(1.8rem,4vw,2.6rem)}.nyherotext p{margin:0 0 8px;color:#e8e6ff}
+.nyhint{display:inline-block;font-size:.85rem;font-weight:700;color:#14123a;background:#f5b700;border-radius:999px;padding:3px 12px}
+.twinkle{animation:twinkle 2.6s ease-in-out infinite}@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.25}}
+.burst{animation:burst 3.4s ease-out infinite}@keyframes burst{0%{transform:scale(.2);opacity:0}12%{opacity:1}55%{transform:scale(1);opacity:1}80%,100%{transform:scale(1.15);opacity:0}}
+.sway{animation:sway 3s ease-in-out infinite alternate}@keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+.bloom{animation:bloom 4s ease-in-out infinite}@keyframes bloom{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+.confetti{position:fixed;inset:0;width:100vw;height:100vh;z-index:45;pointer-events:none}
+@media(max-width:600px){.nyhero{min-height:320px}.nyherotext{padding:18px;background:linear-gradient(0deg,rgba(20,18,58,.9),rgba(20,18,58,.2))}}
+.dictw{position:fixed;left:18px;bottom:18px;z-index:20}
+.floattool .hlmain,.floattool .dictbtn{touch-action:none}.floattool.dragging,.floattool.dragging button{cursor:grabbing}.floattool.dragging{opacity:.92}
+.toolx{position:absolute;top:-8px;right:-8px;z-index:2;width:22px;height:22px;padding:0;border-radius:50%;display:grid;place-items:center;font-size:14px;line-height:1;font-weight:800;background:var(--ink);color:var(--sheet);border:2px solid var(--paper);opacity:0;transform:scale(.6);pointer-events:none;transition:opacity .12s,transform .12s}
+.floattool:hover .toolx,.floattool:focus-within .toolx,.floattool.open .toolx{opacity:1;transform:none;pointer-events:auto}
+.tooltab{position:fixed;left:-14px;z-index:20;width:36px;height:52px;padding:0 0 0 14px;border-radius:0 14px 14px 0;border:0;display:grid;place-items:center;transform:translateY(-50%);box-shadow:0 6px 18px rgba(15,20,50,.25);transition:left .15s,right .15s}
+.tooltab svg{width:16px;height:16px;display:block}.tab-dict{background:var(--ink);color:var(--sheet)}.tab-hl{background:#ffd43b;color:#1b1f3b}
+.tooltab:hover,.tooltab:focus-visible{left:0}.tooltab.right{left:auto;right:-14px;padding:0 14px 0 0;border-radius:14px 0 0 14px}.tooltab.right:hover,.tooltab.right:focus-visible{right:0}
+@media(max-width:600px){.hltool{left:84px}}
+.deck{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;margin:6px 0 14px}
+.deckcard{position:relative;min-height:220px;display:flex;flex-direction:column;gap:12px;padding:22px 26px 18px;border-radius:22px;background:var(--sheet);border:2px solid var(--accent);box-shadow:0 10px 0 -4px color-mix(in srgb,var(--accent) 35%,var(--sheet)),0 20px 0 -9px color-mix(in srgb,var(--accent) 18%,var(--sheet)),0 22px 40px rgba(15,20,50,.12);outline:none;touch-action:pan-y}
+.deckcard:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.decktop{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.9rem;font-weight:700;color:var(--accent)}
+.deckq{margin:auto 0;font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.25}.deckcard.cue .deckq{margin:0;font-size:clamp(1.2rem,2.2vw,1.55rem)}
+.decksay{margin:0;font-weight:600}.deckpoints{margin:0;padding-left:22px}.deckpoints li{margin-bottom:3px}
+.deckbar{margin:0}.deckbar button{display:inline-flex;align-items:center;gap:7px}.deckbar svg{width:18px;height:18px;display:block}
+.deckarrow{width:48px;height:48px;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--sheet);border:2px solid var(--line);color:var(--accent)}
+.deckarrow:hover{border-color:var(--accent);background:var(--tint)}.deckarrow svg{width:22px;height:22px}
+.pips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+.deckcard{animation:dealcard .28s ease-out}@keyframes dealcard{from{opacity:0;transform:translateY(10px) rotate(-1deg)}to{opacity:1;transform:none}}
+.pip{position:relative;width:40px;height:40px;padding:0;border-radius:50%;font-weight:800;display:grid;place-items:center;border:2px solid var(--line);background:var(--sheet);color:var(--ink)}
+.pip:hover{border-color:var(--accent)}.pip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on);transform:scale(1.12)}
+.pip.done::after{content:"✓";position:absolute;right:-4px;top:-4px;width:17px;height:17px;border-radius:50%;background:var(--ok);color:#fff;font-size:11px;line-height:17px;text-align:center}
+.deckhint{text-align:center;margin:8px 0 0}
+@media(max-width:600px){.deck{grid-template-columns:1fr}.deckarrow{display:none}.deckcard{padding:18px;min-height:200px}.pip{width:36px;height:36px}}
+.phrase{border:0;background:var(--mark);color:var(--markink);font:inherit;font-size:.95rem;padding:4px 14px;border-radius:999px;cursor:pointer}
+.phrase:hover{filter:brightness(.96);box-shadow:0 0 0 2px color-mix(in srgb,var(--markink) 25%,transparent)}.phrase[aria-expanded=true]{box-shadow:0 0 0 3px var(--accent)}
+.chips:has(.phrasetip){position:relative}.phrasetip{flex-basis:100%;position:relative;margin:6px 0 4px;padding:12px 16px;border-radius:14px;background:var(--sheet);border:2px solid var(--accent);box-shadow:0 10px 26px rgba(15,20,50,.15)}
+.phrasetip::before{content:"";position:absolute;top:-9px;left:calc(var(--arrow,24px) - 8px);width:14px;height:14px;background:var(--sheet);border-left:2px solid var(--accent);border-top:2px solid var(--accent);transform:rotate(45deg)}
+.chips li:has(> .phrase){background:none;padding:0;border:0;box-shadow:none}.chips li.phrasetip{background:var(--sheet);color:var(--ink);border-radius:14px;padding:12px 16px;font-size:1rem}
+.phrasetip p{margin:4px 0}.tiphead{display:flex;align-items:center;gap:8px}.tiphead b{font-size:1.1rem}.tiphead .dsay{margin-left:auto}.tipex{font-family:'Source Serif 4',serif;font-style:italic;color:var(--soft)}
+.samples{margin-top:26px;padding-top:18px;border-top:2px dashed var(--line)}.samplehead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.samplehead h3{margin:0}
+.samplebody{margin-top:14px}.samplebody .seg{margin-bottom:12px}.samplegrid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;align-items:start}
+.sampletext p{font-family:'Source Serif 4',serif;font-size:1.05rem;line-height:1.7;margin:0 0 12px}.sampletext p.note{font-family:inherit;font-size:.85rem}
+.samplenotes{padding:16px 18px;border-radius:16px;background:var(--tint);position:sticky;top:90px}.samplenotes ul{padding-left:18px;margin:8px 0}.samplenotes li{margin-bottom:6px}
+@media(max-width:800px){.samplegrid{grid-template-columns:1fr}.samplenotes{position:static}}
 .filein{position:absolute;width:1px;height:1px;opacity:0}
 label.btn:focus-within{outline:3px solid var(--accent);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.rows a:hover,.skill:hover,.item:not(.locked):hover,.gamebanner:hover{transform:none}}
@@ -1307,6 +1375,7 @@ const cap = {};
 for (const name of ['sample', 'tts', 'dictation', 'downloads'])
   cap[name] = window.claude?.use ? window.claude.use(name).catch(() => null) : Promise.resolve(null);
 
+const CHECK_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".25"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 // replaceChildren, skipping empty slots.
 const fill = (el, ...k) => el.replaceChildren(...k.flat().filter(x => x != null && x !== false));
 
@@ -1371,9 +1440,10 @@ function questions(groups, start, answers, save) {
       box.append(row);
     }
   }
-  return { box, total: items.length, check() {
+  return { box, total: items.filter(it => !it.q.nokey).length, check() {
     let right = 0;
     for (const it of items) {
+      if (it.q.nokey) { it.row.className = 'q nokey'; it.why.replaceChildren(h('b', {}, 'Not marked: '), 'the file had no answer for this question.'); continue; }
       const ok = isRight(it.q, answers[it.key]);
       if (ok) right++;
       it.row.className = 'q ' + (ok ? 'right' : 'wrong');
@@ -1466,6 +1536,7 @@ function readingList() {
 }
 
 const BACK = (page, sub) => page === 'hunt' ? ['#reading-hunt', 'Night Hunt']
+  : page === 'writing' && sub ? (/^#writing-t[12]-\d+$/.test(location.hash) ? ['#writing-' + sub, sub === 't1' ? 'Task 1 questions' : 'Task 2 questions'] : ['#writing', 'Writing'])
   : page === 'reading' && sub ? (sub === 'hunt' ? ['#reading', 'Reading'] : ['#reading', 'Reading tests'])
   : page === 'listening' && sub ? ['#listening', 'Listening'] : page === 'speaking' && sub ? ['#speaking', 'Speaking'] : page === 'home' ? null : ['#home', 'Home'];
 
@@ -1499,13 +1570,13 @@ function readingTest(t) {
     recordResult({ k: 'reading', i: t.title, s: got, t: total, b: total === 40 ? +band('reading', got) : null });
     score.scrollIntoView({ block: 'nearest' });
   };
+  const finishBtn = () => h('button', { type: 'button', className: 'cta', onclick: checkAll }, h('span', { className: 'ctaicon', innerHTML: CHECK_ICON }), 'Finish test');
   const content = h('div', {}, parts.map(p => p.view));
-  const controls = h('div', { className: 'bar' }, tabs,
-    h('button', { type: 'button', className: 'primary', onclick: checkAll }, 'Finish test'),
-    h('button', { type: 'button', onclick: () => { store.set('a.r' + t.id, {}); exam.reset(); route(); } }, 'Clear answers'));
-  const exam = examBar({ key: 'r' + t.id, minutes: 60, what: 'reading', onEnd: () => checkAll(true), leave: ['#reading', 'Leave to Reading tests'], gate: [content, controls] });
+  const controls = h('div', { className: 'bar' }, tabs, finishBtn());
+  const bottom = h('div', { className: 'bar ctabar' }, finishBtn(), h('span', { className: 'note' }, 'Your answers are marked and explained when you finish.'));
+  const exam = examBar({ key: 'r' + t.id, minutes: 60, what: 'reading', onEnd: () => checkAll(true), onRetake: () => store.set('a.r' + t.id, {}), gate: [content, controls, bottom] });
   app.append(h('h2', {}, t.title, t.level ? [' ', levelTag(t.level)] : null),
-    h('div', { className: 'bar' }, exam.nodes), controls, exam.start, score, content);
+    ...exam.nodes, controls, exam.start, score, content, bottom);
   show(0);
 }
 
@@ -1565,14 +1636,12 @@ function listening(ti, index) {
     onState: s => { state = s; status.textContent = label[s] || ''; if (s === 'noaudio') script.hidden = false; if (s === 'done' && test) { R.played = true; saveR(); } drawControls(); },
     onLine: i => { if (test && R.started && !R.played) { R.line = i; saveR(); } }
   });
-  const controls = h('div', { className: 'bar' }), modeBox = h('div', { className: 'bar' });
+  const controls = h('div', { className: 'bar' }), modeBox = h('div');
   const scriptBtn = h('button', { type: 'button', onclick: () => { script.hidden = !script.hidden; } }, 'Show or hide script');
-  let cover = null;
-  const pause = () => { R.pausedAt = player.pause(); saveR(); showCover(); };
-  function showCover() {
-    cover = pauseCover({ title: 'Practice paused', detail: 'The recording will continue from the line where it stopped.', leave: ['#listening', 'Leave to Listening'],
-      onResume: () => { const from = R.pausedAt || 0; delete R.pausedAt; saveR(); cover = null; player.play(from); } });
-  }
+  const retake = h('button', { type: 'button', className: 'primary', hidden: true, onclick: () => { store.set('a.' + key, {}); store.set(RK, {}); route(); } }, 'Start a new attempt');
+  // Practice: pausing stops the recording; Resume carries on from the same line.
+  let resumeAt = null;
+  const pause = () => { resumeAt = player.pause(); drawControls(); };
   function drawControls() {
     const playing = state === 'playing' || state === 'starting';
     if (test) {
@@ -1582,12 +1651,14 @@ function listening(ti, index) {
         R.started && !R.played && !playing ? h('button', { type: 'button', className: 'primary', onclick: () => player.play(R.line || 0) }, 'Continue the recording') : null,
         R.played && !R.done ? h('span', { className: 'note' }, 'The recording has finished. In Test mode it plays once.') : null, status);
     } else {
-      fill(controls, 
-        playing ? h('button', { type: 'button', className: 'primary', onclick: pause }, 'Pause') : h('button', { type: 'button', className: 'primary', onclick: () => player.play(0) }, 'Play recording'),
-        playing ? h('button', { type: 'button', onclick: () => player.stop() }, 'Stop') : null, status);
+      fill(controls,
+        playing ? h('button', { type: 'button', className: 'primary', onclick: pause }, 'Pause')
+          : resumeAt != null ? h('button', { type: 'button', className: 'primary', onclick: () => { const f = resumeAt; resumeAt = null; player.play(f); } }, 'Resume')
+          : h('button', { type: 'button', className: 'primary', onclick: () => player.play(0) }, 'Play recording'),
+        playing || resumeAt != null ? h('button', { type: 'button', onclick: () => { resumeAt = null; player.stop(); } }, 'Start again') : null, status);
     }
-    scriptBtn.hidden = test && !R.done;
-    modeBox.replaceChildren(modeSwitch(mode, pick, test && R.started && !R.done));
+    scriptBtn.hidden = test && !R.done; retake.hidden = !(test && R.done);
+    fill(modeBox, modeSwitch(mode, pick, test && R.started && !R.done));
   }
   const score = h('div', { className: 'score', role: 'status' });
   const check = () => {
@@ -1607,13 +1678,11 @@ function listening(ti, index) {
     modeBox,
     h('p', { className: 'lead' }, part.about + (test ? '. Test mode: read the questions first, then start. The recording plays once and cannot be paused.' : '. In the real test you hear it once, so read the questions before you press play.')),
     controls, score, h('div', { className: 'sheet' }, set.box),
-    h('div', { className: 'bar', style: 'margin-top:14px' },
-      h('button', { type: 'button', className: 'primary', onclick: check }, test ? 'Submit answers' : 'Check answers'),
-      scriptBtn,
-      h('button', { type: 'button', onclick: () => { store.set('a.' + key, {}); store.set(RK, {}); route(); } }, test ? 'Clear and start again' : 'Clear answers')),
+    h('div', { className: 'bar ctabar' },
+      h('button', { type: 'button', className: 'cta', onclick: check }, h('span', { className: 'ctaicon', innerHTML: CHECK_ICON }), test ? 'Submit answers' : 'Check answers'),
+      scriptBtn, retake),
     script);
   drawControls();
-  if (!test && R.pausedAt != null) showCover();
 }
 function listeningList() {
   const art = rrStage('A small ship in a storm');
@@ -1675,14 +1744,18 @@ function chart(t) {
   svg.append(s('line', { x1: 10, y1: 265, x2: W - 10, y2: 265, stroke: 'var(--ink)' }));
   return svg;
 }
+// Writing: choose Task 1 or Task 2, then a question from that task's list.
 function writing() {
-  const sel = store.get('w.sel', 't2-0');
-  const [task, i] = sel.split('-'), isOne = task === 't1';
-  const t1 = TASK1[+i] || TASK1[0], prompt = isOne ? t1.prompt : (TASK2[+i] || TASK2[0]).prompt, min = isOne ? 150 : 250;
-  const picker = h('select', { 'aria-label': 'Choose a task', onchange: e => { store.set('w.sel', e.target.value); route(); } },
-    T1_TYPES.map(([k, name]) => h('optgroup', { label: 'Task 1: ' + name }, TASK1.map((t, j) => t.type === k ? h('option', { value: 't1-' + j }, t.title) : null))),
-    T2_TYPES.map(([k, name]) => h('optgroup', { label: 'Task 2: ' + name }, TASK2.map((t, j) => t.type === k ? h('option', { value: 't2-' + j }, t.prompt.slice(0, 60) + '…') : null))));
-  picker.value = sel;
+  const m = /^#writing-(t[12])(?:-(\d+))?$/.exec(location.hash);
+  if (!m) return writingHome();
+  const task = m[1], list = task === 't1' ? TASK1 : TASK2;
+  if (m[2] === undefined || !list[+m[2]]) return writingList(task);
+  const sel = `${task}-${m[2]}`, isOne = task === 't1', i = +m[2];
+  const t1 = TASK1[i], prompt = isOne ? t1.prompt : TASK2[i].prompt, min = isOne ? 150 : 250;
+  const name = isOne ? T1_TYPES.find(x => x[0] === t1.type)?.[1] : T2_TYPES.find(x => x[0] === TASK2[i].type)?.[1];
+  const nav = h('div', { className: 'bar' },
+    i > 0 ? h('a', { className: 'btn', href: `#writing-${task}-${i - 1}` }, 'Previous question') : null,
+    i < list.length - 1 ? h('a', { className: 'btn', href: `#writing-${task}-${i + 1}` }, 'Next question') : null);
   const count = h('b');
   const words = v => (v.trim().match(/\S+/g) || []).length;
   const update = v => count.textContent = `${words(v)} of at least ${min} words`;
@@ -1698,12 +1771,59 @@ Use the four criteria: ${isOne ? 'Task Achievement' : 'Task Response'}, Coherenc
   const taskBox = h('div', { className: 'sheet', style: 'margin-bottom:14px' }, h('p', {}, prompt), isOne ? task1View(t1) : null);
   const foot = h('div', { className: 'bar' }, count, btn);
   const timeUp = () => { area.readOnly = true; box.replaceChildren(h('p', { className: 'sheet' }, 'Time is up. Your answer is saved. Ask for feedback, or clear the timer to practise again.')); };
-  const exam = examBar({ key: 'w.' + sel, minutes: isOne ? 20 : 40, what: 'writing', onEnd: timeUp, leave: ['#home', 'Leave to Home'], gate: [taskBox, area, foot] });
+  // Model answers at band 7.5 and 9.0, hidden until the student chooses to see them.
+  const S = (window.WSAMPLES || {})[sel];
+  const samples = S ? (() => {
+    let band = '9', open = false;
+    const body = h('div', { className: 'samplebody', hidden: true });
+    const tabs = h('div', { className: 'seg', role: 'group', 'aria-label': 'Band' });
+    const toggle = h('button', { type: 'button', className: 'primary', 'aria-expanded': 'false', onclick: () => { open = !open; draw(); } });
+    function draw() {
+      toggle.textContent = open ? 'Hide sample answers' : 'Show sample answers'; toggle.setAttribute('aria-expanded', String(open));
+      body.hidden = !open; if (!open) return;
+      fill(tabs, [['7.5', 'b75', 'n75'], ['9', 'b9', 'n9']].map(([b]) => h('button', { type: 'button', 'aria-pressed': String(b === band), onclick: () => { band = b; draw(); } }, 'Band ' + (b === '9' ? '9.0' : b))));
+      const txt = band === '9' ? S.b9 : S.b75, notes = band === '9' ? S.n9 : S.n75;
+      fill(body, tabs,
+        h('div', { className: 'samplegrid' },
+          h('article', { className: 'sheet sampletext' }, h('p', { className: 'note' }, `Band ${band === '9' ? '9.0' : '7.5'} model answer, ${words(txt)} words`), txt.split(/\n\n+/).map(p => h('p', {}, p))),
+          h('aside', { className: 'samplenotes' }, h('b', {}, band === '9' ? 'Why it scores 9.0' : 'Why it scores 7.5'), h('ul', {}, notes.map(n => h('li', {}, n))),
+            h('p', { className: 'note' }, band === '9' ? 'Compare it with the 7.5 answer to see what lifts an essay to the top band.' : 'Switch to Band 9.0 to see how the same ideas can be expressed more precisely.'))));
+    }
+    draw();
+    return h('section', { className: 'samples' }, h('div', { className: 'samplehead' }, h('div', {}, h('h3', {}, 'Sample answers'), h('p', { className: 'note' }, 'Try the task yourself first, then compare your answer with a band 7.5 and a band 9.0 model.')), toggle), body);
+  })() : null;
+  const exam = examBar({ key: 'w.' + sel, minutes: isOne ? 20 : 40, what: 'writing', onEnd: timeUp, gate: [taskBox, area, foot].concat(samples ? [samples] : []) });
   // The real computer-based test has no spellchecker.
   area.spellcheck = !exam.isTest();
   if (exam.isTest() && exam.isDone()) area.readOnly = true;
-  app.append(h('h2', {}, 'Writing'), h('div', { className: 'bar' }, picker), h('div', { className: 'bar' }, exam.nodes),
-    exam.start, taskBox, area, foot, box);
+  app.append(h('p', { className: 'note', style: 'margin:0 0 4px' }, `Writing Task ${isOne ? 1 : 2}${name ? ': ' + name : ''}`), h('h2', {}, isOne ? t1.title : `Task 2, question ${i + 1}`),
+    ...exam.nodes, exam.start, taskBox, area, foot, box, samples, nav);
+}
+
+const WRITE_ART = {
+  t1: '<svg viewBox="0 0 80 64" aria-hidden="true"><path d="M8 56h64" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><rect x="14" y="30" width="10" height="24" rx="2" fill="currentColor" opacity=".45"/><rect x="30" y="18" width="10" height="36" rx="2" fill="currentColor" opacity=".7"/><rect x="46" y="36" width="10" height="18" rx="2" fill="currentColor" opacity=".45"/><path d="M12 22l16-8 16 10 22-16" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  t2: '<svg viewBox="0 0 80 64" aria-hidden="true"><rect x="14" y="6" width="52" height="52" rx="6" fill="currentColor" opacity=".18"/><path d="M24 20h32M24 30h32M24 40h22" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M56 44l10-10 6 6-10 10h-6z" fill="currentColor"/></svg>'
+};
+function writingHome() {
+  const card = (t, title, facts, about) => h('a', { className: 'taskcard', href: '#writing-' + t },
+    h('span', { className: 'taskart', innerHTML: WRITE_ART[t] }), h('b', {}, title), h('span', { className: 'taskfacts' }, facts), h('span', {}, about),
+    h('span', { className: 'note' }, `${(t === 't1' ? TASK1 : TASK2).length} questions`));
+  app.append(h('h2', {}, 'Writing'), h('p', { className: 'lead' }, 'Choose a task to see its questions.'),
+    h('div', { className: 'taskcards' },
+      card('t1', 'Task 1', '20 minutes, at least 150 words', 'Describe a chart, table, process or map.'),
+      card('t2', 'Task 2', '40 minutes, at least 250 words', 'Write an essay giving your view on an issue.')));
+}
+function writingList(task) {
+  const isOne = task === 't1', list = isOne ? TASK1 : TASK2, types = isOne ? T1_TYPES : T2_TYPES;
+  const draft = i => (store.get(`w.${task}-${i}`, '') || '').trim().split(/\s+/).filter(Boolean).length;
+  app.append(h('div', { className: 'bar' }, ['t1', 't2'].map(t => h('a', { className: 'btn' + (t === task ? ' primary' : ''), href: '#writing-' + t, 'aria-current': t === task ? 'page' : 'false' }, t === 't1' ? 'Task 1' : 'Task 2'))),
+    h('h2', {}, isOne ? 'Writing Task 1' : 'Writing Task 2'),
+    h('p', { className: 'lead' }, isOne ? 'Pick a visual to describe. 20 minutes, at least 150 words.' : 'Pick an essay question. 40 minutes, at least 250 words.'),
+    ...types.map(([k, name]) => {
+      const items = list.map((t, i) => [t, i]).filter(([t]) => t.type === k);
+      return items.length ? h('section', { className: 'wgroup' }, h('h3', {}, name),
+        rows(items.map(([t, i]) => [`#writing-${task}-${i}`, isOne ? t.title : t.prompt.split(/(?<=[.?])\s/)[0], isOne ? t.prompt.split('.')[0] + '.' : name, draft(i) ? `${draft(i)} words written` : 'Start']))) : null;
+    }));
 }
 
 // ---------- speaking ----------
@@ -1740,6 +1860,26 @@ function speaking() {
   const boardHost = h('div');
   let boardOpen = store.get('s.board', false);
   const boardBtn = h('button', { type: 'button', 'aria-expanded': String(boardOpen), onclick: () => { boardOpen = !boardOpen; store.set('s.board', boardOpen); drawBoard(); } });
+  // Tapping a useful phrase shows its meaning and an example just below it.
+  const tip = h('li', { className: 'phrasetip', role: 'status', hidden: true });
+  function showPhrase(w, btn) {
+    const open = btn.getAttribute('aria-expanded') === 'true';
+    vocab.querySelectorAll('.phrase').forEach(b => b.setAttribute('aria-expanded', 'false'));
+    if (open) { tip.hidden = true; return; }
+    const [meaning, example] = (window.PHRASES || {})[w] || ['', ''];
+    const say = () => { const s = window.speechSynthesis; if (!s) return; s.cancel(); const u = new SpeechSynthesisUtterance(w); u.lang = 'en-GB'; u.rate = 0.9; s.speak(u); };
+    fill(tip, h('div', { className: 'tiphead' }, h('b', {}, w),
+        h('button', { type: 'button', className: 'dsay', 'aria-label': 'Hear ' + w, onclick: say, innerHTML: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>' }),
+        h('button', { type: 'button', className: 'dclose', 'aria-label': 'Close', onclick: () => { tip.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.focus(); } }, '×')),
+      meaning ? h('p', {}, meaning) : h('p', {}, 'Look it up in the dictionary.'), example ? h('p', { className: 'tipex' }, example) : null);
+    btn.setAttribute('aria-expanded', 'true');
+    // Place the card under the tapped phrase, kept inside the phrase area.
+    btn.closest('li').after(tip);
+    tip.hidden = false;
+    const area = vocab.getBoundingClientRect(), b = btn.getBoundingClientRect();
+    tip.style.setProperty('--arrow', Math.max(16, Math.min(area.width - 24, b.left - area.left + b.width / 2)) + 'px');
+  }
+  vocab.addEventListener('keydown', e => { if (e.key === 'Escape' && !tip.hidden) { tip.hidden = true; vocab.querySelector('[aria-expanded=true]')?.focus(); vocab.querySelectorAll('.phrase').forEach(b => b.setAttribute('aria-expanded', 'false')); } });
   // Step 3: speak
   const prep = h('div', { className: 'bar' });
   let prepTimers = [];
@@ -1753,29 +1893,40 @@ function speaking() {
     boardHost.replaceChildren(whiteboard(key, { title: `${T().topic} Part ${part} plan`, starter: () => ({ hub: hub.length > 60 ? hub.slice(0, 57) + '…' : hub, spokes: part === 2 ? card().points.map(p => p.replace(/^and explain /, '')) : SP_FRAME[part] }) }));
   }
   const pick = i => { qi = i; store.set('s.q', i); draw(); };
+  const practised = () => { const d = store.get('s.done', {}); d[`${ti}.${part}.${qi}`] = 1; store.set('s.done', d); const pip = picker.querySelectorAll('.pip')[qi]; pip?.classList.add('done'); };
   function draw() {
     prepTimers.forEach(t => t.stop());
     text.value = ''; box.replaceChildren(); player.replaceChildren(); note.textContent = '';
     partBtns.forEach((b, i) => b.setAttribute('aria-pressed', String(part === i + 1)));
-    if (part === 2) {
-      fill(picker, h('div', { className: 'seg', role: 'group', 'aria-label': 'Cue card' }, T().cues.map((c, i) => h('button', { type: 'button', 'aria-pressed': String(i === qi), onclick: () => pick(i) }, 'Cue card ' + (i + 1)))));
-      fill(prompt, h('h3', {}, card().cue), h('p', {}, 'You should say:'), h('ul', {}, card().points.map(p => h('li', {}, p))),
-        h('div', { className: 'bar' }, h('button', { type: 'button', onclick: hear }, 'Hear the card')));
-      const a = timer(1), b = timer(2); prepTimers = [a, b];
-      fill(prep, 'Prepare', ...a.nodes, 'Speak', ...b.nodes);
-    } else {
-      fill(picker, h('ol', { className: 'qlist' }, list().map((q, i) => h('li', {}, h('button', { type: 'button', 'aria-pressed': String(i === qi), onclick: () => pick(i) }, h('span', { className: 'qn' }, String(i + 1)), q)))));
-      fill(prompt, h('p', { className: 'note' }, `Question ${qi + 1} of ${list().length}`), h('h3', {}, list()[qi]),
-        h('div', { className: 'bar' }, h('button', { type: 'button', onclick: hear }, 'Hear the question'),
-          h('button', { type: 'button', onclick: () => pick((qi + list().length - 1) % list().length) }, 'Previous'),
-          h('button', { type: 'button', onclick: () => pick((qi + 1) % list().length) }, 'Next question')));
-      prepTimers = []; fill(prep);
-    }
+    // Step 1: a deck of question cards. Arrows, number pips, swipes or "Surprise me" change the card.
+    const n = list().length, go = i => pick((i + n) % n);
+    const done = store.get('s.done', {}), key = i => `${ti}.${part}.${i}`;
+    const arrow = (dir, label) => h('button', { type: 'button', className: 'deckarrow', 'aria-label': label, onclick: () => go(qi + dir), innerHTML: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${dir < 0 ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7'}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>` });
+    const tools = h('div', { className: 'bar deckbar' },
+      h('button', { type: 'button', onclick: hear, innerHTML: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Hear it</span>' }),
+      h('button', { type: 'button', onclick: () => { let r = qi; while (n > 1 && r === qi) r = Math.floor(Math.random() * n); go(r); }, innerHTML: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3.5c2.5 0 4 1.5 5.5 5s3 5 5.5 5H21M3 17h3.5c1.4 0 2.5-.5 3.4-1.5M14.1 8.5c.9-1 2-1.5 3.4-1.5H21M18 4l3 3-3 3M18 14l3 3-3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Surprise me</span>' }));
+    const face = part === 2
+      ? [h('h3', { className: 'deckq' }, card().cue), h('p', { className: 'decksay' }, 'You should say:'), h('ul', { className: 'deckpoints' }, card().points.map(p => h('li', {}, p)))]
+      : [h('h3', { className: 'deckq' }, list()[qi])];
+    const cardEl = h('div', { className: 'deckcard' + (part === 2 ? ' cue' : ''), tabIndex: 0, 'aria-label': `${part === 2 ? 'Cue card' : 'Question'} ${qi + 1} of ${n}. Use the left and right arrow keys to change.` },
+      h('div', { className: 'decktop' }, h('span', {}, `Part ${part}, ${T().topic}`), h('span', {}, `${part === 2 ? 'Card' : 'Question'} ${qi + 1} of ${n}`)), ...face, tools);
+    cardEl.addEventListener('keydown', e => { if (e.target !== cardEl) return; if (e.key === 'ArrowLeft') { e.preventDefault(); go(qi - 1); } if (e.key === 'ArrowRight') { e.preventDefault(); go(qi + 1); } });
+    let sx = null;
+    cardEl.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') sx = e.clientX; });
+    cardEl.addEventListener('pointerup', e => { if (sx !== null && Math.abs(e.clientX - sx) > 50) go(qi + (e.clientX < sx ? 1 : -1)); sx = null; });
+    const pips = h('div', { className: 'pips', role: 'group', 'aria-label': part === 2 ? 'Cue cards' : 'Questions' }, list().map((q, i) =>
+      h('button', { type: 'button', className: 'pip' + (done[key(i)] ? ' done' : ''), 'aria-pressed': String(i === qi), 'aria-label': `${part === 2 ? 'Cue card' : 'Question'} ${i + 1}${done[key(i)] ? ', practised' : ''}`, title: part === 2 ? q.cue : q, onclick: () => go(i) }, String(i + 1))));
+    fill(picker, h('div', { className: 'deck' }, arrow(-1, 'Previous'), cardEl, arrow(1, 'Next')), pips,
+      h('p', { className: 'note deckhint' }, 'A tick shows questions you have already practised.'));
+    fill(prompt);
+    if (part === 2) { const a = timer(1), b = timer(2); prepTimers = [a, b]; fill(prep, 'Prepare', ...a.nodes, 'Speak', ...b.nodes); }
+    else { prepTimers = []; fill(prep); }
     const tips = part === 2 ? [...T().ideas, 'Plan a beginning, a middle and an ending so you can talk for two minutes.']
       : part === 1 ? ['Give a direct answer first, then one reason.', 'Add a quick example from your own life.', ...T().ideas.slice(0, 2)]
       : ['What is your view, and why?', 'Give an example from your country or experience.', 'What would someone who disagrees say?', 'Compare the past, present and future.', ...T().ideas.slice(3, 5)];
     fill(ideas, tips.map(t => h('li', {}, t)));
-    fill(vocab, T().words.map(w => h('li', {}, w)));
+    tip.hidden = true;
+    fill(vocab, T().words.map(w => h('li', {}, h('button', { type: 'button', className: 'phrase', 'aria-expanded': 'false', onclick: e => showPhrase(w, e.currentTarget) }, w))));
     drawBoard();
   }
   const partBtns = [1, 2, 3].map(p => h('button', { type: 'button', onclick: () => { part = p; qi = 0; store.set('s.part', p); store.set('s.q', 0); draw(); } }, 'Part ' + p));
@@ -1797,7 +1948,7 @@ function speaking() {
         player.replaceChildren(h('audio', { controls: true, src: url }));
         note.textContent = 'Play it back. The recording is not saved.';
       };
-      rec.start(); recBtn.textContent = 'Stop recording'; note.textContent = 'Recording now.';
+      rec.start(); recBtn.textContent = 'Stop recording'; note.textContent = 'Recording now.'; practised();
     } catch { note.textContent = "Recording is not available here. Use your phone's recorder instead."; }
     recBtn.disabled = false;
   } }, 'Record audio');
@@ -1810,7 +1961,7 @@ function speaking() {
     if (!d || gone) return;
     dict = d; dictBtn.hidden = false;
     const off = [
-      d.onFinal(({ text: t }) => { if (!gone) text.value = (text.value + ' ' + t).trim(); }),
+      d.onFinal(({ text: t }) => { if (!gone) { text.value = (text.value + ' ' + t).trim(); practised(); } }),
       d.onState(({ state }) => { dictating = state !== 'idle'; dictBtn.textContent = dictating ? 'Stop speech to text' : 'Speak to text'; })
     ];
     onLeave(() => off.forEach(f => typeof f === 'function' && f()));
@@ -1818,6 +1969,7 @@ function speaking() {
 
   const fbBtn = h('button', { type: 'button', className: 'primary', onclick: () => {
     if ((text.value.match(/\S+/g) || []).length < 10) { box.replaceChildren(h('p', { className: 'sheet' }, 'Say or type at least 10 words first.')); return; }
+    practised();
     askFeedback(box, fbBtn, `You are an experienced IELTS Speaking examiner. This is a transcript of an answer to a Part ${part} prompt: "${current()}". You only have text, so do NOT judge pronunciation and ignore punctuation and likely transcription errors. Assess three criteria: Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy.`, text.value).then(r => { if (r) recordResult({ k: 'speaking', i: `Part ${part}: ${T().topic}`, b: +r.overall || null }); });
   } }, 'Get feedback');
 
@@ -1825,7 +1977,7 @@ function speaking() {
   app.append(h('div', { className: 'bar' }, h('a', { className: 'btn primary', href: '#speaking', 'aria-current': 'page' }, 'IELTS speaking'), h('a', { className: 'btn', href: '#speaking-ny' }, 'New Year resolutions')));
   app.append(h('h2', {}, 'Speaking'),
     h('div', { className: 'bar spbar' }, h('label', {}, 'Topic ', topic), h('div', { className: 'seg', role: 'group', 'aria-label': 'Part' }, partBtns)),
-    step(1, 'Choose a question', 'Pick any question. You do not have to go in order.', picker, prompt),
+    step(1, 'Choose a question', 'Flip through the cards, tap a number, or let the site pick one for you.', picker),
     step(2, 'Brainstorm', 'Use these questions to find ideas, then sketch a mind map if it helps.',
       h('div', { className: 'spgrid' }, h('div', {}, h('b', {}, 'Questions to ask yourself'), ideas), h('div', {}, h('b', {}, 'Useful phrases'), vocab)),
       h('div', { className: 'bar' }, boardBtn), boardHost),
@@ -1898,10 +2050,10 @@ function highlighter() {
   function setOn(v) { if (v) { box.classList.remove('new'); store.set('hlseen', 1); } HL.on = v; main.setAttribute('aria-pressed', String(v)); box.classList.toggle('open', v); document.body.classList.toggle('hl-on', v); }
   box.append(main, h('span', { className: 'hlextra' }, swatches, h('span', { className: 'hlnote' }, 'Select text to mark it. Tap a mark to remove it.'), clear));
   if (!store.get('hlseen')) box.classList.add('new');
-  // Study tools dock: dictionary and highlighter together, bottom left.
-  const dock = h('div', { id: 'dock' }, box);
-  document.body.append(dock);
-  dictionaryTool(dock);
+  // The highlighter and the dictionary are separate floating tools: each can be moved or hidden on its own.
+  document.body.append(box);
+  floatTool(box, 'hl', { handle: main, label: 'Highlighter', icon: pen, onHide: () => { if (HL.on) setOn(false); }, isOpen: () => HL.on });
+  dictionaryTool();
 }
 document.addEventListener('mouseup', () => setTimeout(applyHighlight, 0));
 document.addEventListener('touchend', () => setTimeout(applyHighlight, 80));
@@ -2261,11 +2413,12 @@ const TYPE_NAMES = { TFNG: 'tf', YNNG: 'yn', MC: 'mc', GAP: 'gap', LIST: 'sel' }
 const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const NG = { T: 'TRUE', F: 'FALSE', NG: 'NOT GIVEN', Y: 'YES', N: 'NO', 'NOT-GIVEN': 'NOT GIVEN' };
 
-// Returns { test, errors }. test matches the shape of window.READING entries.
-function parseTest(text) {
-  const errors = [], test = { title: '', level: '', topics: '', minutes: null, passages: [] };
+// Returns { test, errors, warnings }. test matches the shape of window.READING entries.
+// lenient: problems become warnings and the test is still usable. Questions without a usable answer stay unmarked.
+function parseTest(text, { lenient = false } = {}) {
+  const errors = [], warnings = [], test = { title: '', level: '', topics: '', minutes: null, passages: [] };
   let P = null, G = null, Q = null, para = [], inList = false, lineNo = 0;
-  const err = msg => errors.push(`Line ${lineNo}: ${msg}`);
+  const err = msg => (lenient ? warnings : errors).push(`Line ${lineNo}: ${msg}`);
   const flush = () => {
     if (P && para.length) {
       let t = esc(para.join(' '));
@@ -2323,13 +2476,21 @@ function parseTest(text) {
 
   // check and convert
   let expect = 1;
-  if (!test.passages.length) errors.push('No passages found. Start each passage with a line like: ## Passage 1: Title');
+  if (lenient) test.passages = test.passages.filter(p => p.paras.length && p.groups.some(g => g.qs.length));
+  if (!test.passages.length) errors.push(lenient ? 'No passage with questions was found in this file.' : 'No passages found. Start each passage with a line like: ## Passage 1: Title');
   test.passages.forEach((p, pi) => {
     if (!p.paras.length) errors.push(`Passage ${pi + 1} has no text.`);
     if (!p.groups.length) errors.push(`Passage ${pi + 1} has no questions.`);
-    p.groups = p.groups.map(g => {
+    p.groups = p.groups.filter(g => !lenient || g.qs.length).map(g => {
       lineNo = g.line;
-      if (!g.type) err('This group needs a line like "Type: TFNG".');
+      if (!g.type || !TYPE_NAMES[g.type]) {
+        if (!lenient) { if (!g.type) err('This group needs a line like "Type: TFNG".'); }
+        else {
+          // Guess the type from the instructions and answers.
+          const ins = g.ins.toUpperCase(), ans = g.qs.map(q => fuzzyNG(q.raw || ''));
+          g.type = /YES/.test(ins) && /NOT GIVEN/.test(ins) ? 'YNNG' : /TRUE/.test(ins) || (ans.length && ans.every(a => ['TRUE', 'FALSE', 'NOT GIVEN'].includes(a))) ? 'TFNG' : g.qs.some(q => q.o.length > 1) ? 'MC' : g.list.length || g.opts ? 'LIST' : 'GAP';
+        }
+      }
       const t = TYPE_NAMES[g.type];
       if (t === 'sel' && !g.opts) g.opts = g.list.map(x => x.split(/\s+/)[0].replace(/[.)]$/, ''));
       if (t === 'sel' && !g.opts.length) err('A LIST group needs a List: or an Options: line.');
@@ -2339,61 +2500,80 @@ function parseTest(text) {
       if (t === 'sel') { out.opts = g.opts; if (g.list.length) out.list = g.list; }
       for (const q of g.qs) {
         lineNo = q.line;
-        if (q.n !== expect) err(`Expected question ${expect} but found ${q.n}.`);
+        if (q.n !== expect && !lenient) err(`Expected question ${expect} but found ${q.n}.`);
         expect = q.n + 1;
-        if (!q.raw) { err(`Question ${q.n} has no answer. Add " = answer" at the end.`); continue; }
         const item = { t, q: esc(q.q), e: esc(q.e || '') };
+        const raw = (q.raw || '').trim();
+        const missing = !raw || raw === '?';
+        if (missing && !lenient) { err(`Question ${q.n} has no answer. Add " = answer" at the end.`); continue; }
         if (t === 'tf' || t === 'yn') {
-          const a = NG[q.raw.toUpperCase()] || q.raw.toUpperCase();
+          const a = fuzzyNG(raw, t);
           const ok = t === 'tf' ? ['TRUE', 'FALSE', 'NOT GIVEN'] : ['YES', 'NO', 'NOT GIVEN'];
-          if (!ok.includes(a)) err(`Question ${q.n}: the answer must be ${ok.join(', ')}.`);
-          item.a = a;
+          if (!missing && !ok.includes(a)) err(`Question ${q.n}: the answer must be ${ok.join(', ')}.`);
+          item.a = ok.includes(a) ? a : null;
         } else if (t === 'mc') {
-          const i = q.letters.indexOf(q.raw.toUpperCase());
+          const i = q.letters.indexOf(raw.toUpperCase().replace(/[^A-H]/g, '').slice(0, 1));
           if (q.o.length < 2) err(`Question ${q.n} needs options like "A. ...".`);
-          if (i < 0) err(`Question ${q.n}: the answer "${q.raw}" is not one of its option letters.`);
-          item.o = q.o.map(esc); item.a = item.o[i];
+          if (i < 0 && !missing) err(`Question ${q.n}: the answer "${raw}" is not one of its option letters.`);
+          item.o = q.o.map(esc); item.a = i < 0 ? null : item.o[i];
+          if (lenient && item.o.length < 2) { item.t = 'gap'; item.a = missing ? null : [raw]; }
         } else if (t === 'gap') {
-          item.a = q.raw.split(/\s+\/\s+|\s*\|\s*/).map(x => x.trim()).filter(Boolean);
+          item.a = missing ? null : raw.split(/\s+\/\s+|\s*\|\s*/).map(x => x.trim()).filter(Boolean);
         } else if (t === 'sel') {
-          const a = g.opts.find(o => o.toLowerCase() === q.raw.toLowerCase());
-          if (!a) err(`Question ${q.n}: the answer "${q.raw}" is not in the list.`);
-          item.a = a;
+          const a = g.opts.find(o => o.toLowerCase() === raw.toLowerCase().replace(/[.)]$/, ''));
+          if (!a && !missing) err(`Question ${q.n}: the answer "${raw}" is not in the list.`);
+          item.a = a || null;
         }
+        if (item.a == null) { if (!lenient) continue; item.nokey = true; }
         out.qs.push(item);
       }
       return out;
     });
   });
-  return { test, errors };
+  test.missingKeys = test.passages.reduce((s, p) => s + p.groups.reduce((x, g) => x + g.qs.filter(q => q.nokey).length, 0), 0);
+  return { test, errors, warnings };
+}
+
+// Reads TRUE / FALSE / NOT GIVEN style answers, including short forms and scanning slips ("NOTGIVEN", "T.", "ng").
+function fuzzyNG(raw, t) {
+  const a = String(raw).toUpperCase().replace(/[^A-Z ]/g, ' ').replace(/\s+/g, ' ').trim();
+  if (!a) return '';
+  if (/^N(OT)? ?G(IVEN)?$|NOT ?GIV/.test(a)) return 'NOT GIVEN';
+  if (/^T(RUE)?$|^TRU/.test(a)) return 'TRUE';
+  if (/^F(ALSE)?$|^FAL/.test(a)) return 'FALSE';
+  if (/^Y(ES)?$/.test(a)) return 'YES';
+  if (/^NO?$/.test(a)) return 'NO';
+  return NG[a] || a;
 }
 
 // ---------- the user's own tests ----------
 const customTests = () => store.get('custom', []).map(c => {
-  const { test, errors } = parseTest(c.text);
+  const { test, errors } = parseTest(c.text, { lenient: true });
   return errors.length ? null : { ...test, id: c.id, custom: true, title: test.title || 'My test' };
 }).filter(Boolean);
 const allTests = () => [...READING, ...customTests()];
 
 function addTestPage() {
-  let editing = null;
-  const box = h('textarea', { rows: 22, spellcheck: false, 'aria-label': 'Your test', placeholder: 'Paste your test here in the format shown in the example, or drop a file here.', style: 'font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem', value: store.get('draft', '') });
-  const report = h('div', { role: 'status', className: 'sheet', style: 'margin-top:14px' });
+  // The test text lives here once a file has been read; there is no box to type into.
+  let text = store.get('draft', '');
+  const report = h('div', { role: 'status', className: 'sheet', style: 'margin-top:14px', hidden: true });
   const preview = h('div');
   const saved = h('div');
   const check = () => {
-    store.set('draft', box.value);
-    preview.replaceChildren();
-    if (!box.value.trim()) { report.textContent = 'Paste a test or load the example to see a preview.'; return null; }
-    const { test, errors } = parseTest(box.value);
+    store.set('draft', text);
+    preview.replaceChildren(); report.hidden = !text.trim(); saveBtn.hidden = true;
+    if (!text.trim()) return null;
+    const { test, errors } = parseTest(text, { lenient: true });
     if (errors.length) {
-      report.replaceChildren(h('b', {}, `${errors.length} thing${errors.length > 1 ? 's' : ''} to fix`), h('ul', {}, errors.slice(0, 12).map(e => h('li', {}, e))));
+      fill(report, h('b', {}, 'This file does not look like a reading test. '), h('p', { className: 'note' }, 'Try another file. Text PDFs and Word files work best; for a photo, make sure the page is flat, bright and in focus.'));
       return null;
     }
-    const total = test.passages.reduce((s, p) => s + countQs(p), 0);
-    report.replaceChildren(h('b', {}, 'Ready to save. '),
-      `${test.title || 'Untitled test'}: ${test.passages.length} passage${test.passages.length > 1 ? 's' : ''}, ${total} questions.`,
-      test.passages.length === 3 ? ' It can be played in Night Hunt.' : ' Night Hunt needs exactly 3 passages, so this test plays in normal mode only.');
+    const total = test.passages.reduce((s, p) => s + countQs(p), 0), nokey = test.missingKeys;
+    fill(report, h('b', {}, `${test.title || 'Your test'} is ready. `),
+      `${test.passages.length} passage${test.passages.length > 1 ? 's' : ''}, ${total} questions.`,
+      nokey ? ` ${nokey} question${nokey > 1 ? 's have' : ' has'} no answer in the file, so ${nokey > 1 ? 'they are' : 'it is'} shown but not marked.` : '',
+      test.passages.length === 3 && !nokey ? ' It can also be played in Night Hunt.' : '');
+    saveBtn.hidden = false;
     const p = test.passages[0];
     preview.append(h('h3', { style: 'margin-top:20px' }, 'Preview of passage 1'),
       h('div', { className: 'split' }, h('article', { className: 'sheet scroll passage' }, h('h3', {}, p.title), p.paras.map(x => h('p', { innerHTML: x }))),
@@ -2404,74 +2584,50 @@ function addTestPage() {
     const mine = store.get('custom', []);
     saved.replaceChildren(h('h3', { style: 'margin-top:28px' }, 'Your saved tests'),
       mine.length ? h('ul', { className: 'rows' }, mine.map(c => {
-        const t = parseTest(c.text).test;
+        const t = parseTest(c.text, { lenient: true }).test;
         const del = h('button', { type: 'button', onclick: () => {
           if (!del.dataset.sure) { del.dataset.sure = 1; del.textContent = 'Click again to delete'; return; }
           store.set('custom', store.get('custom', []).filter(x => x.id !== c.id)); store.set('hunt.s' + c.id, null); list();
         } }, 'Delete');
         return h('li', { style: 'display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 8px' },
           h('b', { style: 'flex:1;min-width:160px' }, t.title || 'Untitled test'),
-          h('a', { className: 'btn', href: '#reading-' + c.id }, 'Open'),
-          h('button', { type: 'button', onclick: () => { editing = c.id; box.value = c.text; check(); saveBtn.textContent = 'Save changes'; box.focus(); scrollTo(0, 0); } }, 'Edit'), del);
+          h('a', { className: 'btn primary', href: '#reading-' + c.id }, 'Open'), del);
       })) : h('p', { className: 'note' }, 'Nothing saved yet. Saved tests appear in the Reading menu on this device.'));
   };
-  const saveBtn = h('button', { type: 'button', className: 'primary', onclick: () => {
-    const test = check();
-    if (!test) { report.scrollIntoView({ block: 'nearest' }); return; }
-    const mine = store.get('custom', []);
-    if (editing && mine.some(c => c.id === editing)) mine.find(c => c.id === editing).text = box.value;
-    else mine.push({ id: 'u' + Date.now().toString(36), text: box.value });
-    store.set('custom', mine); store.set('draft', '');
-    editing = null; box.value = ''; saveBtn.textContent = 'Save test'; preview.replaceChildren();
-    report.textContent = `Saved "${test.title || 'Untitled test'}". Find it in the Reading menu under Your tests.`;
+  const saveBtn = h('button', { type: 'button', className: 'cta', hidden: true, onclick: () => {
+    const test = check(); if (!test) return;
+    const mine = store.get('custom', []), id = 'u' + Date.now().toString(36);
+    mine.push({ id, text }); store.set('custom', mine);
+    text = ''; store.set('draft', ''); preview.replaceChildren(); saveBtn.hidden = true;
+    fill(report, h('b', {}, `Saved "${test.title || 'Your test'}". `), h('a', { href: '#reading-' + id }, 'Start it now'), ' or find it later in the Reading menu.');
     list();
-  } }, 'Save test');
-  // Upload any common file: its text is read in the browser, then arranged into the test format.
+  } }, h('span', { className: 'ctaicon', innerHTML: CHECK_ICON }), 'Save test');
   const status = h('p', { className: 'note upstatus', role: 'status' });
-  const raw = h('textarea', { rows: 12, readOnly: true, 'aria-label': 'Text found in your file', style: 'font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem' });
-  const rawWrap = h('details', { className: 'sheet', hidden: true, style: 'margin:10px 0' }, h('summary', { style: 'cursor:pointer;font-weight:600' }, 'Original text from your file'), h('p', { className: 'note' }, 'Use this to fix anything the checker flags below.'), raw);
   let busy = false;
   async function handleFile(f) {
     if (!f || busy) return;
-    busy = true; fileLabel.classList.add('busy'); status.textContent = `Reading ${f.name}…`;
+    busy = true; zone.classList.add('busy'); status.textContent = `Reading ${f.name}…`; report.hidden = true; preview.replaceChildren(); saveBtn.hidden = true;
     try {
       const say = m => { status.textContent = m; };
-      let { text, images } = await extractFile(f, say);
-      if (!text.trim() && images.length) text = await imagesToText(images, say);
-      if (!text.trim()) throw new Error('No text was found in this file.');
-      raw.value = text; rawWrap.hidden = false;
-      const r = await toStudioFormat(text, f.name.replace(/\.[^.]+$/, ''), say);
-      box.value = r.text; editing = null; saveBtn.textContent = 'Save test';
-      const ok = check();
-      status.textContent = r.how === 'teacher' ? (ok ? 'Teacher VMQ arranged your file into a test. Check the passages and answers in the preview, then save.' : 'Teacher VMQ arranged most of it. Fix the items listed below, then save.')
-        : r.how === 'rules' ? (ok ? 'Your file was arranged into a test. Check the preview, then save.' : 'Your file was arranged automatically, but some parts need fixing. Each problem is listed below; question marks (?) show missing answers.')
-        : 'Loaded.';
+      let { text: raw, images } = await extractFile(f, say);
+      if (!raw.trim() && images.length) raw = await imagesToText(images, say);
+      if (!raw.trim()) throw new Error('No text was found in this file.');
+      const r = await toStudioFormat(raw, f.name.replace(/\.[^.]+$/, ''), say);
+      text = r.text; status.textContent = '';
+      check();
     } catch (e) { status.textContent = e?.message || 'This file could not be read.'; }
-    busy = false; fileLabel.classList.remove('busy'); file.value = '';
+    busy = false; zone.classList.remove('busy'); file.value = '';
   }
   const file = h('input', { type: 'file', accept: UPLOAD_ACCEPT, className: 'filein', onchange: e => handleFile(e.target.files[0]) });
-  const fileLabel = h('label', { className: 'btn primary' }, 'Upload a file', file);
-  box.addEventListener('dragover', e => { e.preventDefault(); box.classList.add('dropping'); });
-  box.addEventListener('dragleave', () => box.classList.remove('dropping'));
-  box.addEventListener('drop', e => { e.preventDefault(); box.classList.remove('dropping'); handleFile(e.dataTransfer.files[0]); });
-  let timerId = 0;
-  box.addEventListener('input', () => { clearTimeout(timerId); timerId = setTimeout(check, 500); });
+  const zone = h('label', { className: 'dropzone' },
+    h('span', { className: 'dzicon', innerHTML: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h17l9 9v27H12z" fill="currentColor" opacity=".18"/><path d="M12 6h17l9 9v27H12z M29 6v9h9" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M24 34V21m-6 6l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>' }),
+    h('b', {}, 'Choose a file or drop it here'), h('span', { className: 'note' }, 'PDF, Word (.docx), .odt, .rtf, .txt, PowerPoint, or a photo of the pages'), file);
+  zone.addEventListener('dragover', e => { e.preventDefault(); zone.classList.add('dropping'); });
+  zone.addEventListener('dragleave', () => zone.classList.remove('dropping'));
+  zone.addEventListener('drop', e => { e.preventDefault(); zone.classList.remove('dropping'); handleFile(e.dataTransfer.files[0]); });
   app.append(h('h2', {}, 'Add your own test'),
-    h('p', { className: 'lead' }, 'Upload a test as a PDF, Word file, text file, photo or scan, or paste it in the format below. The studio turns it into interactive questions with marking. Tests you save stay on this device.'),
-    h('div', { className: 'bar' }, fileLabel, h('span', { className: 'note' }, 'PDF, Word (.docx), .odt, .rtf, .txt, PowerPoint, or a photo. You can also drop a file on the box.')), status, rawWrap,
-    h('details', { className: 'sheet', style: 'margin-bottom:14px' }, h('summary', { style: 'cursor:pointer;font-weight:600' }, 'How to write a test'),
-      h('ul', {},
-        h('li', {}, h('b', {}, '# Title'), ' on the first line, then optional ', h('b', {}, 'Level:'), ' and ', h('b', {}, 'Topics:'), ' lines.'),
-        h('li', {}, h('b', {}, '## Passage 1: Title'), ' starts a passage. Leave a blank line between paragraphs. Start a paragraph with [A] to letter it.'),
-        h('li', {}, h('b', {}, '### Questions 1-5'), ' starts a group. The next lines are the instructions, then ', h('b', {}, 'Type:'), ' TFNG, YNNG, MC, GAP or LIST.'),
-        h('li', {}, 'Write each question as ', h('b', {}, '1. Question = answer'), '. For gaps, separate accepted answers with / . For multiple choice, list options as A. B. C. and put ', h('b', {}, '= B'), ' on its own line.'),
-        h('li', {}, 'For LIST groups, put the choices under ', h('b', {}, 'List:'), ' (one per line, starting with its letter or numeral), or write ', h('b', {}, 'Options: A B C D'), ' for paragraph letters.'),
-        h('li', {}, 'Add ', h('b', {}, 'Why:'), ' under a question to show an explanation after marking.'))),
-    h('div', { className: 'bar' },
-      h('button', { type: 'button', onclick: () => { box.value = TEST_FORMAT_EXAMPLE; check(); } }, 'Load the example'),
-      h('button', { type: 'button', onclick: () => { box.value = ''; editing = null; saveBtn.textContent = 'Save test'; check(); } }, 'Clear'),
-      saveBtn, h('a', { className: 'btn', href: '#reading' }, 'All tests')),
-    box, report, preview, saved);
+    h('p', { className: 'lead' }, 'Upload a reading test and the studio turns it into interactive questions with marking. Tests you save stay on this device.'),
+    zone, status, report, h('div', { className: 'bar ctabar' }, saveBtn), preview, saved);
   check(); list();
 }
 
@@ -3909,7 +4065,7 @@ function huntTest(id) {
   }
   return null;
 }
-const HUNT_IDS = () => [...allTests().filter(t => t.passages.length === 3).map(t => 's' + t.id)];
+const HUNT_IDS = () => [...allTests().filter(t => t.passages.length === 3 && !t.missingKeys).map(t => 's' + t.id)];
 
 // ---------- drawing ----------
 const ICONS = {
@@ -4513,6 +4669,62 @@ function whiteboard(saveKey, opts = {}) {
   return wrap;
 }
 
+
+// ---------- New Year decorations ----------
+// Confetti: a short burst of paper pieces from a point, drawn on a canvas over the page.
+function confetti(x, y, n = 80) {
+  const cv = h('canvas', { className: 'confetti', 'aria-hidden': 'true' });
+  document.body.append(cv);
+  const d = Math.min(2, devicePixelRatio || 1); cv.width = innerWidth * d; cv.height = innerHeight * d;
+  const c = cv.getContext('2d'); c.scale(d, d);
+  const colors = ['#e63946', '#f5b700', '#ff6b9a', '#2ec4b6', '#4361ee', '#ff9f1c'];
+  const bits = Array.from({ length: n }, () => {
+    const a = -Math.PI / 2 + (Math.random() - 0.5) * Math.PI * 1.3, v = 5 + Math.random() * 9;
+    return { x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, w: 7 + Math.random() * 6, h: 4 + Math.random() * 5, r: Math.random() * 6, vr: (Math.random() - 0.5) * 0.35, col: colors[Math.random() * colors.length | 0], round: Math.random() < 0.3, ph: Math.random() * 6, fr: 3 + Math.random() * 4 };
+  });
+  const LIFE = 3.6;
+  const t0 = performance.now();
+  (function frame(t) {
+    c.clearRect(0, 0, innerWidth, innerHeight);
+    const age = (t - t0) / 1000;
+    for (const b of bits) {
+      // Rise, slow down, then flutter down like paper.
+      b.vy = Math.min(b.vy + 0.28, 2.6); b.vx *= 0.97; b.x += b.vx + (b.vy > 0 ? Math.sin(age * b.fr + b.ph) * 1.2 : 0); b.y += b.vy; b.r += b.vr;
+      c.save(); c.globalAlpha = Math.max(0, Math.min(1, (LIFE - age) / 0.8)); c.translate(b.x, b.y); c.rotate(b.r); c.fillStyle = b.col;
+      if (b.round) { c.beginPath(); c.arc(0, 0, b.h / 1.6, 0, 7); c.fill(); } else c.fillRect(-b.w / 2, -b.h / 2, b.w, b.h * Math.abs(Math.cos(b.r * 2)) + 1);
+      c.restore();
+    }
+    if (age < LIFE) requestAnimationFrame(frame); else cv.remove();
+  })(t0);
+}
+
+const NY_HERO = (year) => `<svg viewBox="0 0 1200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs><radialGradient id="nyglow" cx="50%" cy="110%" r="80%"><stop offset="0" stop-color="#3b2a7a"/><stop offset="1" stop-color="#14123a"/></radialGradient></defs>
+  <rect width="1200" height="300" fill="url(#nyglow)"/>
+  ${Array.from({ length: 40 }, (_, i) => { const x = (i * 293) % 1200, y = (i * 137) % 230 + 8, r = 1 + (i % 3) * 0.7; return `<circle class="twinkle" style="animation-delay:${(i % 7) * 0.4}s" cx="${x}" cy="${y}" r="${r}" fill="#fff"/>`; }).join('')}
+  ${[[180, 90, '#f5b700', 0], [980, 70, '#ff6b9a', 1.1], [1090, 190, '#2ec4b6', 2.2], [90, 200, '#e63946', 1.6], [620, 60, '#4cc9f0', 0.6]].map(([x, y, col, delay]) =>
+    `<g class="burst" style="animation-delay:${delay}s;transform-origin:${x}px ${y}px">${Array.from({ length: 12 }, (_, k) => { const a = k * Math.PI / 6, x1 = x + Math.cos(a) * 14, y1 = y + Math.sin(a) * 14, x2 = x + Math.cos(a) * 46, y2 = y + Math.sin(a) * 46; return `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)}L${x2.toFixed(1)} ${y2.toFixed(1)}" stroke="${col}" stroke-width="3" stroke-linecap="round"/><circle cx="${(x + Math.cos(a) * 54).toFixed(1)}" cy="${(y + Math.sin(a) * 54).toFixed(1)}" r="3" fill="${col}"/>`; }).join('')}</g>`).join('')}
+  <path d="M700 0v40M760 0v70M820 0v30" stroke="#f5b700" stroke-width="2"/>
+  ${[[700, 40, 0], [760, 70, 0.5], [820, 30, 1]].map(([x, y, d]) => `<g class="sway" style="animation-delay:${d}s;transform-origin:${x}px 0"><rect x="${x - 6}" y="${y}" width="12" height="6" rx="2" fill="#f5b700"/><ellipse cx="${x}" cy="${y + 30}" rx="24" ry="26" fill="#e63946"/><path d="M${x - 24} ${y + 30}h48M${x} ${y + 4}v52" stroke="#b5162b" stroke-width="2"/><rect x="${x - 6}" y="${y + 54}" width="12" height="6" rx="2" fill="#f5b700"/><path d="M${x} ${y + 60}v18" stroke="#f5b700" stroke-width="3" stroke-linecap="round"/></g>`).join('')}
+  <g transform="translate(1200 0) scale(-1 1)">
+  <path d="M0 300C60 250 90 230 170 215S270 185 300 160" fill="none" stroke="#6b3f1f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M170 215c10-30 30-45 55-52" fill="none" stroke="#6b3f1f" stroke-width="4" stroke-linecap="round"/>
+  ${[[225, 163], [130, 228], [295, 162], [60, 262], [200, 200], [255, 182]].map(([x, y], i) => `<g class="bloom" style="animation-delay:${i * 0.3}s;transform-origin:${x}px ${y}px">${[0, 72, 144, 216, 288].map(a => `<circle cx="${(x + Math.cos(a * Math.PI / 180) * 8).toFixed(1)}" cy="${(y + Math.sin(a * Math.PI / 180) * 8).toFixed(1)}" r="7" fill="#ffd23f"/>`).join('')}<circle cx="${x}" cy="${y}" r="4" fill="#e8590c"/></g>`).join('')}
+  </g>
+  <text x="1140" y="140" text-anchor="end" font-family="'Bricolage Grotesque',system-ui,sans-serif" font-weight="800" font-size="112" fill="none" stroke="#f5b700" stroke-width="3" opacity=".9">${year}</text>
+</svg>`;
+
+// Confetti drifting down behind the page: each piece falls, sways and spins on its own loop.
+function nySky() {
+  const cols = ['#e63946', '#f5b700', '#ff6b9a', '#2ec4b6', '#4361ee', '#ff9f1c'];
+  const sky = h('div', { className: 'nysky', 'aria-hidden': 'true' });
+  for (let i = 0; i < 42; i++) {
+    const kind = ['strip', 'dot', 'star'][i % 3], dur = 9 + (i * 37 % 9);
+    sky.append(h('span', { className: 'fall ' + kind, style: `left:${(i * 263) % 100}%;--c:${cols[i % cols.length]};--d:${dur}s;--s:${2.5 + (i % 4)}s;--x:${(i % 2 ? 1 : -1) * (14 + i % 5 * 6)}px;animation-delay:-${(i * 1.7) % dur}s` }, h('i')));
+  }
+  return sky;
+}
+
 function resolutions() {
   const d = store.get('ny', { problems: ['', '', ''], pick: 0, whys: ['', '', '', '', ''], root: '', res: [0, 1, 2].map(() => ({ will: '', because: '', how: '', check: '' })) });
   const save = () => store.set('ny', d);
@@ -4571,6 +4783,7 @@ function resolutions() {
           downloadBtn('PDF', `New Year resolutions ${NY_YEAR} whiteboard.pdf`, async () => { const p = await board.exportPng(); return imagePdf(`My ${NY_YEAR} whiteboard`, p.blob, p.w, p.h); }, dlNote)),
         dlNote));
     talk.scrollIntoView({ behavior: still() ? 'auto' : 'smooth', block: 'start' });
+    confetti(innerWidth * 0.25, innerHeight * 0.4, 90); setTimeout(() => confetti(innerWidth * 0.75, innerHeight * 0.4, 90), 250);
   };
   const copyNote = h('span', { className: 'note', role: 'status' }), dlNote = h('p', { className: 'note', role: 'status' });
   const board = whiteboard('ny.board', { title: `New Year resolutions ${NY_YEAR} whiteboard` });
@@ -4578,10 +4791,17 @@ function resolutions() {
     'You are an experienced IELTS speaking examiner. The learner prepared this talk about three problems, a root cause found with the 5 whys method, and three New Year resolutions. Assess it as a speaking answer: fluency and coherence, lexical resource, grammatical range and accuracy. Suggest more natural spoken phrasing.',
     talk.innerText).then(r => { if (r) recordResult({ k: 'speaking', i: 'New Year resolutions talk', b: +r.overall || null }); }) }, 'Get feedback on my talk');
 
+  const sky = nySky(); document.body.append(sky); document.body.classList.add('nypage');
+  const party = e => { if (!e.target.closest || e.target.closest('input,textarea,select,button,a,label,header,.board,.boardbar,[contenteditable],.nyhero,#dock,.dictpanel,#docktab')) return; confetti(e.clientX, e.clientY, 60); };
+  document.addEventListener('click', party);
+  onLeave(() => { sky.remove(); document.body.classList.remove('nypage'); document.removeEventListener('click', party); document.querySelectorAll('.confetti').forEach(c => c.remove()); });
   app.append(
     h('div', { className: 'bar' }, h('a', { className: 'btn', href: '#speaking' }, 'IELTS speaking'), h('a', { className: 'btn primary', href: '#speaking-ny', 'aria-current': 'page' }, 'New Year resolutions')),
-    h('h2', {}, `New Year resolutions for ${NY_YEAR}`),
-    h('p', { className: 'lead' }, 'Brainstorm on the whiteboard, find the real cause of one problem, then turn it all into a talk you can practise out loud. Everything is saved on this device.'),
+    h('div', { className: 'nyhero', title: 'Click to celebrate', onclick: e => confetti(e.clientX, e.clientY, 110) },
+      h('div', { className: 'nyart', innerHTML: NY_HERO(NY_YEAR) }),
+      h('div', { className: 'nyherotext' }, h('h2', {}, `New Year resolutions for ${NY_YEAR}`),
+        h('p', {}, 'Brainstorm on the whiteboard, find the real cause of one problem, then turn it all into a talk you can practise out loud. Everything is saved on this device.'),
+        h('span', { className: 'nyhint' }, 'Tip: click anywhere on the page to celebrate'))),
     step(1, 'Brainstorm', 'Draw, add sticky notes, or press "Start a mind map". Note what went well, what didn\'t, and what you want to change.', board),
     step(2, 'Three problems', 'What isn\'t working in your life right now? Keep each one to a sentence.',
       h('div', { className: 'shopgrid' }, d.problems.map((p, i) => h('label', { className: 'sheet nycard' }, h('b', {}, `Problem ${i + 1}`),
@@ -4910,22 +5130,25 @@ function pauseCover({ title = 'Paused', detail = '', resumeLabel = 'Resume', onR
   return { close };
 }
 
-// Two-button switch between Practice and Test.
+// Two large cards: Practice or Test.
 function modeSwitch(mode, onPick, locked) {
-  const help = { practice: 'Pause any time. Dictionary on.', test: 'Like the real exam: no pausing, no dictionary.' };
-  const note = h('span', { className: 'note modehelp' }, locked ? 'Mode is locked until you finish.' : help[mode]);
-  return h('div', { className: 'modeswitch' },
-    h('div', { className: 'seg', role: 'group', 'aria-label': 'Mode' }, ['practice', 'test'].map(m => h('button', { type: 'button', 'aria-pressed': String(m === mode), disabled: locked && m !== mode,
-      onclick: () => { if (m !== mode && !locked) onPick(m); } }, m === 'practice' ? 'Practice' : 'Test'))), note);
+  const ICON = {
+    practice: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z" fill="currentColor" opacity=".25"/><path d="M4 20.5v-15A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5 2.5 2.5 0 0 0 6.5 23H20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
+    test: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="14" r="8" fill="currentColor" opacity=".25"/><circle cx="12" cy="14" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 14V9.5M9.5 2h5M19 6l1.5-1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+  };
+  const help = { practice: 'Pause any time. Dictionary on.', test: 'Timed like the real exam. No pausing, no dictionary.' };
+  return h('div', { className: 'modecards', role: 'group', 'aria-label': 'Mode' }, ['practice', 'test'].map(m => h('button', { type: 'button', className: 'modecard ' + m, 'aria-pressed': String(m === mode), disabled: locked && m !== mode,
+      title: locked && m !== mode ? 'Finish the test to switch' : '', onclick: () => { if (m !== mode && !locked) onPick(m); } },
+    h('span', { className: 'mcicon', innerHTML: ICON[m] }), h('span', { className: 'mctext' }, h('b', {}, m === 'practice' ? 'Practice' : 'Test'), h('small', {}, locked && m !== mode ? 'Locked until you finish' : help[m])))));
 }
 
 // Clock with modes for a timed page (a reading test, a writing task).
 // key: where its state is kept. gate: elements hidden behind a start screen in Test mode.
-function examBar({ key, minutes, what, onEnd, leave, gate = [] }) {
+function examBar({ key, minutes, what, onEnd, onRetake, gate = [] }) {
   const K = 'x.' + key, total = minutes * 60;
   let S = store.get(K, null) || { mode: store.get('mode.' + what, 'practice') };
   const save = () => store.set(K, S);
-  let id = null, cover = null;
+  let id = null;
   const out = h('span', { className: 'clock', role: 'timer' });
   const btn = h('button', { type: 'button' });
   const box = h('div', { className: 'exambar' });
@@ -4938,11 +5161,10 @@ function examBar({ key, minutes, what, onEnd, leave, gate = [] }) {
     h('p', {}, 'The timer starts when you press Start and cannot be paused. Leaving the page does not stop it. The dictionary is switched off until you finish.'),
     h('button', { type: 'button', className: 'primary big', onclick: () => { S.endAt = Date.now() + total * 1000; S.started = true; save(); draw(); } }, 'Start the test'));
   function showGate(on) { gate.forEach(el => el.hidden = on); startScreen.hidden = !on; }
-  function pause() {
-    S.left = leftNow(); S.endAt = null; S.paused = true; save(); stopTick(); draw();
-  }
+  // Practice: pausing simply stops the clock.
+  function pause() { S.left = leftNow(); S.endAt = null; save(); stopTick(); draw(); }
+  const retake = h('button', { type: 'button', className: 'primary', onclick: () => { onRetake?.(); S = { mode: 'test' }; save(); route(); } }, 'Start a new attempt');
   function draw() {
-    cover?.close(); cover = null;
     const test = S.mode === 'test', running = !!S.endAt;
     examOn(test && S.started && !S.done);
     showGate(test && !S.started);
@@ -4951,10 +5173,9 @@ function examBar({ key, minutes, what, onEnd, leave, gate = [] }) {
       btn.textContent = running ? 'Pause' : S.left != null && S.left < total ? 'Resume timer' : 'Start timer';
       btn.onclick = () => { if (S.endAt) pause(); else { if (!S.left) S.left = total; S.endAt = Date.now() + S.left * 1000; save(); draw(); } };
     }
-    box.replaceChildren(modeSwitch(S.mode, m => { store.set('mode.' + what, m); S = { mode: m }; save(); route(); }, test && S.started && !S.done),
-      h('span', { className: 'clockwrap' }, out, test && S.started && !S.done ? h('span', { className: 'livetag' }, 'Test running') : null, test && S.done ? h('span', { className: 'note' }, 'Time is over') : null), btn);
+    fill(box, modeSwitch(S.mode, m => { store.set('mode.' + what, m); S = { mode: m }; save(); route(); }, test && S.started && !S.done),
+      h('div', { className: 'clockrow' }, h('span', { className: 'clockwrap' }, out, test && S.started && !S.done ? h('span', { className: 'livetag' }, 'Test running') : null, test && S.done ? h('span', { className: 'note' }, 'Finished') : null), btn, test && S.done ? retake : null));
     if (running) startTick(); else { stopTick(); out.textContent = fmtTime(leftNow()); }
-    if (S.paused && !test) cover = pauseCover({ title: 'Practice paused', detail: `Time left: ${fmtTime(leftNow())}.`, leave, onResume: () => { S.paused = false; S.endAt = Date.now() + (S.left || total) * 1000; save(); cover = null; draw(); } });
   }
   onLeave(() => { stopTick(); examOn(false);
     // Practice clocks stop when you leave; test clocks keep running.
@@ -5016,7 +5237,7 @@ function scriptPlayer(script, { onState, onLine, effects } = {}) {
 </script>
 <script>
 // ---------- Dictionary, on every page except Test mode ----------
-// It sits in the study-tool dock (bottom left) beside the highlighter, so it is close to the text on every
+// It floats beside the highlighter at the bottom left by default, close to the text on every
 // screen size and grouped with the other reading tools. Double-click any word on the page to look it up.
 const DICT = { cache: new Map(), panel: null, input: null, out: null, btn: null };
 
@@ -5084,14 +5305,14 @@ async function showWord(word) {
 }
 
 function openDictionary(word) {
-  if (document.body.classList.contains('exam-on')) return;
-  DICT.panel.hidden = false; DICT.btn.setAttribute('aria-expanded', 'true');
+  if (document.body.classList.contains('exam-on') || document.body.classList.contains('dict-min')) return;
+  DICT.panel.hidden = false; DICT.btn.setAttribute('aria-expanded', 'true'); DICT.wrap.classList.add('open'); placePanel();
   if (word != null) DICT.input.value = word;
   else { drawRecent(); DICT.input.focus(); }
 }
 function closeDictionary() {
   if (!DICT.panel || DICT.panel.hidden) return;
-  DICT.panel.hidden = true; DICT.btn.setAttribute('aria-expanded', 'false');
+  DICT.panel.hidden = true; DICT.btn.setAttribute('aria-expanded', 'false'); DICT.wrap?.classList.remove('open');
 }
 function drawRecent() {
   if (DICT.out.dataset.kind === 'word') return;
@@ -5101,7 +5322,7 @@ function drawRecent() {
     recent.length ? h('p', { className: 'dcoll' }, h('span', { className: 'dlabel' }, 'Recent'), recent.map(w => h('button', { type: 'button', className: 'chip', onclick: () => showWord(w) }, w))) : null].filter(Boolean));
 }
 
-function dictionaryTool(dock) {
+function dictionaryTool() {
   const book = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v16H7.5A2.5 2.5 0 0 0 5 20.5z" fill="currentColor" opacity=".25"/><path d="M5 20.5V4.5A2.5 2.5 0 0 1 7.5 2H20v16H7.5A2.5 2.5 0 0 0 5 20.5A2.5 2.5 0 0 0 7.5 23H20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 9h6M10 12.5h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   DICT.btn = h('button', { type: 'button', className: 'dictbtn', 'aria-expanded': 'false', 'aria-controls': 'dictpanel', 'aria-label': 'Dictionary',
     onclick: () => DICT.panel.hidden ? openDictionary() : closeDictionary() }, h('span', { innerHTML: book }), h('span', {}, 'Dictionary'));
@@ -5111,14 +5332,93 @@ function dictionaryTool(dock) {
   DICT.panel = h('section', { className: 'dictpanel', id: 'dictpanel', hidden: true, 'aria-label': 'Dictionary' },
     h('div', { className: 'dtop' }, h('b', {}, 'Dictionary'), h('button', { type: 'button', className: 'dclose', 'aria-label': 'Close dictionary', onclick: () => { closeDictionary(); DICT.btn.focus(); } }, '×')),
     form, DICT.out);
-  dock.prepend(DICT.btn);
-  document.body.append(DICT.panel);
+  DICT.wrap = h('div', { className: 'dictw' }, DICT.btn);
+  document.body.append(DICT.wrap, DICT.panel);
   DICT.panel.addEventListener('keydown', e => { if (e.key === 'Escape') { closeDictionary(); DICT.btn.focus(); } });
+  floatTool(DICT.wrap, 'dict', { handle: DICT.btn, label: 'Dictionary', icon: book, onHide: closeDictionary, onMove: () => { if (!DICT.panel.hidden) placePanel(); } });
+}
+
+// The panel opens beside the dictionary button, wherever it has been moved.
+function placePanel() {
+  const d = DICT.wrap.getBoundingClientRect(), P = DICT.panel.style;
+  P.top = P.bottom = P.left = P.right = '';
+  if (d.top > innerHeight / 2) P.bottom = Math.max(10, innerHeight - d.top + 10) + 'px'; else P.top = Math.min(innerHeight - 200, d.bottom + 10) + 'px';
+  if (innerWidth <= 600) { P.left = '10px'; P.right = '10px'; }
+  else P.left = Math.max(10, Math.min(d.left, innerWidth - Math.min(400, innerWidth - 36) - 10)) + 'px';
+}
+
+// A floating tool: drag its button to move it; its small × hides it to a tab on the nearest screen edge.
+// Each tool remembers its own place and whether it is hidden.
+function floatTool(el, key, { handle, label, icon, onHide, onMove }) {
+  el.classList.add('floattool');
+  const x = h('button', { type: 'button', className: 'toolx', 'aria-label': 'Hide the ' + label.toLowerCase(), title: 'Hide' }, '×');
+  const tab = h('button', { type: 'button', className: 'tooltab tab-' + key, hidden: true, 'aria-label': 'Show the ' + label.toLowerCase(), title: 'Show the ' + label.toLowerCase(), innerHTML: icon });
+  el.append(x); document.body.append(tab);
+  const P = 'tool.' + key;
+  const clamp = () => {
+    const pos = store.get(P + '.pos', null);
+    if (!pos) { el.style.left = el.style.top = el.style.bottom = ''; return; }
+    const r = el.getBoundingClientRect();
+    el.style.left = Math.max(6, Math.min(innerWidth - r.width - 6, pos.x * innerWidth)) + 'px';
+    el.style.top = Math.max(6, Math.min(innerHeight - r.height - 6, pos.y * innerHeight)) + 'px';
+    el.style.bottom = 'auto';
+  };
+  const placeTab = () => {
+    const pos = store.get(P + '.pos', null), r = el.getBoundingClientRect();
+    const right = pos ? pos.x + r.width / innerWidth / 2 > 0.5 : false;
+    let y = pos ? pos.y * innerHeight + 22 : innerHeight - 40;
+    // Two tabs on the same edge must not sit on top of each other.
+    const other = [...document.querySelectorAll('.tooltab')].find(t => t !== tab && !t.hidden && t.classList.contains('right') === right);
+    if (other && Math.abs(parseFloat(other.style.top) - y) < 64) y = parseFloat(other.style.top) - 66;
+    tab.classList.toggle('right', right); tab.style.top = Math.max(80, Math.min(innerHeight - 40, y)) + 'px';
+  };
+  const setMin = (on, focus = true) => {
+    store.set(P + '.min', on); document.body.classList.toggle(key + '-min', on);
+    if (on) { onHide?.(); placeTab(); }
+    el.hidden = on; tab.hidden = !on;
+    if (on) { if (focus) tab.focus(); } else { clamp(); if (focus) handle.focus(); }
+  };
+  x.addEventListener('click', e => { e.stopPropagation(); setMin(true); });
+  tab.addEventListener('click', () => setMin(false));
+  // Press and drag the button to move it; a press without moving is a normal click.
+  let drag = null, moved = false;
+  const move = e => {
+    if (!drag || e.pointerId !== drag.id) return;
+    if (!moved && Math.hypot(e.clientX - drag.sx, e.clientY - drag.sy) < 6) return;
+    if (!moved) { moved = true; el.classList.add('dragging'); }
+    e.preventDefault();
+    el.style.left = Math.max(6, Math.min(innerWidth - drag.w - 6, e.clientX - drag.dx)) + 'px';
+    el.style.top = Math.max(6, Math.min(innerHeight - drag.h - 6, e.clientY - drag.dy)) + 'px';
+    el.style.bottom = 'auto'; onMove?.();
+  };
+  const end = e => {
+    if (!drag || e.pointerId !== drag.id) return;
+    if (moved) { const b = el.getBoundingClientRect(); store.set(P + '.pos', { x: b.left / innerWidth, y: b.top / innerHeight }); el.classList.remove('dragging'); }
+    drag = null; removeEventListener('pointermove', move); removeEventListener('pointerup', end); removeEventListener('pointercancel', end);
+  };
+  handle.addEventListener('pointerdown', e => {
+    if (e.button !== 0) return;
+    const r = el.getBoundingClientRect(); drag = { sx: e.clientX, sy: e.clientY, dx: e.clientX - r.left, dy: e.clientY - r.top, w: r.width, h: r.height, id: e.pointerId }; moved = false;
+    addEventListener('pointermove', move, { passive: false }); addEventListener('pointerup', end); addEventListener('pointercancel', end);
+  });
+  // A drag must not also count as a click on the button.
+  handle.addEventListener('click', e => { if (moved) { e.stopImmediatePropagation(); e.preventDefault(); moved = false; } }, true);
+  // Keyboard: Alt + arrow keys move the tool.
+  handle.addEventListener('keydown', e => {
+    const k = { ArrowLeft: [-20, 0], ArrowRight: [20, 0], ArrowUp: [0, -20], ArrowDown: [0, 20] }[e.key]; if (!k || !e.altKey) return;
+    e.preventDefault(); const b = el.getBoundingClientRect();
+    store.set(P + '.pos', { x: (b.left + k[0]) / innerWidth, y: (b.top + k[1]) / innerHeight }); clamp(); onMove?.();
+  });
+  addEventListener('resize', () => { clamp(); onMove?.(); });
+  // A tool that grows (the highlighter opening its colours) stays on screen.
+  new ResizeObserver(() => { if (store.get(P + '.pos', null)) clamp(); }).observe(el);
+  requestAnimationFrame(clamp);
+  if (store.get(P + '.min', false)) setMin(true, false);
 }
 
 // Double-click a word in the page to look it up (not while highlighting, typing, paused or in Test mode).
 document.addEventListener('dblclick', e => {
-  if (HL.on || document.body.classList.contains('exam-on') || document.body.classList.contains('paused')) return;
+  if (HL.on || ['exam-on', 'paused', 'dict-min'].some(c => document.body.classList.contains(c))) return;
   if (!e.target.closest?.('#app') || e.target.closest('input,textarea,select,button,a,canvas,.board')) return;
   const word = String(getSelection()).trim();
   if (/^[A-Za-z][A-Za-z'’-]{0,40}$/.test(word)) showWord(word);
@@ -5307,15 +5607,32 @@ async function imagesToText(images, progress) {
       return parts.join('\n\n');
     }
   }
-  progress('Loading text recognition…');
+  // On-device recognition: two workers share the pages, and each loads the English data only once.
+  progress('Loading text recognition (first time only takes longer)…');
   await loadScript(LIB.ocr);
-  const parts = [];
-  for (let i = 0; i < images.length; i++) {
-    progress(`Recognising text on page ${i + 1} of ${images.length}…`);
-    const r = await Tesseract.recognize(images[i], 'eng');
-    parts.push(r.data.text);
-  }
-  return parts.join('\n\n');
+  const n = Math.min(2, images.length), workers = await Promise.all(Array.from({ length: n }, () => Tesseract.createWorker('eng')));
+  const out = new Array(images.length); let next = 0, done = 0;
+  try {
+    await Promise.all(workers.map(async w => {
+      while (next < images.length) {
+        const i = next++;
+        out[i] = (await w.recognize(images[i])).data.text;
+        progress(`Reading the scan: ${++done} of ${images.length} pages done…`);
+      }
+    }));
+  } finally { workers.forEach(w => w.terminate()); }
+  return cleanOcr(out.join('\n\n'));
+}
+
+// Removes the noise text recognition leaves behind: page numbers, running headers and garbled lines.
+function cleanOcr(text) {
+  return text.split('\n').filter(line => {
+    const t = line.trim();
+    if (!t) return true;
+    if (/^\d{1,3}$/.test(t)) return false;
+    const words = t.split(/\s+/), real = words.filter(w => /^[A-Za-z][a-z'’-]*[.,;:!?)]?$|^\(?[A-Za-z]?[a-z]+$|^\d{1,2}[.)]?$|^[A-H][.)]?$/.test(w)).length;
+    return words.length < 3 || real / words.length >= 0.5;
+  }).join('\n').replace(/\n{3,}/g, '\n\n');
 }
 
 // Turns raw test text into the studio format: Teacher VMQ where available, otherwise a rule-based guess.
@@ -5332,7 +5649,14 @@ async function toStudioFormat(raw, title, progress) {
 const looksFormatted = t => /^##\s*Passage/im.test(t) && /^###\s*Questions/im.test(t) && /^Type:/im.test(t);
 
 function splitPassages(raw) {
-  const key = raw.match(/\n\s*(answer key|answers|key to answers|answer sheet key)\b[\s\S]*$/i)?.[0] || '';
+  let key = raw.match(/\n\s*(answer key|answers|key to answers|answer sheet key|đáp án)\b[\s\S]*$/i)?.[0] || '';
+  if (!key) {
+    // No heading found (often a scanning slip): take the run of short numbered answers at the very end.
+    const L = raw.split('\n'), keyLike = /^(?:\s*\d{1,2}[.):]?\s+[^\d\n]{1,30}?(?=\s+\d{1,2}[.):]?\s|\s*$))+\s*$/;
+    let i = L.length - 1, found = 0;
+    while (i >= 0 && (!L[i].trim() || (keyLike.test(L[i]) && L[i].trim().split(/\s+/).length <= 40))) { found += (L[i].match(/\d{1,2}[.):]?\s+\S/g) || []).length; i--; }
+    if (found >= 3) key = '\n' + L.slice(i + 1).join('\n');
+  }
   const body = key ? raw.slice(0, raw.length - key.length) : raw;
   const chunks = body.split(/(?=^\s*(?:READING PASSAGE|Reading Passage|PASSAGE|Passage|SECTION|Section)\s+\d+\b)/m).filter(c => c.trim().length > 200);
   return { chunks: chunks.length ? chunks : [body], key };
@@ -5561,6 +5885,550 @@ window.SPEAKING = [
    p3: ['How have families changed in your country over the last 30 years?', 'Should grown-up children live with their parents?', 'Who should look after elderly people: families or the state?', 'Why are families getting smaller?', 'How do parents influence their children\'s careers?', 'Is it better to grow up with brothers and sisters?', 'Should fathers and mothers share childcare equally?', 'What can young people learn from older generations?', 'Do working parents spend enough time with their children?', 'How important are family traditions today?'],
    ideas: ['Who, and what are they like?', 'Something they did that you will never forget', 'What you have in common and how you differ', 'Then vs now in your family', 'What you have learned from them', 'Traditions and celebrations'] }
 ];
+
+// Meaning and an example for every useful phrase, shown when a student taps the phrase.
+window.PHRASES = {
+ 'keep in touch': ['to stay in contact with someone', 'Even though she moved to Da Nang, we keep in touch through video calls.'],
+ 'get along well': ['to have a friendly, easy relationship', 'My roommate and I get along well because we are both quite relaxed.'],
+ 'a close-knit group': ['a small group of people who care about and support each other', 'At university I belonged to a close-knit group of five friends.'],
+ 'drift apart': ['to slowly become less close, often without a clear reason', 'We drifted apart after secondary school because we went to different cities.'],
+ 'have a lot in common': ['to share many interests or opinions', 'We have a lot in common, especially our love of football.'],
+ 'someone to rely on': ['a person you can trust to help you', 'My best friend is someone to rely on whenever I have a problem.'],
+ 'work up a sweat': ['to exercise hard enough to sweat', 'A game of badminton is a great way to work up a sweat after work.'],
+ 'stay in shape': ['to keep your body fit and healthy', 'I go jogging three times a week to stay in shape.'],
+ 'a team player': ['someone who works well with others towards a shared goal', 'Football taught me how to be a team player.'],
+ 'take up a sport': ['to start doing a sport regularly', 'I would love to take up swimming next summer.'],
+ 'neck and neck': ['exactly level in a race or competition', 'The two teams were neck and neck until the final minute.'],
+ 'a confidence boost': ['something that makes you feel more sure of yourself', 'Winning my first race gave me a real confidence boost.'],
+ 'go out of style': ['to stop being fashionable', 'Skinny jeans seem to have gone out of style recently.'],
+ 'dress to impress': ['to wear smart clothes so that people notice you positively', 'I always dress to impress for job interviews.'],
+ 'a timeless piece': ['a piece of clothing that never looks old-fashioned', 'A plain white shirt is a timeless piece that goes with everything.'],
+ 'second-hand clothes': ['clothes that someone else has owned and worn before', 'More young people are buying second-hand clothes to save money and the planet.'],
+ 'suit someone': ['to look good on a particular person', 'Bright colours really suit my sister.'],
+ 'follow the latest trends': ['to wear whatever is currently fashionable', 'I don\'t really follow the latest trends; I prefer simple clothes.'],
+ 'off the beaten track': ['in a quiet place that few tourists visit', 'We found a small village off the beaten track in Ha Giang.'],
+ 'broaden my horizons': ['to experience new things and learn more about the world', 'Studying abroad would really broaden my horizons.'],
+ 'a tight budget': ['very little money to spend', 'As a student, I usually travel on a tight budget.'],
+ 'soak up the atmosphere': ['to enjoy the feeling of a place by spending time in it', 'We sat in a café to soak up the atmosphere of the old quarter.'],
+ 'a hidden gem': ['a great place that not many people know about', 'This little beach is a hidden gem that most tourists never find.'],
+ 'recharge my batteries': ['to rest and get your energy back', 'A weekend in the mountains helps me recharge my batteries.'],
+ 'a bustling city': ['a busy, lively city full of people and activity', 'Ho Chi Minh City is a bustling city that never seems to sleep.'],
+ 'a sleepy town': ['a quiet town where not much happens', 'My grandparents live in a sleepy town by the river.'],
+ 'go downhill': ['to become worse over time', 'The old market has gone downhill since the new mall opened.'],
+ 'a sense of community': ['a feeling that people in a place belong together and help each other', 'There is a strong sense of community in my neighbourhood.'],
+ 'urban sprawl': ['the uncontrolled spread of a city into the countryside', 'Urban sprawl has replaced many rice fields around Hanoi.'],
+ 'the hustle and bustle': ['the noise and busy activity of a place', 'I sometimes need a break from the hustle and bustle of city life.'],
+ 'a heavy workload': ['a large amount of work to do', 'I have a heavy workload this semester with five assignments.'],
+ 'meet a deadline': ['to finish something by the time it is due', 'I stayed up late to meet the deadline for my report.'],
+ 'work-life balance': ['a healthy balance between time at work and personal time', 'A good work-life balance matters more to me than a high salary.'],
+ 'hands-on experience': ['experience gained by actually doing something, not just studying it', 'My internship gave me hands-on experience in marketing.'],
+ 'climb the career ladder': ['to move up to more senior jobs over time', 'Many young graduates want to climb the career ladder quickly.'],
+ 'burn the midnight oil': ['to work or study late into the night', 'I burned the midnight oil before my final exams.'],
+ 'a balanced diet': ['a diet with the right mix of different healthy foods', 'Eating a balanced diet gives me more energy.'],
+ 'a sweet tooth': ['a strong liking for sweet food', 'I have a sweet tooth, so I can never say no to cake.'],
+ 'home-cooked meals': ['food made at home rather than bought', 'Nothing beats my mother\'s home-cooked meals.'],
+ 'mouth-watering': ['looking or smelling so good that you want to eat it', 'The smell of grilled pork in the street is mouth-watering.'],
+ 'grab a bite': ['to eat something quickly', 'Let\'s grab a bite before the movie starts.'],
+ 'eat out': ['to eat at a restaurant instead of at home', 'My family usually eats out on Sunday evenings.'],
+ 'cutting-edge': ['the newest and most advanced', 'The hospital uses cutting-edge equipment.'],
+ 'user-friendly': ['easy for people to use', 'The app is so user-friendly that my grandmother can use it.'],
+ 'glued to the screen': ['looking at a screen for a long time without stopping', 'Teenagers are often glued to the screen late at night.'],
+ 'tech-savvy': ['good at understanding and using technology', 'My younger brother is much more tech-savvy than me.'],
+ 'go viral': ['to spread very quickly and widely online', 'His cooking video went viral overnight.'],
+ 'a double-edged sword': ['something that has both good and bad effects', 'Social media is a double-edged sword for young people.'],
+ 'carbon footprint': ['the amount of carbon dioxide a person\'s activities produce', 'Cycling to school helps reduce my carbon footprint.'],
+ 'go green': ['to start living in a more environmentally friendly way', 'Many cafés have gone green by banning plastic straws.'],
+ 'single-use plastic': ['plastic made to be used once and then thrown away', 'The city plans to ban single-use plastic bags.'],
+ 'renewable energy': ['energy from sources that do not run out, such as sun and wind', 'Vietnam is investing more in renewable energy like solar power.'],
+ 'raise awareness': ['to help people know more about a problem', 'The campaign aims to raise awareness of air pollution.'],
+ 'take action': ['to do something to deal with a problem', 'Governments need to take action on climate change now.'],
+ 'catchy tune': ['a melody that is easy to remember', 'The song has such a catchy tune that I hum it all day.'],
+ 'tone-deaf': ['unable to sing or hear the difference between musical notes', 'I love karaoke, even though I\'m completely tone-deaf.'],
+ 'an acquired taste': ['something you only start to like after trying it several times', 'Jazz was an acquired taste for me.'],
+ 'live performance': ['music played in front of an audience, not recorded', 'Nothing compares to the energy of a live performance.'],
+ 'put me in a good mood': ['to make me feel happy', 'Upbeat songs always put me in a good mood.'],
+ 'on repeat': ['played again and again', 'I\'ve had that album on repeat all week.'],
+ 'a page-turner': ['a book so exciting that you want to keep reading', 'The novel was a real page-turner; I finished it in two days.'],
+ 'a bookworm': ['a person who loves reading', 'I was a bookworm as a child and always had a book in my bag.'],
+ 'get lost in a book': ['to be so involved in a book that you forget everything else', 'On rainy days I love to get lost in a book.'],
+ 'read between the lines': ['to understand a hidden meaning that is not stated directly', 'If you read between the lines, the story is really about loneliness.'],
+ 'a must-read': ['a book that everyone should read', 'This book is a must-read for anyone interested in history.'],
+ 'broaden my mind': ['to help me understand more ideas and points of view', 'Reading about other cultures has broadened my mind.'],
+ 'get into shape': ['to become fit, usually after being unfit', 'I joined a gym to get into shape before summer.'],
+ 'a sedentary lifestyle': ['a way of living with very little physical activity', 'Office work often leads to a sedentary lifestyle.'],
+ 'under the weather': ['feeling slightly ill', 'I\'m feeling a bit under the weather today, so I\'ll stay home.'],
+ 'cut down on': ['to eat, drink or do less of something', 'I\'m trying to cut down on sugary drinks.'],
+ 'peace of mind': ['a feeling of being calm and not worried', 'Having health insurance gives me peace of mind.'],
+ 'burn out': ['to become exhausted from working too hard for too long', 'If you never take a break, you will burn out.'],
+ 'shop around': ['to compare prices in different shops before buying', 'I always shop around before buying a new phone.'],
+ 'a bargain': ['something bought for much less than its usual price', 'This jacket was a real bargain at half price.'],
+ 'impulse buying': ['buying things suddenly without planning to', 'Online sales encourage impulse buying.'],
+ 'window shopping': ['looking at things in shops without buying anything', 'We spent the afternoon window shopping in the mall.'],
+ 'break the bank': ['to cost too much money', 'A good meal here won\'t break the bank.'],
+ 'value for money': ['worth the price you pay', 'Local markets offer great value for money.'],
+ 'take after someone': ['to look or behave like an older family member', 'I take after my father; we are both very patient.'],
+ 'a close-knit family': ['a family whose members are very close and supportive', 'I come from a close-knit family that eats dinner together every night.'],
+ 'bring up': ['to care for and raise a child until they are an adult', 'I was brought up by my grandparents.'],
+ 'look up to': ['to admire and respect someone', 'I have always looked up to my older sister.'],
+ 'run in the family': ['to be common among members of a family', 'Musical talent runs in the family.'],
+ 'quality time': ['time spent giving someone your full attention', 'I try to spend quality time with my parents at weekends.']
+};
+
+</script>
+<script>
+// Model answers for every writing question: one at band 7.5 and one at band 9.0, with short examiner notes.
+// Keys match the order of TASK1 (t1-n) and TASK2 (t2-n).
+window.WSAMPLES = {
+'t1-0': {
+b75: `The bar chart compares the ways in which students at a university got to campus in 2015 and 2025.
+
+Overall, the motorbike remained the most common way to travel, but its share fell sharply, mainly because of the new metro, which did not exist in 2015.
+
+In 2015, more than half of the students (58%) went to university by motorbike. Buses were the second most popular option at 21%, while walking and cycling were chosen by 12% and 9% respectively.
+
+By 2025, the proportion of motorbike users had dropped to 34%. The metro, which was not available ten years earlier, was used by 27% of students, making it the second most popular choice. The figure for buses decreased slightly to 18%, and walking also fell a little to 10%. In contrast, cycling went up slightly from 9% to 11%.
+
+In conclusion, there was a clear move away from motorbikes, and the metro became an important way for students to reach the campus.`,
+n75: ['Clear overview and accurate figures, so Task Achievement is strong.', 'Organisation is logical, but linking is a little mechanical ("In contrast", "In conclusion").', 'Vocabulary is accurate but plain; the same verbs (fell, went up, decreased) are repeated.'],
+b9: `The bar chart illustrates how students at one university commuted to campus in 2015 and in 2025.
+
+The most striking change over the decade was the arrival of the metro, which drew a substantial share of students away from motorbikes. Even so, motorbikes remained the single most popular means of transport in both years.
+
+In 2015, motorbikes dominated, accounting for 58% of journeys, almost three times the share of buses (21%), the next most common option. Walking and cycling played a relatively minor role, at 12% and 9% respectively, and the metro had not yet opened.
+
+Ten years later, the picture was considerably more balanced. Motorbike use had fallen by 24 percentage points to 34%, while the newly built metro had captured 27% of students, overtaking the bus, whose share slipped to 18%. Walking declined marginally to 10%, whereas cycling was the only traditional mode to gain ground, edging up to 11%.
+
+In short, the introduction of the metro reshaped student travel, eroding the dominance of motorbikes and spreading journeys more evenly across different forms of transport.`,
+n9: ['The overview identifies the key feature (the metro) and the constant (motorbikes stay first).', 'Comparisons are precise: "almost three times", "fell by 24 percentage points".', 'Wide, natural range of vocabulary: dominated, captured, overtaking, eroding, edging up.']
+},
+'t1-1': {
+b75: `The bar chart shows how an average household in one city spent its money in 2005 and 2025.
+
+Overall, food was the biggest expense in both years, although its share went down a lot. Spending on housing and education increased, while transport and leisure stayed almost the same.
+
+In 2005, food took up 41% of household spending, which was much higher than any other category. Housing was second at 22%, followed by transport at 14%, leisure at 13% and education at 10%.
+
+By 2025, the share spent on food had fallen to 29%, only one point more than housing, which rose to 28%. Education also became more important, increasing from 10% to 17%. On the other hand, the figures for transport and leisure hardly changed, with transport dropping by just 1% to 13% and leisure remaining at 13%.
+
+To sum up, households spent a smaller part of their budget on food in 2025 and more on their homes and on education.`,
+n75: ['Covers every category with correct data and a clear overview.', 'Good paragraphing, though the final summary repeats the overview.', '"dropping by just 1%" should be "1 percentage point"; precision slips like this keep it below band 8.'],
+b9: `The chart compares the way an average household in one city allocated its spending in 2005 and 2025.
+
+Over the twenty-year period, the household budget became noticeably more evenly distributed. Food, while still the largest single expense, lost much of its lead, as housing and education absorbed a growing share of income.
+
+In 2005, food accounted for 41% of spending, nearly double the next category, housing (22%). Transport and leisure took similar portions, at 14% and 13% respectively, and education represented the smallest share, at 10%.
+
+By 2025, the proportion devoted to food had dropped by twelve percentage points to 29%, leaving it only marginally ahead of housing, which had climbed to 28%. Education saw the most significant relative growth, rising by seven points to 17% and overtaking both transport and leisure. These last two categories, by contrast, remained remarkably stable: transport dipped by a single point to 13%, while leisure was unchanged at 13%.
+
+Taken together, the figures suggest that households came to spend less of their income on basic needs such as food and more on accommodation and their children's education.`,
+n9: ['Overview captures the overall trend ("more evenly distributed"), not just individual changes.', 'Accurate use of "percentage points" and relative comparisons ("nearly double").', 'Sophisticated but natural cohesion: "These last two categories, by contrast", "Taken together".']
+},
+'t1-2': {
+b75: `The bar chart compares the number of visitors to three museums, a history museum, an art museum and a science museum, in 2019 and 2024.
+
+Overall, the history museum was the most popular in 2019 but lost visitors, while the other two museums became more popular. The science museum had the biggest growth.
+
+In 2019, the history museum attracted 420,000 visitors, which was far more than the art museum (280,000) and the science museum (190,000).
+
+By 2024, the number of visitors to the history museum had decreased to 365,000. In contrast, the art museum saw a small rise to 310,000. The most dramatic change was at the science museum, where visitor numbers almost doubled to 335,000. As a result, the science museum moved from last place to second place, overtaking the art museum.
+
+In summary, although the history museum was still the most visited in 2024, the gap between the three museums became much smaller.`,
+n75: ['Accurate data and a good overview with the main trends.', 'Clear structure, but the overview and conclusion say similar things.', 'Some good phrases ("the most dramatic change", "overtaking"), though the range is limited.'],
+b9: `The chart shows visitor numbers at three museums, devoted to history, art and science, in 2019 and 2024.
+
+While the history museum remained the most visited of the three, its popularity waned over the period, whereas both the art and science museums gained visitors. The science museum's growth was by far the most remarkable.
+
+In 2019, the history museum was the clear leader, welcoming 420,000 people, roughly 50% more than the art museum (280,000) and more than twice as many as the science museum (190,000).
+
+Five years later, attendance at the history museum had fallen by 55,000 to 365,000. The art museum, by contrast, enjoyed a modest increase of 30,000, reaching 310,000. The science museum, however, saw its visitor numbers surge by 145,000 to 335,000, an increase of more than three quarters, which lifted it from third to second place and left it just 30,000 short of the history museum.
+
+Overall, the figures point to a narrowing gap between the three institutions, with interest shifting noticeably towards science.`,
+n9: ['Precise calculations ("roughly 50% more", "more than three quarters") show strong analysis.', 'Highlights rank changes and the narrowing gap, the most significant features.', 'Varied, accurate vocabulary: waned, welcoming, surge, just 30,000 short of.']
+},
+'t1-3': {
+b75: `The line graph shows how many people visited three beaches in one province, North Beach, Bamboo Bay and Rocky Point, between 2000 and 2025.
+
+Overall, North Beach was always the most popular beach and had the biggest increase. Bamboo Bay grew steadily, while Rocky Point rose at first and then declined.
+
+In 2000, North Beach had 120,000 visitors, compared with 80,000 at Bamboo Bay and 40,000 at Rocky Point. North Beach grew quickly to 260,000 in 2015. It then fell to 180,000 in 2020, but recovered strongly to reach a peak of 300,000 in 2025.
+
+Bamboo Bay increased slowly over the period. After staying at around 90,000 to 95,000 between 2005 and 2010, it rose to 170,000 in 2025.
+
+Rocky Point went up from 40,000 to 100,000 in 2010, which was its highest point. After that, the number of visitors dropped gradually and was only 60,000 in 2025.
+
+In conclusion, North Beach and Bamboo Bay became more popular, but Rocky Point lost visitors after 2010.`,
+n75: ['All three lines are described accurately, with key peaks and the 2020 drop.', 'Logical one-paragraph-per-beach structure, although it compares the beaches less in the body.', 'Vocabulary is clear but repetitive (rose, went up, increased).'],
+b9: `The line graph charts the number of visitors to three beaches in one province, North Beach, Bamboo Bay and Rocky Point, at five-year intervals from 2000 to 2025.
+
+North Beach attracted the most visitors throughout and recorded by far the largest overall rise, despite a sharp dip in 2020. Bamboo Bay grew steadily, if more modestly, while Rocky Point followed a rise-and-fall pattern, ending only slightly above where it began.
+
+North Beach started at 120,000 visitors and climbed rapidly to 260,000 by 2015. Numbers then slumped to 180,000 in 2020, possibly reflecting a temporary disruption to tourism, before rebounding to a peak of 300,000 in 2025, two and a half times the 2000 figure.
+
+Bamboo Bay, which began at 80,000, fluctuated narrowly between 90,000 and 110,000 until 2015, after which it gained momentum, reaching 170,000 by the end of the period. Notably, it was the only beach whose visitor numbers increased in 2020.
+
+Rocky Point, the least visited beach, saw numbers rise from 40,000 to a high of 100,000 in 2010, but they declined steadily thereafter, falling to 60,000 in 2025, when it was overtaken many times over by the other two.`,
+n9: ['Overview describes all three patterns concisely, including the exception.', 'Insightful detail: Bamboo Bay was the only beach to grow in 2020; "two and a half times" the start figure.', 'Advanced, accurate language: slumped, rebounding, gained momentum, thereafter. The speculation is cautious ("possibly").']
+},
+'t1-4': {
+b75: `The pie charts compare the sources used to produce electricity in one country in 2000 and 2025.
+
+Overall, coal was the main source in both years, but its share fell a lot. At the same time, solar and wind power became much more important.
+
+In 2000, coal produced more than half of the country's electricity (52%). Hydro was the second biggest source at 26%, followed by gas at 18%. Solar and wind were very small, providing only 1% and 3% of the total.
+
+In 2025, the share of coal had dropped to 30%, although it was still the largest source. Gas increased slightly to 22%, while hydro decreased to 20%. The biggest changes were in renewable energy: solar rose from 1% to 16%, and wind went up from 3% to 12%.
+
+In conclusion, the country depended less on coal in 2025 and used a wider mix of energy sources, especially solar and wind.`,
+n75: ['Accurate figures and a clear overview of the main shift.', 'Good grouping of renewables in one sentence.', '"fell a lot" and "very small" are informal; more precise academic vocabulary would raise the score.'],
+b9: `The two pie charts show the proportion of a country's electricity generated from five sources in 2000 and 2025.
+
+The most significant development over the period was a marked shift away from coal towards renewable energy, particularly solar and wind, resulting in a far more diverse energy mix by 2025.
+
+In 2000, coal was the dominant source, supplying just over half of all electricity (52%). Hydroelectric power made up roughly a quarter (26%), and gas contributed 18%. Solar and wind were negligible, together accounting for a mere 4%.
+
+By 2025, coal's share had shrunk to 30%, and although it remained the largest single source, it no longer provided the majority of the country's power. Solar recorded the most dramatic growth, rising sixteenfold from 1% to 16%, while wind quadrupled to 12%. Gas edged up to 22%, overtaking hydro, whose contribution fell to 20%.
+
+In sum, the country became considerably less reliant on coal, with solar and wind together generating more than a quarter of its electricity by 2025.`,
+n9: ['Overview names both the trend and its result (a more diverse mix).', 'Precise comparisons: "sixteenfold", "quadrupled", "together accounting for a mere 4%".', 'Excellent range and accuracy: negligible, shrunk, no longer provided the majority, edged up.']
+},
+'t1-5': {
+b75: `The table shows the percentage of people who own a smartphone, how much mobile data they use each month, and the percentage who shop online in five towns in 2025.
+
+Overall, Lakeside had the highest figures in all three categories, while Westbrook and Southvale were generally lower.
+
+In terms of smartphone ownership, Lakeside had the highest rate at 91%, followed by Eastfield (88%) and Northport (84%). Southvale and Westbrook had the lowest rates, at 79% and 76%.
+
+Lakeside also used the most mobile data, with 21 GB per month. Westbrook came second with 18 GB, even though it had the lowest smartphone ownership. The other towns used between 12 GB and 16 GB.
+
+As for online shopping, 72% of people in Lakeside shopped online, compared with 66% in Eastfield and 61% in Northport. Southvale and Westbrook had the lowest figures, at 58% and 54%.
+
+In conclusion, Lakeside was the most connected town, and Westbrook was unusual because people there used a lot of data but did not shop online very much.`,
+n75: ['Each category is covered with accurate figures and a sensible overview.', 'Noticing Westbrook as an exception shows good analysis.', 'Sentence patterns are repetitive ("had the highest", "had the lowest").'],
+b9: `The table presents data on smartphone ownership, average monthly mobile data use and the prevalence of online shopping in five towns in 2025.
+
+Lakeside stands out as the most digitally engaged town, leading on all three measures. The figures for the other towns broadly move together, with one notable exception: Westbrook combines the lowest rates of smartphone ownership and online shopping with unusually heavy data use.
+
+Smartphone ownership was high everywhere, ranging from 76% in Westbrook to 91% in Lakeside, with Eastfield (88%) and Northport (84%) close behind the leader and Southvale slightly lower at 79%.
+
+Online shopping largely mirrored these ownership levels. Lakeside again came first, with 72% of residents buying goods online, followed by Eastfield (66%), Northport (61%) and Southvale (58%), while Westbrook trailed at 54%.
+
+Data consumption, however, followed a different pattern. Although Lakeside topped the table at 21 GB per month, Westbrook, despite its low ownership rate, ranked second at 18 GB, well above Eastfield (16 GB), Northport (14 GB) and Southvale, the lowest at 12 GB. This suggests that Westbrook's smartphone owners use their devices intensively, but not primarily for shopping.`,
+n9: ['The overview groups the data and highlights the key exception.', 'Paragraphs are organised by pattern, not just by column, which is highly cohesive.', 'Precise, varied language: prevalence, mirrored, trailed, intensively. The interpretation is cautious and data-based.']
+},
+'t1-6': {
+b75: `The diagram shows the process of recycling glass bottles.
+
+Overall, there are eight stages in this cycle, starting with the collection of used bottles and ending with new bottles being sent to shops, where the process can begin again.
+
+First, used bottles are collected from people's homes and taken to a recycling plant. At the plant, the bottles are sorted by colour. After that, they are washed and their labels are removed.
+
+Next, the clean glass is crushed into small pieces. These pieces are then melted in a furnace at a very high temperature of 1,500°C, which turns them into liquid glass. This liquid glass is moulded into new bottles of the same shape as before.
+
+Finally, the new bottles are filled and sent to shops. After people use them, they can be collected again, so the process continues.
+
+In conclusion, recycling glass bottles is a continuous process that turns old bottles into new ones.`,
+n75: ['All eight stages are covered in the correct order with a clear overview.', 'Good use of the passive and sequencing words (first, next, finally).', 'Linking is accurate but predictable, and the conclusion adds little.'],
+b9: `The diagram illustrates the stages by which used glass bottles are recycled to produce new ones.
+
+The process is circular, consisting of eight stages that can be grouped into three phases: collection and preparation, reprocessing at high temperature, and redistribution, after which the cycle begins again.
+
+The process starts when used bottles are collected from households and transported to a recycling plant. There, they are sorted according to colour, presumably so that the recycled glass is of a consistent shade, and then washed, during which any labels are removed.
+
+Once cleaned, the bottles are crushed into small fragments, which are subsequently melted in a furnace heated to 1,500°C. The molten glass is then moulded into new bottles.
+
+In the final stage, these bottles are filled and dispatched to shops. When consumers have finished with them, the bottles re-enter the cycle at the collection stage, meaning that the same glass can, in principle, be reused indefinitely.`,
+n9: ['The overview groups eight steps into three phases, showing excellent organisation.', 'Varied passive structures and cohesive devices: "Once cleaned", "which are subsequently", "There".', 'Precise vocabulary: fragments, molten, dispatched, re-enter the cycle.']
+},
+'t1-7': {
+b75: `The diagram shows the different stages in the life cycle of a frog.
+
+Overall, the frog goes through six main stages, from eggs to tadpoles and then to a young frog, which takes around three to four months. It is a cycle because the adult frog lays eggs again.
+
+The cycle begins when an adult frog lays eggs in a pond. After one to three weeks, the eggs hatch into tadpoles. At this stage, the tadpoles live in water, breathe through gills and eat plants.
+
+At about six weeks, the tadpoles start to grow back legs. Later, front legs appear and the tail becomes shorter.
+
+Finally, between 12 and 16 weeks, the young frog is ready to leave the water and live on land. When it becomes an adult, it lays eggs in a pond and the cycle starts again.
+
+In conclusion, a frog changes a lot in its life, from an egg in water to an animal that can live on land.`,
+n75: ['Accurate description of every stage with the time information.', 'Clear sequencing, but "changes a lot" is informal.', 'Slightly repetitive sentence openings; the conclusion is general.'],
+b9: `The diagram depicts the life cycle of a frog, from the laying of eggs to the emergence of a young frog onto land.
+
+The cycle comprises six stages and involves a dramatic transformation from an aquatic, plant-eating tadpole into a frog capable of living out of water, a process that takes roughly three to four months.
+
+The cycle commences when an adult frog lays its eggs in a pond. These hatch after one to three weeks, producing tadpoles which, at this point, are entirely aquatic, breathing through gills and feeding on plants.
+
+The tadpoles then begin to develop limbs: back legs grow at approximately six weeks, followed by front legs, at which stage the tail gradually shrinks.
+
+By 12 to 16 weeks, the metamorphosis is complete, and the young frog leaves the water. Once it reaches maturity, it returns to a pond to lay eggs of its own, thereby completing the cycle.`,
+n9: ['The overview summarises both the number of stages and the key change (aquatic to land).', 'Sophisticated linking: "at which stage", "thereby completing the cycle".', 'Topic-specific vocabulary used accurately: aquatic, limbs, metamorphosis, maturity.']
+},
+'t1-8': {
+b75: `The maps show how a seaside village changed between 2000 and today.
+
+Overall, the village has developed from a quiet farming and fishing area into a place for tourists, with a hotel, shops and a marina.
+
+In 2000, there was one road running from north to south through the middle of the village. To the west of the road there was farmland, and to the east there was a large forest. Near the beach, there were a few houses in the south-west and a fishing harbour in the south-east.
+
+Today, the farmland has been replaced by a hotel and a car park. A new road has been built from west to east across the village. The forest is now smaller, because shops have been built in its southern part. The housing area near the beach has become much bigger, and the fishing harbour has been turned into a marina.
+
+In conclusion, the village has changed a lot and is now much more focused on tourism.`,
+n75: ['All main changes are identified, with a clear overview.', 'Good use of the present perfect passive ("has been replaced", "has been built").', 'Location language is accurate but basic, and "changed a lot" is informal.'],
+b9: `The two maps compare a seaside village in 2000 with its present-day layout.
+
+Over the period, the village has been transformed from a small agricultural and fishing community into a tourist destination, with farmland and much of the forest giving way to commercial and leisure facilities.
+
+In 2000, a single north–south road divided the village. Farmland occupied the north-west, while a forest covered the north-east. Along the coast, a small cluster of houses stood to the west of the road, and a fishing harbour lay to the east.
+
+Today, the farmland has disappeared entirely, replaced by a hotel and an adjoining car park. A new east–west road now crosses the village, intersecting the original route. The forest has been roughly halved in size, its southern section having been cleared to make way for a row of shops. Nearer the beach, the residential area has doubled in size, stretching along the coast as far as the main road, and the fishing harbour has been converted into a marina, presumably for leisure boats.
+
+In short, the developments reflect a clear shift in the village's economy from primary industries to tourism.`,
+n9: ['The overview interprets the change (from farming and fishing to tourism).', 'Accurate, varied location and change language: occupied, adjoining, intersecting, roughly halved.', 'Complex structures used naturally, such as "its southern section having been cleared to make way for".']
+},
+'t1-9': {
+b75: `The line graph shows the number of students from one country who studied abroad between 2015 and 2025, and the pie chart shows where they studied in 2025.
+
+Overall, the number of students studying abroad increased over the period, despite a drop in 2021. In 2025, the students went to a variety of countries, and no single destination was dominant.
+
+In 2015, 42,000 students studied abroad. This number rose steadily to 63,000 in 2019. However, it fell to 48,000 in 2021, probably because of travel problems at that time. After that, the number increased quickly to 70,000 in 2023 and reached 86,000 in 2025, which was more than double the 2015 figure.
+
+According to the pie chart, Australia was the most popular destination in 2025, with 24% of students. Japan followed with 21%, and the United States and the United Kingdom attracted 18% and 15% respectively. Other countries made up the remaining 22%.
+
+In conclusion, studying abroad became more popular, and students chose many different countries.`,
+n75: ['Both charts are described accurately, with a combined overview.', 'Good comparison ("more than double the 2015 figure").', 'The explanation for 2021 is fine but informal ("travel problems"); vocabulary is adequate rather than precise.'],
+b9: `The line graph tracks the number of students from one country studying overseas between 2015 and 2025, while the pie chart breaks down their destinations in the final year.
+
+The number of students going abroad more than doubled over the decade, interrupted only by a temporary fall in 2021. By 2025, these students were spread fairly evenly across several destinations, with no single country attracting more than a quarter of them.
+
+In 2015, 42,000 students were studying abroad, a figure that climbed steadily to 63,000 by 2019. This upward trend was reversed in 2021, when numbers dropped to 48,000, but the decline proved short-lived: the figure recovered to 70,000 in 2023 and reached a peak of 86,000 in 2025.
+
+In terms of destinations, Australia was the most popular choice in 2025, attracting 24% of students, closely followed by Japan at 21%. The United States and the United Kingdom accounted for 18% and 15% respectively, meaning that English-speaking countries together took over half of all students. The remaining 22% studied in other countries.`,
+n9: ['The overview links both charts and highlights the key feature of each.', 'Adds valuable insight: English-speaking countries together took over half.', 'Fluent cohesion and precise phrasing: "proved short-lived", "breaks down", "closely followed by".']
+},
+
+'t2-0': {
+b75: `Some people think that university students should be free to study any subject they are interested in, while others believe they should only choose subjects that will be useful in the future. This essay will discuss both views before giving my opinion.
+
+On the one hand, there are good reasons for students to follow their interests. When people study something they enjoy, they are usually more motivated and work harder, so they often get better results. In addition, subjects such as history, literature or art help students to think critically and understand other cultures, which is valuable even if it does not lead directly to a job. For example, many successful managers studied philosophy or languages at university.
+
+On the other hand, many people argue that students should think about their future careers. University is expensive, and graduates need to find jobs to support themselves and their families. Subjects like engineering, medicine and computer science usually lead to well-paid jobs and also meet the needs of the economy. If too many students choose subjects with few job opportunities, they may struggle to find work after graduation.
+
+In my opinion, students should mainly be free to choose, but they should also consider their future. The best solution is for universities to give students clear information about job prospects for each subject, so they can make a sensible decision. A student who loves art, for instance, could combine it with design or marketing skills.
+
+In conclusion, although useful subjects can lead to good jobs, I believe students should be allowed to study what they like, as long as they make an informed choice.`,
+n75: ['Both views are discussed with relevant reasons and a clear opinion.', 'Well organised, but linking is formulaic ("On the one hand", "In addition", "In conclusion").', 'Good vocabulary (job prospects, informed choice), although some ideas could be developed further.'],
+b9: `Whether university students should pursue their personal interests or concentrate on subjects with obvious practical value is a question that divides opinion. While there is a strong case for prioritising employability, I believe that students' own interests should be the starting point, provided their choices are well informed.
+
+Those who favour "useful" subjects make a compelling economic argument. Higher education demands a considerable investment of time and money, and graduates in fields such as engineering, medicine or data science tend to find secure, well-paid employment more quickly. From a national perspective, steering students towards areas of skills shortage also helps the economy to remain competitive. Seen in this light, encouraging young people to study, say, medieval poetry may appear to be a luxury that neither they nor society can afford.
+
+However, this view rests on two questionable assumptions. The first is that we can reliably predict which subjects will be "useful". In a labour market being reshaped by automation, specific technical knowledge can become obsolete within a decade, whereas the abilities developed in the humanities, such as analysing evidence, constructing arguments and writing clearly, remain in demand across many professions. The second is that motivation does not matter. Students who are genuinely engaged with their subject tend to learn more deeply and achieve more, while those pushed into a discipline they dislike may underperform or drop out altogether.
+
+For these reasons, I would argue that students should be free to follow their interests, but that universities have a responsibility to make the consequences of that choice transparent, for example by publishing graduate employment data and offering flexible combinations of subjects.
+
+In conclusion, practical considerations are important, but a well-informed student who studies what genuinely interests them is likely to benefit both themselves and society in the long run.`,
+n9: ['A clear, nuanced position runs through the whole essay.', 'The counter-argument is challenged critically ("rests on two questionable assumptions").', 'Sophisticated, natural language: compelling, steering students towards, obsolete, transparent.']
+},
+'t2-1': {
+b75: `Traffic congestion has become a serious problem in many cities around the world. This essay will look at the main causes of this problem and suggest some possible solutions.
+
+There are several reasons why traffic is getting worse. The main cause is the rapid growth of the population in cities, as many people move from rural areas to find work. As a result, there are more vehicles on the roads every year. In addition, public transport in many cities is not good enough, so people prefer to use their own cars or motorbikes. For example, in some cities buses are often crowded and do not run on time. Another reason is poor city planning, because offices, schools and shopping centres are often concentrated in the city centre, which means everyone travels to the same area at the same time.
+
+However, there are some measures that could help to solve this problem. Firstly, governments should invest more money in public transport, such as metro systems and modern bus networks, to make them faster, cheaper and more reliable. If public transport is convenient, more people will leave their cars at home. Secondly, cities could introduce charges for driving in the centre during busy hours, as London has done. This would encourage people to travel at different times or use other forms of transport. Finally, companies could allow employees to work flexible hours or work from home on some days, which would reduce the number of people travelling in the rush hour.
+
+In conclusion, traffic congestion is mainly caused by population growth, poor public transport and bad planning. However, by improving public transport, charging drivers and encouraging flexible working, cities can reduce this problem.`,
+n75: ['Fully answers both parts with relevant causes and matching solutions.', 'Clear organisation, but heavy use of "Firstly / Secondly / Finally".', 'Examples (buses, London) support the ideas; vocabulary is good but not wide-ranging.'],
+b9: `Gridlocked streets have become an everyday feature of urban life in many parts of the world, costing commuters time, damaging health and hampering economic activity. This essay argues that the problem stems largely from rapid urban growth outpacing infrastructure, and that it can be eased through a combination of better public transport, pricing measures and smarter planning.
+
+The most fundamental cause is the speed at which cities are expanding. As people migrate from rural areas in search of work, and as rising incomes put cars and motorbikes within reach of more households, the number of vehicles grows far faster than roads can be built. This pressure is compounded by inadequate public transport: where buses are slow, unreliable or overcrowded, private vehicles become the rational choice for anyone who can afford one. Finally, many cities concentrate jobs, schools and services in a single central district, so that vast numbers of people travel in the same direction at the same time of day.
+
+Tackling congestion therefore requires action on several fronts. The priority should be investment in fast, affordable mass transit, such as metro lines and dedicated bus lanes, since people will only abandon their vehicles if a genuinely better alternative exists. This can be reinforced by congestion charges, which make drivers pay for the cost they impose on others and, as cities such as London and Singapore have shown, can cut traffic in central areas significantly. In the longer term, urban planners should encourage mixed-use neighbourhoods where housing, workplaces and shops sit close together, reducing the need for long journeys, while employers can help by spreading demand through flexible hours and remote working.
+
+In conclusion, congestion is the predictable result of cities growing faster than their transport systems. No single measure will solve it, but a coordinated strategy that makes public transport attractive and private driving more costly can keep cities moving.`,
+n9: ['Causes and solutions are explicitly linked, and the thesis is clear from the start.', 'Ideas are fully developed and explained ("the rational choice", "the cost they impose on others").', 'Natural, precise collocations: outpacing infrastructure, compounded by, on several fronts, mixed-use neighbourhoods.']
+},
+'t2-2': {
+b75: `Nowadays, more and more people are working from home instead of going to an office. In my opinion, the advantages of this trend are greater than the disadvantages.
+
+There are several important benefits of remote working. Firstly, employees save a lot of time and money because they do not need to travel to work every day. For example, someone who used to spend two hours a day in traffic can use this time to rest, exercise or spend time with their family. Secondly, working from home gives people more flexibility. Parents can look after their children more easily, and people can organise their work around their personal needs. Finally, companies can save money on office rent and electricity, and they can hire talented people who live in other cities or even other countries.
+
+However, there are also some disadvantages. Some people feel lonely when they work at home because they do not see their colleagues. It can also be harder to communicate and work as a team, especially for new employees who need guidance. In addition, some people find it difficult to separate their work from their private life, so they end up working longer hours.
+
+Although these problems are real, I believe they can be solved. Companies can organise regular online meetings and invite staff to the office once or twice a week to build relationships. Employees can also set clear working hours and create a separate workspace at home.
+
+In conclusion, while remote working has some drawbacks such as loneliness and communication problems, I believe its benefits for both employees and employers are more significant.`,
+n75: ['A clear position, with advantages and disadvantages both covered.', 'Explaining how the disadvantages can be solved supports the opinion well.', 'Accurate language, but linking is mechanical and some vocabulary is simple (a lot of, harder).'],
+b9: `The rapid spread of remote working, accelerated by recent advances in communication technology, has transformed the way millions of people earn their living. Although this shift brings genuine challenges, I believe its advantages, for individuals and organisations alike, clearly outweigh its drawbacks.
+
+For employees, the most immediate benefit is the elimination of the daily commute. Hours once lost in traffic can instead be devoted to rest, exercise or family, and the savings on transport and meals can be considerable. Remote work also offers a degree of autonomy that rigid office schedules rarely allow, enabling parents, carers and people with disabilities to participate fully in the workforce. Employers gain as well: they can reduce spending on office space and, crucially, recruit from a far wider talent pool rather than being limited to candidates who live within commuting distance.
+
+The disadvantages should not be dismissed. Working in isolation can be lonely, and the informal conversations that spark ideas and help newcomers learn from experienced colleagues are hard to replicate through a screen. There is also a risk that the boundary between work and private life blurs, leaving some employees feeling that they are never truly off duty.
+
+Crucially, however, these problems stem less from remote work itself than from the way it is managed. Hybrid arrangements, in which staff meet in person on set days, preserve team cohesion and mentoring, while clear expectations about working hours can protect employees' personal time. By contrast, the core advantages, namely time saved, greater flexibility and access to talent, are inherent in the model and cannot easily be achieved in any other way.
+
+In conclusion, remote working is not without its difficulties, but because these can largely be managed while its benefits are fundamental, the trend is, on balance, a positive one.`,
+n9: ['The argument is sophisticated: disadvantages are manageable while benefits are inherent.', 'A consistent, well-supported position with no irrelevant material.', 'Wide, precise vocabulary used naturally: autonomy, talent pool, replicate, inherent in the model.']
+},
+'t2-3': {
+b75: `Some people believe that building more sports facilities is the best way to make the public healthier. While I agree that sports facilities are helpful, I do not think they are the best or only solution.
+
+On the one hand, more sports facilities can encourage people to exercise. If there are parks, swimming pools and gyms near people's homes, it is easier and cheaper for them to be active. For example, when a new public sports centre opens in a neighbourhood, many young people start playing football or basketball there after school. Regular exercise can reduce the risk of obesity, heart disease and stress, so these facilities can definitely improve health.
+
+On the other hand, there are other factors that are more important. Firstly, diet plays a huge role in health. Even if people exercise, eating too much fast food and sugary drinks can still cause serious health problems. Therefore, governments should also educate people about healthy eating, for example through lessons in schools and campaigns on television, and perhaps tax unhealthy products. Secondly, many people do not exercise because they are too busy or not interested, so building facilities will not change their habits. Finally, health care services, such as regular check-ups, are essential for finding and treating diseases early, before they become serious and expensive to treat.
+
+In conclusion, although more sports facilities can help some people to become healthier, I believe that a combination of measures, including education about diet and better health care, is a more effective way to improve public health.`,
+n75: ['A clear partial-agreement position supported with relevant reasons.', 'Paragraphs are logical, but some points (health care) are mentioned rather than developed.', 'Good range of topic vocabulary (obesity, check-ups) with mostly accurate grammar.'],
+b9: `It is often suggested that the most effective way to improve public health is simply to build more sports facilities. While I accept that access to such facilities can make a valuable contribution, I disagree that it is the best approach, since the main obstacles to a healthy population lie elsewhere.
+
+There is certainly some merit in the argument. Where gyms, pools and sports fields are scarce or expensive, exercise becomes the preserve of those with time and money, and providing affordable local facilities can lower this barrier. Well-designed public spaces, such as cycle paths and parks with outdoor equipment, can also make physical activity part of daily routine rather than a special effort, with clear benefits in reducing obesity, heart disease and stress.
+
+Nevertheless, facilities alone rarely change behaviour. Many people who do not exercise already live near a park or a gym; what holds them back is lack of time, motivation or habit, none of which a new building addresses. More importantly, the leading causes of poor health in many countries are dietary. The widespread consumption of processed food, sugar and salt contributes more to conditions such as diabetes and hypertension than inactivity does, and it would be difficult for even the keenest sportsperson to out-exercise a poor diet. Measures such as taxing sugary drinks, clearer food labelling and teaching cooking in schools are therefore likely to have a far greater impact.
+
+Furthermore, public health depends heavily on prevention through health care. Regular screenings, vaccination programmes and accessible family doctors allow illnesses to be detected and treated before they become serious, which no sports centre can do.
+
+In conclusion, sports facilities are a useful part of a public health strategy, but they are not the best solution. Lasting improvements require action on diet, education and preventive health care, with facilities playing a supporting role.`,
+n9: ['The position is stated precisely in the introduction and maintained throughout.', 'Strong reasoning: facilities do not address the real barriers, and diet matters more.', 'Natural, advanced vocabulary and idiom: the preserve of, out-exercise a poor diet, preventive health care.']
+},
+'t2-4': {
+b75: `These days, young people spend many hours a day on social media platforms such as Facebook, TikTok and Instagram. This essay will explain why this happens and argue that it is mostly a negative development.
+
+There are several reasons why young people use social media so much. Firstly, it is the main way they communicate with their friends. Instead of meeting in person or calling, they send messages, share photos and comment on each other's posts. Secondly, social media is designed to be addictive. The apps use algorithms that show users interesting content all the time, so it is hard to stop scrolling. Finally, many young people use social media for entertainment and to follow celebrities and influencers, whom they see as role models.
+
+Although social media has some benefits, such as helping people stay in touch and learn new things, I believe its effects are mainly negative. One problem is that it can harm mental health. Many young people compare themselves with the perfect images they see online, which can make them feel unhappy or anxious about their appearance. Another problem is that spending too much time online reduces the time for studying, sleeping and doing physical activities. For instance, students who use their phones late at night often feel tired in class the next day.
+
+In conclusion, young people spend a lot of time on social media because it is the main way they communicate and because the apps are designed to keep them using them. In my view, this is a negative trend, and parents and schools should help young people use social media more carefully.`,
+n75: ['Both questions are answered with relevant, explained reasons.', 'The opinion is clear, but the benefits could be developed rather than mentioned briefly.', 'Accurate grammar and good vocabulary (algorithms, role models), with some repetition of "young people".'],
+b9: `It has become commonplace for teenagers and young adults to spend several hours a day on social media. This is partly a matter of choice and partly the result of deliberate design, and while the habit brings real benefits, I would argue that in its current form it does more harm than good.
+
+The most obvious reason for young people's heavy use of these platforms is social. For a generation that has grown up online, apps such as Instagram and TikTok are where friendships are maintained, plans are made and news is shared; opting out can mean being excluded from one's peer group. A less visible but equally powerful factor is the way the platforms themselves are engineered. Infinite scrolling, personalised recommendation algorithms and a constant stream of notifications are designed to capture attention for as long as possible, exploiting the brain's sensitivity to novelty and social approval, to which adolescents are particularly susceptible.
+
+It would be wrong to dismiss social media entirely. It allows young people to stay in touch with distant friends, find communities that share their interests and access a wealth of educational content. However, these advantages are increasingly outweighed by the costs. There is growing evidence linking heavy use to anxiety, low self-esteem and poor body image, as users measure their own lives against carefully curated images of others. Time spent online also displaces activities essential for healthy development, notably sleep, exercise and face-to-face interaction, while the habit of switching rapidly between short videos may undermine the capacity for sustained concentration.
+
+In conclusion, young people spend so long on social media both because it is central to their social lives and because it is built to be hard to put down. Since the harms currently appear to outweigh the benefits, the development is largely negative, though better design regulation and digital literacy education could help to tip the balance.`,
+n9: ['Fully addresses both questions with insightful, well-explained reasons.', 'A balanced but clear judgement, ending with a constructive qualification.', 'Precise and sophisticated language: engineered, susceptible, carefully curated, displaces, tip the balance.']
+},
+'t2-5': {
+b75: `Some people believe that university education should be free for all students. I partly agree with this idea, because free education has many benefits, but I think it also has some problems.
+
+There are strong reasons to support free university education. Firstly, it gives everyone an equal chance to study, regardless of their family's income. Many talented students from poor families cannot go to university because the fees are too high, and this is unfair. Secondly, a country with more educated people usually has a stronger economy, because graduates can work in skilled jobs, start businesses and pay more taxes. For example, countries like Germany and Finland offer free university education and have well-educated workforces.
+
+However, making university completely free for everyone also has disadvantages. It is very expensive for the government, and the money has to come from taxes, including taxes paid by people who did not go to university. Moreover, if education is free, some students may not take their studies seriously, or they may choose courses that do not lead to jobs. In addition, universities may become overcrowded, which could lower the quality of teaching.
+
+In my opinion, the best solution is a balanced system. University should be free or very cheap for students from low-income families and for subjects that the country needs, such as medicine and teaching. Other students could pay fees, but they should be able to get loans that they repay when they have a good job.
+
+In conclusion, while free university education has important benefits, I believe that support should mainly be given to students who need it most.`,
+n75: ['A clear "partly agree" position with a sensible alternative proposal.', 'Good example (Germany, Finland) and logical paragraphing.', 'Linking relies on Firstly / Moreover / In addition; vocabulary is good but not especially precise.'],
+b9: `The idea that higher education should be free to all is an attractive one, rooted in the principle that opportunity should not depend on wealth. I agree that no capable student should be prevented from attending university by cost, but I do not believe that making it free for everyone is the fairest or most effective way to achieve this.
+
+The case for free tuition is undoubtedly strong. High fees deter many bright students from poorer backgrounds, wasting talent and entrenching inequality from one generation to the next. A highly educated population also benefits society as a whole: graduates tend to earn more, pay more in tax and contribute to innovation, so public spending on universities can be seen as an investment rather than a cost. The examples of Germany and the Nordic countries demonstrate that tuition-free systems can be sustained.
+
+Yet universal free tuition has a significant drawback: it is not targeted. Since students from wealthier families are more likely to attend university, abolishing fees for everyone means that a large share of public money subsidises those who could afford to pay, funded partly by taxpayers who never went to university and may earn considerably less than graduates. Moreover, when funding is stretched across ever-growing student numbers, universities may struggle to maintain the quality of teaching and facilities.
+
+A fairer approach would be to combine generous grants for students from low-income households with income-contingent loans for others, repaid only once graduates earn above a certain threshold. Such a system removes cost as a barrier at the point of entry while ensuring that those who benefit most financially contribute most to the cost.
+
+In conclusion, the goal behind free university education is entirely right, but it is better achieved through targeted support than through abolishing fees for all.`,
+n9: ['A nuanced position: agrees with the goal, disagrees with the method.', 'Sophisticated argument about who really benefits from universal free tuition.', 'Precise vocabulary: entrenching inequality, not targeted, income-contingent loans, at the point of entry.']
+},
+'t2-6': {
+b75: `Some people think that children should begin learning a foreign language in primary school, while others believe it is better to wait until secondary school. This essay will discuss both opinions and explain why I support starting early.
+
+People who prefer to wait until secondary school have some reasonable arguments. They believe that young children should first focus on their mother tongue and basic subjects such as maths. If they learn two languages at the same time, they might become confused. In addition, older children are more mature and can understand grammar rules more easily, so they can learn faster. There is also the problem that many primary schools do not have enough qualified language teachers.
+
+On the other hand, many people think that starting at primary school is better. Young children are very good at copying sounds, so they can develop better pronunciation than older learners. They are also less shy about making mistakes, which helps them to speak more confidently. Furthermore, if children start early, they have more years to practise, so they are likely to reach a higher level by the time they finish school. For example, in many European countries children learn English from the age of six or seven and many of them become fluent.
+
+In my opinion, children should start learning a foreign language at primary school, but the lessons should be fun and focus on listening and speaking rather than grammar. Schools also need well-trained teachers to make this successful.
+
+In conclusion, although waiting until secondary school has some advantages, I believe the benefits of starting earlier are greater.`,
+n75: ['Both views are presented fairly, with a clear opinion and conditions.', 'Logical structure, with a good example of European countries.', 'Mostly accurate, but some ideas are stated without much depth ("might become confused").'],
+b9: `There is broad agreement that learning a foreign language is valuable, but less consensus about when it should begin. Some argue that it belongs in the primary curriculum, while others believe it should be postponed until secondary school. In my view, an early start is preferable, provided it is properly resourced.
+
+Those who favour waiting raise legitimate concerns. Primary school time is limited, and they argue that it should be devoted to securing literacy in the mother tongue and core numeracy before a second language is introduced. Older learners, moreover, can draw on more developed cognitive skills, understanding grammatical patterns explicitly and applying study strategies, which allows them to progress quickly. Perhaps the most practical objection is that many primary schools lack teachers with sufficient proficiency, and poorly taught lessons may do more harm than good.
+
+Nevertheless, the arguments for starting early are, on balance, more persuasive. Young children are remarkably adept at imitating sounds and absorbing language through songs, games and repetition, which gives them an advantage in pronunciation and listening that older learners often struggle to match. They also tend to be less inhibited, so they are more willing to experiment with the language and make mistakes. Above all, an early start simply provides more time: language learning is cumulative, and a child who begins at seven will have twice as many years of exposure by the end of school as one who begins at fourteen. The fear that a second language interferes with the first is not supported by most research, which suggests that bilingual children often develop stronger awareness of how language works.
+
+For an early start to succeed, however, lessons must suit young learners, emphasising enjoyment, listening and speaking rather than formal grammar, and must be taught by trained specialists.
+
+In conclusion, while the concerns about postponing language learning deserve attention, the benefits of beginning at primary school outweigh them, as long as schools are given the resources to do it well.`,
+n9: ['The opposing view is presented at its strongest before being answered.', 'Excellent development: the cumulative-time argument and research on bilingualism.', 'Sophisticated, accurate vocabulary: adept at, less inhibited, cumulative, properly resourced.']
+},
+'t2-7': {
+b75: `Nowadays, it is becoming more common for young people to take a year off between finishing school and starting university. This essay will discuss the advantages and disadvantages of taking a gap year.
+
+There are several advantages of a gap year. Firstly, it gives young people time to rest after many years of hard study and exams, so they can start university with more energy and motivation. Secondly, students can gain useful experience during this year. For example, they can work part-time, do volunteer work or travel to other countries. These experiences help them become more independent and mature, and they can also improve their CV. Finally, a gap year gives students time to think carefully about what they really want to study, so they are less likely to choose the wrong course.
+
+However, there are also some disadvantages. One problem is that some students lose the habit of studying, and it can be difficult for them to return to academic life after a year away. Another disadvantage is cost. Travelling abroad can be very expensive, so gap years are often only possible for students from rich families. In addition, if the year is not well planned, students may waste their time playing games or doing nothing useful.
+
+In my opinion, a gap year can be very valuable if students plan it carefully and use the time to gain experience and skills. However, it is not suitable for everyone.
+
+In conclusion, taking a gap year has clear benefits such as rest, experience and time to think, but it also has risks, so students should consider their own situation before deciding.`,
+n75: ['Advantages and disadvantages are balanced and relevant.', 'Clear paragraphing with supporting examples.', 'Vocabulary is appropriate but fairly common (very valuable, doing nothing useful); linking is formulaic.'],
+b9: `An increasing number of school leavers choose to postpone university for a year in order to work, travel or volunteer. A well-used gap year can offer considerable benefits, but it also carries risks, and its value depends largely on how it is planned and who is taking it.
+
+The most significant advantage is the opportunity for personal development. After more than a decade of structured schooling, many eighteen-year-olds have little experience of managing their own time, money or responsibilities. A year spent working, volunteering or living away from home can build independence, resilience and practical skills such as communication and problem-solving, qualities that help students cope with the demands of university and that employers value highly. A gap year can also bring clarity. Students who are unsure about their direction can explore different fields before committing to a degree, reducing the risk of starting an unsuitable course and later dropping out, an outcome that is costly for both the student and the institution.
+
+There are, however, genuine drawbacks. Stepping away from education can disrupt the momentum of study, and some students find it hard to readjust to reading, writing and exams after a year out, while others are tempted to abandon their plans for university altogether. There is also an issue of fairness: the most impressive gap years, involving international travel or unpaid internships, are often affordable only for families with substantial means, which can widen the gap between privileged applicants and their peers. Finally, an unstructured year may simply be wasted, adding a year to the student's path into employment without any clear benefit.
+
+In conclusion, a gap year offers valuable opportunities for growth and reflection, but these are realised only when the time is used purposefully. For students who can plan a productive year, the advantages are substantial; for those without a clear purpose or the means to pursue one, the disadvantages may well prevail.`,
+n9: ['Ideas are developed in depth (clarity reduces drop-out, which is costly).', 'Insightful point about fairness and privilege.', 'Highly cohesive with natural, precise language: build resilience, disrupt the momentum, may well prevail.']
+},
+'t2-8': {
+b75: `In many countries today, a growing number of people are living on their own. This essay will explain the reasons for this trend and the effects it has on society.
+
+There are several causes of this change. Firstly, people are getting married later or not getting married at all, because they want to focus on their education and careers. Secondly, many young people move to big cities for work or study, far away from their families, so they live alone in small apartments. Thirdly, people are living longer, and many elderly people live alone after their husband or wife dies. Finally, higher incomes mean that more people can afford to live independently.
+
+This trend has both positive and negative effects on society. On the positive side, it can encourage economic activity. There is more demand for small apartments, single-portion food and services such as food delivery. People who live alone also have more freedom to organise their lives as they want.
+
+However, the negative effects are more worrying. Living alone can lead to loneliness, which is linked to mental health problems such as depression, especially among elderly people. Another effect is pressure on housing, because more homes are needed for the same number of people, which can make housing more expensive. In addition, if elderly people live alone and have no one to help them, the government may need to spend more on care services.
+
+In conclusion, more people live alone because of later marriage, urbanisation and longer life expectancy. Although this creates some economic opportunities, it can also cause loneliness and put pressure on housing and social services.`,
+n75: ['Both causes and effects are covered thoroughly with relevant ideas.', 'Positive and negative effects are well organised.', 'Accurate language, but listing causes with Firstly / Secondly / Thirdly / Finally limits development.'],
+b9: `Single-person households are now one of the fastest-growing forms of living arrangement in many parts of the world. This shift reflects deep changes in the way people live, and while it creates certain economic opportunities, it also poses significant challenges for society.
+
+Several interconnected factors lie behind the trend. Economic development has made independent living affordable for more people, and with it has come a cultural shift towards individualism, in which personal freedom and career ambitions are prioritised over early marriage. Many young adults now marry later, or not at all, and spend years living alone while they establish themselves. Urbanisation reinforces this pattern, as people move to cities for work, often far from their families. At the other end of the age scale, rising life expectancy means that more elderly people, particularly widows, outlive their partners and continue to live alone.
+
+The consequences of this trend are mixed. Economically, it generates demand for smaller homes, single-portion products and services such as food delivery and co-working spaces, creating new markets. For many individuals, living alone is a positive choice that offers independence and privacy.
+
+At the same time, the social costs are considerable. Loneliness has been described as a public health issue, associated with depression, cognitive decline and even shorter life expectancy, and those living alone are disproportionately affected. The problem is most acute among the elderly, who may lack the daily support once provided by extended families, placing greater demands on public health and care services. The trend also intensifies pressure on housing: more dwellings are needed to accommodate the same population, which pushes up prices in already crowded cities.
+
+In conclusion, the rise in solo living stems from prosperity, individualism, urbanisation and longer lives. It brings economic opportunities and personal freedom, but societies will need to address the resulting loneliness and pressures on housing and care if its costs are not to outweigh its benefits.`,
+n9: ['Causes are shown as interconnected rather than simply listed.', 'Effects are discussed with depth and balance, especially loneliness as a public health issue.', 'Sophisticated, accurate language: individualism, disproportionately affected, most acute, intensifies pressure.']
+},
+'t2-9': {
+b75: `The amount of plastic waste in the world's oceans is increasing every year. This essay will discuss the main problems this causes and suggest some solutions.
+
+Plastic pollution in the oceans causes serious problems. Firstly, it harms marine animals. Turtles, birds and fish often mistake plastic bags and small pieces of plastic for food, and when they eat them, they can become sick or die. Many animals also get trapped in old fishing nets. Secondly, plastic breaks down into tiny pieces called microplastics, which enter the food chain. As a result, people who eat seafood may also consume plastic, which could be bad for their health. Finally, plastic waste on beaches damages tourism and affects the income of people who live in coastal areas.
+
+There are several ways to solve this problem. Governments should reduce the use of single-use plastics by banning or taxing items such as plastic bags, straws and bottles. For example, many countries have introduced a small charge for plastic bags, and this has greatly reduced their use. In addition, recycling systems should be improved so that less plastic ends up in rivers and the sea. Companies can also help by using less packaging and developing materials that are biodegradable. Finally, individuals can make a difference by using reusable bags and bottles and taking part in beach clean-ups.
+
+In conclusion, plastic waste in the oceans harms wildlife, human health and the economy. To solve this problem, governments, companies and individuals all need to work together to reduce plastic use and improve waste management.`,
+n75: ['Both parts are fully answered with relevant problems and solutions.', 'A good supporting example (plastic bag charges).', 'Clear, accurate language; organisation is logical but predictable.'],
+b9: `Every year, millions of tonnes of plastic find their way into the world's oceans, and the volume continues to grow. This pollution damages marine life, threatens human health and imposes economic costs, but it can be reduced through a combination of regulation, industry responsibility and better waste management.
+
+The most visible victims are marine animals. Sea turtles, seabirds and whales frequently mistake plastic debris for food, which can block their digestive systems and cause starvation, while discarded fishing nets, so-called "ghost nets", entangle and drown countless creatures. A less visible but potentially more serious threat comes from microplastics, the tiny fragments into which larger items gradually break down. These are absorbed by plankton and small fish and move up the food chain, ultimately reaching the seafood on our plates, and although their long-term effects on human health are not yet fully understood, the prospect is clearly alarming. Plastic pollution also carries an economic price, as littered coastlines deter tourists and damaged fish stocks threaten the livelihoods of fishing communities.
+
+Addressing the problem requires action at its source. Since a large proportion of ocean plastic consists of single-use items, governments should restrict or tax products such as bags, straws and disposable packaging; the dramatic fall in plastic bag use wherever charges have been introduced shows how effective such measures can be. Equally important is improving waste collection and recycling, particularly in rapidly developing regions where much of the waste entering the sea comes from rivers and open dumps. Manufacturers, meanwhile, should be held responsible for the packaging they produce through "extended producer responsibility" schemes, which give them a financial incentive to design products that are reusable or genuinely recyclable.
+
+In conclusion, ocean plastic harms ecosystems, health and economies alike. While individual habits matter, lasting progress depends on stopping plastic from reaching the sea in the first place through regulation, better waste systems and holding producers to account.`,
+n9: ['Problems are explained with precise cause-and-effect chains (microplastics up the food chain).', 'Solutions target the source of the problem and are well justified.', 'Specialist yet natural vocabulary: ghost nets, livelihoods, extended producer responsibility, holding producers to account.']
+},
+'t2-10': {
+b75: `In many countries, large numbers of people are leaving the countryside and moving to cities. This essay will explain why this happens and suggest what governments can do to help rural areas.
+
+The main reason people move to cities is to find better jobs. In rural areas, most work is in farming, which is often hard and badly paid, while cities offer a wider range of jobs with higher salaries, for example in factories, offices and services. Another reason is education. The best schools and universities are usually in cities, so many young people move there to study and then stay to work. In addition, cities have better facilities, such as hospitals, shopping centres and entertainment, which make life more convenient and exciting.
+
+There are several things governments can do to support rural areas. Firstly, they should improve infrastructure such as roads, electricity and internet connections. This would make it easier for businesses to operate in the countryside and for people to work online from rural areas. Secondly, governments could give tax benefits to companies that open factories or offices in rural regions, which would create more jobs. Thirdly, they should invest in schools and hospitals in the countryside so that people do not have to move to get good education and health care. Finally, farmers could be helped with training and modern technology to increase their income.
+
+In conclusion, people move to cities mainly for jobs, education and better facilities. However, if governments invest in infrastructure, jobs and public services in rural areas, they can reduce this migration and improve life in the countryside.`,
+n75: ['Both questions are answered fully with relevant reasons and practical solutions.', 'Clear, logical structure.', 'Vocabulary is appropriate but sometimes general (hard and badly paid, more convenient and exciting).'],
+b9: `The movement of people from rural areas to cities is one of the defining trends of the modern era. It is driven primarily by economic opportunity, but its consequences for the countryside are often damaging, and governments have a range of tools with which to restore balance.
+
+The strongest pull factor is employment. Agricultural work tends to be physically demanding, seasonal and poorly paid, and as farming becomes more mechanised, it needs fewer workers. Cities, by contrast, concentrate industry and services, offering not only higher wages but also a far wider choice of careers. Education reinforces this pattern: because the best universities are located in urban centres, many rural young people leave to study and, having built their networks and careers there, never return. Finally, cities offer superior access to health care, cultural life and modern amenities, which many people, particularly the young, find highly attractive.
+
+Since the main cause is economic, the most effective response is to create opportunities in rural areas themselves. Reliable infrastructure is the foundation: good roads, stable electricity and, above all, high-speed internet would allow businesses to operate outside cities and enable residents to work remotely for urban employers without relocating. Governments can further encourage investment through tax incentives for companies that establish operations in rural regions, and by supporting sectors with natural rural advantages, such as food processing, renewable energy and eco-tourism. Agricultural productivity can also be raised through training, access to credit and modern technology, allowing those who remain in farming to earn a better living. Alongside these economic measures, investment in rural schools and clinics is essential, since families are unlikely to stay where their children's education and their own health care are inadequate.
+
+In conclusion, people move to cities largely in search of better jobs, education and services. By building infrastructure, attracting investment and improving public services in the countryside, governments can ensure that remaining in rural areas becomes a genuine choice rather than a sacrifice.`,
+n9: ['Causes and solutions are explicitly linked ("Since the main cause is economic...").', 'Ideas are developed in depth, with specific sectors and mechanisms.', 'Fluent, sophisticated language: pull factor, natural rural advantages, a genuine choice rather than a sacrifice.']
+}
+};
 
 </script>
 <script>setTheme(document.documentElement.dataset.theme)</script>
