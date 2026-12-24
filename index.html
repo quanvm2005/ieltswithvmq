@@ -309,6 +309,81 @@ body.exam-on .dictw,body.exam-on .dictpanel,body.exam-on .tab-dict,body.paused .
 .sampletext p{font-family:'Source Serif 4',serif;font-size:1.05rem;line-height:1.7;margin:0 0 12px}.sampletext p.note{font-family:inherit;font-size:.85rem}
 .samplenotes{padding:16px 18px;border-radius:16px;background:var(--tint);position:sticky;top:90px}.samplenotes ul{padding-left:18px;margin:8px 0}.samplenotes li{margin-bottom:6px}
 @media(max-width:800px){.samplegrid{grid-template-columns:1fr}.samplenotes{position:static}}
+.battlebtn{display:inline-flex;align-items:center;gap:14px;padding:12px 26px 12px 16px;border:0;border-radius:18px;text-align:left;color:#fff;background:linear-gradient(135deg,#e8590c,#c92a2a);box-shadow:0 10px 26px rgba(201,42,42,.4),inset 0 -3px 0 rgba(0,0,0,.18);animation:battleglow 1.8s ease-in-out infinite}
+.battlebtn b{display:block;font-size:1.25rem;letter-spacing:.01em}.battlebtn small{display:block;font-size:.82rem;opacity:.9;font-weight:500}
+.battleicon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.18)}.battleicon svg{width:28px;height:28px}
+.battlebtn:hover{transform:translateY(-2px);filter:brightness(1.08)}.battlebtn:active{transform:translateY(1px)}
+@keyframes battleglow{0%,100%{box-shadow:0 10px 26px rgba(201,42,42,.4),inset 0 -3px 0 rgba(0,0,0,.18)}50%{box-shadow:0 10px 34px rgba(232,89,12,.75),0 0 0 4px rgba(232,89,12,.25),inset 0 -3px 0 rgba(0,0,0,.18)}}
+.games{margin:34px 0 10px;padding:26px;border-radius:26px;background:#14163a;color:#eef0fb}.gameshead{display:flex;align-items:baseline;justify-content:space-between;gap:6px 20px;flex-wrap:wrap;margin-bottom:16px}
+.gameshead h2{margin:0;color:#fff;font-size:2rem}.gameshead p{margin:0;color:#b8bde0}
+.gamegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.gamecard{display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:#1f2250;color:#eef0fb;text-decoration:none;border:2px solid transparent;transition:transform .15s,border-color .15s}
+.gamecard:hover,.gamecard:focus-visible{transform:translateY(-3px)}.gamecard.hunt:hover,.gamecard.hunt:focus-visible{border-color:#94a6ff}.gamecard.rescue:hover,.gamecard.rescue:focus-visible{border-color:#4fd1c0}
+.gameart{position:relative;background:#0e1030}.gameart canvas{border-radius:0!important}
+.gameskill{position:absolute;left:12px;bottom:10px;font-size:.8rem;font-weight:800;padding:3px 11px;border-radius:999px;color:#14163a}.hunt .gameskill{background:#94a6ff}.rescue .gameskill{background:#4fd1c0}
+.gamebody{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}.gamebody b{font-size:1.4rem;color:#fff}.gamebody p{margin:0;color:#d4d7f0}.gamebody .gamehow{font-size:.9rem;color:#9fa5cf}
+.gamefoot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:10px}.gstars{color:#ffd43b;letter-spacing:2px;font-size:1.1rem}.gstars.none{color:#9fa5cf;letter-spacing:0;font-size:.9rem}
+.hunt .btn.primary{background:#94a6ff;color:#14163a;border-color:#94a6ff}.rescue .btn.primary{background:#4fd1c0;color:#14163a;border-color:#4fd1c0}
+@media(max-width:600px){.games{padding:18px;margin-left:-8px;margin-right:-8px}}
+body[data-skill=games]{--accent:#7048e8}[data-theme=dark] body[data-skill=games]{--accent:#b197fc}
+.gamesteaser .gameshead{align-items:center}.gamesteaser .gameshead .btn{background:#ffd43b;color:#14163a;border-color:#ffd43b}
+.gametiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.gametile{display:flex;align-items:center;gap:14px;padding:12px;border-radius:16px;background:#1f2250;color:#eef0fb;text-decoration:none;border:2px solid transparent;transition:transform .15s,border-color .15s}
+.gametile:hover,.gametile:focus-visible{transform:translateY(-2px);border-color:#b197fc}.tileart{flex:none;width:76px}.tileart svg{display:block;width:100%}
+.gametile b{display:block;font-size:1.1rem;color:#fff}.tileskill{font-size:.85rem;color:#b8bde0}
+.gamegrid.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}.goat .gameskill{background:#ffd43b}.goat .btn.primary{background:#ffd43b;color:#14163a;border-color:#ffd43b}.gamecard.goat:hover,.gamecard.goat:focus-visible{border-color:#ffd43b}
+.goatthumb{display:block;width:100%;aspect-ratio:900/320}
+.goathead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px 24px;flex-wrap:wrap;margin-bottom:14px}.goathead h2{margin:0}.goathead .lead{margin:4px 0 0}
+.goatrecords{display:flex;gap:10px;flex-wrap:wrap}.goatrecords>span{display:flex;flex-direction:column;padding:8px 14px;border-radius:14px;background:var(--sheet);border:1.5px solid var(--line);min-width:150px}
+.goatrecords small{color:var(--soft);font-size:.78rem}.goatrecords b{font-size:1.15rem}.goatrecords em{font-size:.85rem;color:var(--soft)}
+.goatsprite{position:absolute;left:0;top:0;width:68px;height:60px;margin:-58px 0 0 -34px;transform-origin:34px 58px;pointer-events:none;will-change:transform}
+.goatsprite svg{display:block;width:100%;height:100%;overflow:visible}.goatsprite .gbody{fill:#f6f1e7;stroke:#3a3128;stroke-width:1.6;stroke-linejoin:round}
+.goatsprite .gtail,.goatsprite .gear{fill:#e9e1d2;stroke:#3a3128;stroke-width:1.4;stroke-linejoin:round}.goatsprite .gbeard{fill:#d9cfbd}.goatsprite .geye{fill:#2a231c}
+.goatsprite .ghorn{fill:none;stroke:#6b5a44;stroke-width:2.6;stroke-linecap:round}.goatsprite .gleg path{fill:none;stroke:#3a3128;stroke-width:3.2;stroke-linecap:round}
+.goatsprite .gleg{transform-origin:0 -13px}.goatsprite.walking .gleg.front{animation:goatlegs .28s ease-in-out infinite alternate}.goatsprite.walking .gleg.back{animation:goatlegs .28s ease-in-out infinite alternate-reverse}
+@keyframes goatlegs{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
+.goatglow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 42%,rgba(255,221,120,.75),rgba(255,196,60,.28) 38%,rgba(255,196,60,0) 70%);opacity:0}
+.goatglow.on{animation:goatglow 3.2s ease-out forwards}@keyframes goatglow{0%{opacity:0}18%{opacity:1}60%{opacity:.75}100%{opacity:.35}}
+.goatdock{position:absolute;left:14px;right:60px;bottom:14px;padding:12px 14px;border-radius:18px;background:rgba(14,20,48,.72);backdrop-filter:blur(8px);color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+.goatdock .goatform input{background:rgba(255,255,255,.96);color:#14163a;border-color:transparent}.goatdock .goatform input:focus{border-color:#ffd43b}
+.goatdock .goatgo,.goatdock .goatstart{background:#ffd43b;color:#14163a;border-color:#ffd43b}.goatdock .note{color:#d7dbf5;margin:6px 0 0}
+.goatcue{display:flex;align-items:baseline;gap:8px;margin:0 2px 8px}.goatcue span{color:#c9cdf0;font-weight:600}.goatcue b{font-size:1.35rem}
+.goatstart{width:100%;justify-content:center}
+.goattoast{position:absolute;left:50%;top:100px;transform:translateX(-50%);width:max-content;max-width:min(86%,420px);padding:10px 16px;border-radius:14px;background:#fff4e6;color:#8a3b12;border:2px solid #ffa94d;font-weight:700;text-align:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.goattoast.in{animation:goattoast .3s ease-out}@keyframes goattoast{from{opacity:0;transform:translate(-50%,10px)}to{opacity:1;transform:translateX(-50%)}}
+.goatflash{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);padding:12px 20px;border-radius:16px;background:rgba(255,236,170,.95);color:#5c3b00;font-weight:800;font-size:1.15rem;white-space:nowrap;box-shadow:0 0 60px 30px rgba(255,214,110,.55);pointer-events:none;opacity:0}
+.goatflash.on{animation:goatflash 1.8s ease-out forwards}@keyframes goatflash{0%{opacity:0;transform:translate(-50%,-50%) scale(.9)}15%{opacity:1;transform:translate(-50%,-50%) scale(1)}70%{opacity:1}100%{opacity:0}}
+.ggain{display:flex;gap:10px;margin:6px 0 8px}.ggain>span{flex:1;display:flex;flex-direction:column;padding:8px 12px;border-radius:12px;background:var(--paper);border:1.5px solid var(--line)}
+.ggain small{color:var(--soft);font-size:.78rem}.ggain b{font-size:1.35rem;font-variant-numeric:tabular-nums}.ggain>span:first-child b{color:var(--ok)}
+.goatlog li>span small{display:block;color:var(--soft);font-size:.82rem}
+.goatsuggest{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px}.goatsuggest:empty{display:none}.goatsuggest>span{color:#c9cdf0;font-weight:600;font-size:.9rem}
+.goatchip{font:inherit;font-weight:700;padding:5px 12px;border-radius:999px;border:1.5px solid #ffd43b;background:rgba(255,212,59,.14);color:#ffe8a3;cursor:pointer}.goatchip:hover,.goatchip:focus-visible{background:#ffd43b;color:#14163a;outline:none}
+.goatstarts{display:flex;gap:10px;flex-wrap:wrap}.goatstarts .goatstart{flex:1;min-width:180px}
+.goatdock .endlessbtn{background:transparent;color:#ffe8a3;border:2px solid #ffd43b}.goatdock .endlessbtn:hover,.goatdock .endlessbtn:focus-visible{background:rgba(255,212,59,.16)}
+.goattimer{margin-left:auto;display:flex;align-items:center;gap:8px;min-width:120px}.goattimer>b{flex:1;height:8px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}
+.goattimer>b>i{display:block;height:100%;background:#69db7c;border-radius:99px}.goattimer.low>b>i{background:#ff6b6b}.goatsecs{font-weight:800;font-variant-numeric:tabular-nums;min-width:2.6em;text-align:right}.goattimer.low .goatsecs{color:#ffa8a8}
+.goathearts{display:flex;gap:4px}.goathearts i{width:22px;height:22px;color:#e03131}.goathearts i svg{display:block;width:100%;height:100%}.goathearts i.lost{color:var(--line)}
+.goatlog.long{max-height:320px;overflow-y:auto;padding-right:6px}
+.goatgame{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px;align-items:start}
+.goatview{position:relative;height:580px;border-radius:24px;overflow:hidden;box-shadow:0 18px 40px rgba(15,20,50,.22)}.goatcanvas{display:block;width:100%;height:100%}
+.goatmeter{position:absolute;left:14px;top:14px;padding:8px 14px;border-radius:14px;background:rgba(10,16,40,.62);color:#fff;backdrop-filter:blur(4px)}
+.goatmeter b{display:block;font-size:1.9rem;line-height:1.1;font-variant-numeric:tabular-nums}.goatmeter span{font-size:.85rem;opacity:.9}
+.goatresult{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);width:min(92%,420px);padding:16px 18px;border-radius:18px;background:var(--sheet);color:var(--ink);box-shadow:0 14px 34px rgba(0,0,0,.3);animation:goatpop .35s ease-out}
+@keyframes goatpop{from{opacity:0;transform:translate(-50%,16px) scale(.96)}to{opacity:1;transform:translateX(-50%)}}
+.gzone{font-size:.8rem;font-weight:800;color:var(--accent)}.grank{display:block;font-size:1.6rem;line-height:1.15;margin:2px 0 4px}.goatresult p{margin:0 0 6px}.gpb{color:var(--ok);font-weight:800}.goatresult .bar{margin:8px 0 0}
+.goatpanel{background:var(--sheet);border:1.5px solid var(--line);border-radius:22px;padding:20px 22px}
+.goatround{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--soft)}.goattries{display:flex;gap:6px}.goattries i{width:12px;height:12px;border-radius:50%;background:var(--accent)}.goattries i.used{background:var(--line)}
+.goatask{margin:14px 0 0;color:var(--soft);font-weight:600}.goatprompt{font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.1;margin:2px 0 14px}
+.goatform{display:flex;gap:8px;flex-wrap:wrap}.goatform input{flex:1;min-width:0;font:inherit;font-size:1.1rem;padding:12px 16px;border-radius:14px;border:2px solid var(--line);background:var(--paper);color:var(--ink)}
+.goatform input:focus{outline:none;border-color:var(--accent)}.goatgo{padding:12px 22px}
+.goatform.shake{animation:shake .42s}@keyframes shake{20%,60%{transform:translateX(-9px)}40%,80%{transform:translateX(9px)}}
+.goatmsg{min-height:1.4em;margin:8px 0;color:var(--no);font-weight:600}
+.goatlog{list-style:none;padding:0;margin:8px 0}.goatlog li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line)}
+.goatfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+.linkbtn{border:0;background:none;color:var(--accent);text-decoration:underline;padding:4px;font-weight:600}
+.goatrules{padding-left:22px}.goatrules li{margin-bottom:6px}.goatbig small{display:block;color:var(--soft)}.goatbig b{font-size:2.4rem;line-height:1.1}.goatmissed{border-top:1px dashed var(--line);padding-top:10px}
+@media(max-width:860px){.goatgame{grid-template-columns:1fr}.goatview{height:520px}}
+@media(max-width:600px){.ggain b{font-size:1.1rem}.goatflash{font-size:.95rem;white-space:normal;text-align:center;width:80%}.goatresult{padding:12px 14px;bottom:10px}.goatresult .grank{font-size:1.3rem}.goatresult p{margin:0 0 4px}.goatdock{left:10px;right:52px;bottom:10px;padding:10px}.goatcue b{font-size:1.15rem}.goattoast{top:88px}.goatform .goatgo{padding:12px 16px}}
 .filein{position:absolute;width:1px;height:1px;opacity:0}
 label.btn:focus-within{outline:3px solid var(--accent);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.rows a:hover,.skill:hover,.item:not(.locked):hover,.gamebanner:hover{transform:none}}
@@ -1504,6 +1579,7 @@ function home() {
       h('figure', { className: 'herogame' }, art, h('figcaption', {}, h('b', {}, 'Night Hunt. '), 'Every right answer loads a silver bullet. Finish fast for extra gold.'), h('span', { className: 'sticker' }, 'New game mode'))),
     h('section', { className: 'skills', 'aria-label': 'Skills' }, SKILLS.map(s =>
       h('a', { className: 'skill', href: '#' + s.id, style: `--accent:var(--${s.id})` }, skillArt(s), h('b', {}, s.name), h('span', { className: 'fact' }, s.fact), h('span', {}, s.more)))),
+    gamesSection(),
     h('section', { className: 'band2' },
       h('div', { className: 'steps' }, h('h2', {}, 'How a session works'),
         h('ol', {},
@@ -1521,6 +1597,20 @@ function home() {
   isOwnerView().then(o => { if (o && art.isConnected) app.append(h('a', { className: 'gamebanner managecard', href: '#manage' }, h('span', { className: 'mgicon', 'aria-hidden': 'true' }, '⚙'), h('span', {}, h('b', {}, 'Management mode'), h('span', {}, AUTH.role === 'admin' ? 'Track every class, manage teachers, student logins and codes, and post announcements. Only teachers see this.' : 'Track your classes, manage your students\' logins and codes, and post announcements to them.'), h('span', { className: 'btn primary' }, 'Open management mode')))); });
 }
 
+// Home page: a short Games teaser; the games themselves live on their own page.
+const GAME_ICONS = {
+  hunt: '<svg viewBox="0 0 64 48" aria-hidden="true"><rect width="64" height="48" rx="10" fill="#1f2250"/><circle cx="50" cy="12" r="6" fill="#ffe6a3"/><path d="M0 40l14-12 10 8 12-14 14 12 14-8v22H0z" fill="#2a2d63"/><circle cx="16" cy="30" r="4" fill="#d9a066"/><rect x="13" y="33" width="6" height="9" rx="2" fill="#8b5a2b"/><circle cx="40" cy="28" r="4" fill="#8bd17c"/><rect x="37" y="31" width="6" height="10" rx="2" fill="#7c5cbf"/></svg>',
+  rescue: '<svg viewBox="0 0 64 48" aria-hidden="true"><rect width="64" height="48" rx="10" fill="#1d3557"/><rect x="50" y="10" width="6" height="22" fill="#fff"/><rect x="50" y="16" width="6" height="4" fill="#e63946"/><path d="M53 10l-14-6" stroke="#ffe066" stroke-width="3"/><path d="M0 34c8-5 16 5 24 0s16 5 24 0 16 5 16 5v9H0z" fill="#2a9d8f"/><path d="M14 30h18l-3 5H17z" fill="#e63946"/><rect x="21" y="24" width="5" height="6" fill="#fff"/></svg>',
+  goat: '<svg viewBox="0 0 64 48" aria-hidden="true"><rect width="64" height="48" rx="10" fill="#5ea9f0"/><path d="M0 48L30 8l34 40z" fill="#7d8594"/><path d="M30 8l-8 11 5-2 3 4 4-5 6 3z" fill="#fff"/><path d="M0 48l14-14 12 14z" fill="#5aa65a"/><ellipse cx="38" cy="30" rx="5" ry="3" fill="#f6f1e7"/><circle cx="43" cy="27" r="2.2" fill="#f6f1e7"/><path d="M42 25l-2-3" stroke="#6b5a44" stroke-width="1.5"/></svg>'
+};
+function gamesSection() {
+  return h('section', { className: 'games gamesteaser', 'aria-labelledby': 'gameshead' },
+    h('div', { className: 'gameshead' }, h('div', {}, h('h2', { id: 'gameshead' }, 'Games'), h('p', {}, 'Practise reading, listening and vocabulary while you play.')),
+      h('a', { className: 'btn primary big', href: '#games' }, 'Open the games page')),
+    h('div', { className: 'gametiles' }, GAMES.map(g => h('a', { className: 'gametile ' + g.id, href: g.href },
+      h('span', { className: 'tileart', innerHTML: GAME_ICONS[g.id] }), h('span', {}, h('b', {}, g.name), h('span', { className: 'tileskill' }, g.skill))))));
+}
+
 function readingList() {
   const art = stage('Zombies waiting in the night');
   const crowd = WAVES[1].make().slice(0, 4);
@@ -1536,6 +1626,7 @@ function readingList() {
 }
 
 const BACK = (page, sub) => page === 'hunt' ? ['#reading-hunt', 'Night Hunt']
+  : page === 'games' && sub ? ['#games', 'Games']
   : page === 'writing' && sub ? (/^#writing-t[12]-\d+$/.test(location.hash) ? ['#writing-' + sub, sub === 't1' ? 'Task 1 questions' : 'Task 2 questions'] : ['#writing', 'Writing'])
   : page === 'reading' && sub ? (sub === 'hunt' ? ['#reading', 'Reading'] : ['#reading', 'Reading tests'])
   : page === 'listening' && sub ? ['#listening', 'Listening'] : page === 'speaking' && sub ? ['#speaking', 'Speaking'] : page === 'home' ? null : ['#home', 'Home'];
@@ -2005,6 +2096,7 @@ function route() {
     else if (LISTENING[+sub - 1]) listening(0, +sub - 1); else listeningList();
   } else if (page === 'hunt') hunt(sub);
   else if (page === 'manage') managePage();
+  else if (page === 'games') { if (sub === 'goat') peakGoat(); else gamesPage(); }
   else if (page === 'writing') writing();
   else if (page === 'speaking') { if (sub === 'ny') resolutions(); else speaking(); }
   else home();
@@ -2147,7 +2239,7 @@ async function adminCall(body) {
 }
 
 // ---------- management mode ----------
-const KIND = { reading: 'Reading test', listening: 'Listening part', hunt: 'Night Hunt', radio: 'Radio Rescue', writing: 'Writing', speaking: 'Speaking' };
+const KIND = { reading: 'Reading test', listening: 'Listening part', hunt: 'Night Hunt', radio: 'Radio Rescue', goat: 'Peak Goat', writing: 'Writing', speaking: 'Speaking' };
 const ago = t => { if (!t) return 'Never'; const m = Math.round((Date.now() - t) / 60000); return m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} days ago`; };
 const avg = a => a.length ? a.reduce((x, y) => x + y, 0) / a.length : null;
 const fmtBand = b => b == null || isNaN(b) ? '–' : (Math.round(b * 2) / 2).toFixed(1);
@@ -4484,7 +4576,9 @@ function hunt(id) {
       h('p', { className: 'note' }, `Switching starts you again at the weakest weapon of that type, for ${SWITCH_COST} gold. Your gear and powers stay.`),
       h('div', { className: 'shopgrid' }, Object.entries(LINES).filter(([k]) => k !== arch).map(([k, Ln]) => card(Ln.tiers[0].id, `Switch to ${Ln.name.toLowerCase()}`, `${Ln.tiers[0].name}. ${Ln.blurb}`, null,
         priceBtn(SWITCH_COST, 'Switch', () => { run.arch = k; run.tier = 0; })))),
-      h('div', { className: 'bar', style: 'margin-top:16px' }, h('button', { type: 'button', className: 'primary', onclick: () => { run.stock = null; run.bought = null; run.offers = offerPowers(run); go('power'); } }, 'Done shopping'),
+      h('div', { className: 'bar', style: 'margin-top:16px' }, h('button', { type: 'button', className: 'battlebtn', onclick: () => { run.stock = null; run.bought = null; run.offers = offerPowers(run); go('power'); } },
+        h('span', { className: 'battleicon', innerHTML: '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27l4-4M8 21l3 3M22 4h6v6L12 26l-6-6z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M27 27l-4-4M24 21l-3 3M10 4H4v6l6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg>' }),
+        h('span', {}, h('b', {}, 'To the battle'), h('small', {}, 'Choose a power, then face the next wave'))),
         h('span', { className: 'note' }, `Gold you keep carries over to the next passage.`)));
   }
 
@@ -6429,6 +6523,1392 @@ In conclusion, people move to cities largely in search of better jobs, education
 n9: ['Causes and solutions are explicitly linked ("Since the main cause is economic...").', 'Ideas are developed in depth, with specific sectors and mechanisms.', 'Fluent, sophisticated language: pull factor, natural rural advantages, a genuine choice rather than a sacrifice.']
 }
 };
+
+</script>
+<script>
+// Peak Goat word lists. Each answer has an elevation in metres: common answers stay low,
+// rare and specialist answers climb towards the 8,848 m summit. "a=b" entries are other accepted spellings.
+window.GOAT_CATS = [
+ { id: "fruit", prompt: "A fruit", words: `
+avocado:60,blood orange:60,apple:120,tangerine:130,banana:150,orange:180,blackberry:200,grape:260,melon:260,strawberry:300,grapefruit:330,
+cherry tomato:330,watermelon:380,lemon:400,mandarin:400,pineapple:450,cranberry:460,cherry:520,date:530,pear:550,peach:600,nectarine:600,
+galia melon:600,clementine:650,rockmelon:650,coconut:700,cantaloupe:730,lime:750,crabapple:760,honeydew:810,mango:850,sloe:880,olive:890,kiwi:900,
+blueberry:950,tomato:970,amla:990,plum:1000,raisin:1050,raspberry:1100,jamun:1100,gooseberry:1130,apricot:1200,blackcurrant:1210,noni:1210,
+mulberry:1290,papaya:1300,acerola:1320,plantain:1360,fig:1400,prune:1440,guarana:1440,pomegranate:1500,pomelo:1520,cashew apple:1550,guava:1600,
+tamarind:1600,wood apple:1660,acai:1680,lychee:1700,goji berry:1760,muskmelon:1780,redcurrant:1840,white currant:1890,dragon fruit:1900,
+elderberry:1920,passion fruit:2000,yuzu:2000,sapote:2000,star fruit:2100,boysenberry:2100,juneberry:2100,wineberry:2200,physalis:2230,persimmon:2300,
+dewberry:2300,breadfruit:2350,jackfruit:2400,tayberry:2400,lingonberry:2480,loganberry:2500,durian:2600,marionberry:2600,cloudberry:2610,
+jostaberry:2700,huckleberry:2730,haskap:2800,rose apple:2860,sea grape:2900,sugar apple:2980,longan:3000,karonda:3000,rambutan:3100,grumichama:3100,
+wax apple:3110,coco plum:3200,ugli fruit:3240,mangosteen:3300,pequi:3300,bilberry:3360,bacuri:3400,damson:3490,kumquat:3500,araza:3500,cocona:3600,
+greengage:3620,hog plum:3700,calamansi:3740,carambola:3800,sour orange:3800,star apple:3870,bergamot:3900,pawpaw:3990,quince:4000,citron:4000,
+buddhas hand:4100,jujube:4120,soursop:4200,yellow dragon fruit:4200,finger lime:4250,cherry plum:4300,marula:4370,mirabelle:4400,chokeberry:4500,
+sweetsop:4500,loquat:4600,salmonberry:4600,kiwiberry:4600,pawpaw apple:4730,sea buckthorn:4740,serviceberry:4850,pulasan:4880,rowanberry:4980,
+sapodilla:5000,abiu:5020,sugar plum:5110,canistel:5160,salak:5200,velvet apple:5230,black sapote:5310,mabolo:5360,white sapote:5450,binjai:5480,
+babaco:5590,feijoa:5600,kedondong:5610,naranjilla:5730,ambarella:5740,matoa:5860,lucuma:5870,cherimoya:5900,davidson plum:5990,pitanga:6010,
+cupuaçu:6100,quandong:6120,camu camu:6150,riberry:6240,cempedak:6290,muntries:6370,ackee:6400,marang:6440,lilly pilly:6490,rambai:6580,langsat:6600,
+emu apple:6620,duku:6720,burdekin plum:6750,horned melon:6800,gac:6860,kakadu plum:6870,medlar:7000,monstera deliciosa:7000,desert lime:7000,
+safou:7100,yangmei:7100,miracle fruit:7200,maqui berry:7290,chinese bayberry:7290,aguaje:7480,kiwai:7480,mamey sapote:7600,bignay:7670,akebia:7670,
+santol:7800,kei apple:7860,hardy kiwi:7860,hala fruit:8040,shipova:8040,bael:8100,ilama:8230,azarole:8230,mangaba:8420,illawarra plum:8420,
+jabuticaba:8450,keppel fruit:8610,gubinge:8610,lardizabala:8800,ximenia:8800,litchi=lychee,pitaya=dragon fruit,kiwano=horned melon,snake fruit=salak,
+graviola=soursop,custard apple=cherimoya,kiwifruit=kiwi,naseberry=sapodilla,vu sua=star apple,mang cau=sugar apple,calamondin=calamansi,
+cape gooseberry=physalis,golden berry=physalis,lingonberries=lingonberry,dates=date,black currant=blackcurrant,red currant=redcurrant,
+dragonfruit=dragon fruit,passionfruit=passion fruit,starfruit=star fruit,cantaloup=cantaloupe,mangoes=mango,tomatoes=tomato,indian gooseberry=amla,
+java plum=jamun,barbados cherry=acerola,surinam cherry=pitanga,saskatoon=juneberry,honeyberry=haskap,aronia=chokeberry,guanabana=soursop,
+mamey=mamey sapote,wax jambu=wax apple,buddha s hand=buddhas hand,kakadu=kakadu plum,yumberry=yangmei,waxberry=yangmei,bayberry=yangmei,tao=apple,
+chuoi=banana,cam=orange,xoai=mango,dua hau=watermelon,sau rieng=durian,mit=jackfruit,thanh long=dragon fruit,chom chom=rambutan,mang cut=mangosteen,
+nhan=longan,vai=lychee,oi=guava,du du=papaya,buoi=pomelo,quyt=mandarin,le=pear,dao=peach,man=plum,me=tamarind,khe=star fruit,hong=persimmon,sung=fig,
+na=sugar apple,sapoche=sapodilla` },
+ { id: "europe", prompt: "A country in Europe", words: `
+france:90,germany:110,italy:120,spain:130,united kingdom:150,russia:200,greece:300,portugal:400,netherlands:450,switzerland:500,sweden:550,norway:600,
+ireland:650,scotland:650,belgium:700,austria:800,poland:850,denmark:900,finland:1000,ukraine:1100,turkey:1200,czech republic:1500,hungary:1600,
+iceland:1800,croatia:2000,wales:2000,northern ireland:2100,romania:2200,bulgaria:2600,serbia:2900,slovakia:3300,slovenia:3600,belarus:3800,
+luxembourg:4000,lithuania:4200,estonia:4300,latvia:4400,albania:4700,malta:4800,cyprus:5000,monaco:5200,bosnia and herzegovina:5300,
+north macedonia:5600,montenegro:5900,georgia:6200,moldova:6400,andorra:6600,armenia:6800,kosovo:7000,azerbaijan:7100,liechtenstein:7300,
+kazakhstan:7500,san marino:7800,vatican city:8200,uk=united kingdom,britain=united kingdom,great britain=united kingdom,england=united kingdom,
+holland=netherlands,czechia=czech republic,bosnia=bosnia and herzegovina,macedonia=north macedonia,vatican=vatican city,holy see=vatican city,
+turkiye=turkey,deutschland=germany,espana=spain,italia=italy,the netherlands=netherlands,the uk=united kingdom,phap=france,duc=germany,y=italy,
+tay ban nha=spain,anh=united kingdom,nga=russia,ha lan=netherlands,thuy si=switzerland,thuy dien=sweden,bo dao nha=portugal,hy lap=greece,
+ba lan=poland,na uy=norway,dan mach=denmark,phan lan=finland,ao=austria,bi=belgium,ukraina=ukraine,tho nhi ky=turkey,hellas=greece,suomi=finland,
+polska=poland,eire=ireland,republic of ireland=ireland`,
+   not: {"europe": "Europe is a continent! Name one of its countries.", "european union": "The EU is a union of countries! Name one.", "eu": "The EU is a union of countries! Name one.", "scandinavia": "Scandinavia is a region! Name a country in it.", "gibraltar": "Gibraltar is a British territory. Try a country!"} },
+ { id: "instrument", prompt: "A musical instrument", words: `
+organ:60,electric piano:60,piano:100,guitar:110,drum:150,bell:240,violin:250,keyboard:300,flute:400,synthesizer:420,trumpet:450,saxophone:500,
+recorder:600,bass guitar:600,grand piano:600,tambourine:650,gong:650,harmonium:650,triangle:700,melodica:710,kazoo:750,bass drum:770,ukulele:800,
+tom tom:830,pan flute:840,harp:900,cymbal:900,hi hat:900,bugle:940,dhol:960,cello:1000,bansuri:1020,cornet:1040,angklung:1080,clarinet:1100,conga:1130,
+gamelan:1140,handpan:1200,djembe:1230,concertina:1260,trombone:1300,snare drum:1320,jaw harp:1320,slide whistle:1390,harmonica:1400,timpani:1420,
+tubular bells:1450,double bass:1500,maracas:1500,sleigh bells:1510,cowbell:1520,bass clarinet:1570,accordion:1600,vibraphone:1610,cor anglais:1630,
+mellophone:1690,xylophone:1700,lyre:1710,saz:1750,bongo:1800,keytar:1810,darbuka:1820,talking drum:1880,tuba:1900,tin whistle:1900,sao truc:1940,
+banjo:2000,vuvuzela:2000,dan nhi:2000,euphonium:2100,tanpura:2100,sarangi:2150,sousaphone:2200,mridangam:2200,ghatam:2250,castanets:2300,gayageum:2300,
+flugelhorn:2310,haegeum:2360,viola:2400,cajon:2410,janggu:2410,kulintang:2460,oboe:2500,kendang:2510,washboard:2520,rebana:2560,piccolo:2600,
+khene:2610,wood block:2620,ranat:2660,dan day:2710,claves:2730,dan tinh:2760,bagpipes:2800,rainstick:2810,autoharp:2830,guiro:2870,mandolin:2900,
+cabasa:2920,bouzouki:2930,agogo:2970,french horn:3000,berimbau:3020,charango:3040,cuica:3070,surdo:3120,santoor:3140,pandeiro:3170,marimba:3200,
+timbales:3220,sarod:3250,tongue drum:3270,lute:3300,uilleann pipes:3330,veena:3350,bodhran:3380,bassoon:3400,melodeon:3430,duduk:3460,calliope:3480,
+carillon:3530,alphorn:3560,tenor horn:3580,sitar:3600,wagner tuba:3630,taiko:3670,basset horn:3680,guitalele:3730,dizi:3770,mandola:3790,domra:3840,
+fife:3870,tar:3890,setar:3940,conch:3980,qanun:3990,didgeridoo:4000,ney:4040,shofar:4080,riq:4090,daf:4140,mellotron:4190,bendir:4190,balafon:4240,
+stylophone:4290,harpsichord:4300,valiha:4300,akonting:4350,steelpan:4400,cimbalom:4400,shekere:4400,udu:4450,zither:4500,kora:4500,slit drum:4500,
+tabla:4600,zurna:4600,damaru:4600,esraj:4700,bandura:4730,glockenspiel:4800,rudra veena:4800,ngoni:4850,nadaswaram:4900,gusli:4980,ocarina:5000,
+biwa:5000,piri:5100,kantele:5110,dulcimer:5200,daegeum:5200,hardanger fiddle:5230,kkwaenggwari:5300,rebab:5360,kalimba:5400,sasando:5400,
+kamancheh:5480,khim:5500,balalaika:5600,trong com:5600,morin khuur:5610,phach:5700,sheng:5740,theremin:5800,bullroarer:5800,suona:5860,guzheng:5900,
+quijada:5900,hulusi:5990,dan bau:6000,crwth:6000,cajon drum:6100,xiao:6120,erhu:6200,swarmandal:6200,theorbo:6240,pipa:6300,santur:6300,
+viola da gamba:6370,yangqin:6400,glass harmonica:6490,oud:6500,ruan:6500,koto:6600,liuqin:6600,dobro:6620,shakuhachi:6700,bawu:6700,dan nguyet:6750,
+hulusi pipe:6800,shehnai:6870,shamisen:6900,matouqin:6900,celesta:7000,cuatro:7000,lithophone:7000,bandoneon:7100,klong put:7100,serinette:7100,
+contrabassoon:7200,clavichord:7230,trung:7290,virginal:7360,hurdy gurdy:7400,tromba marina:7480,spinet:7490,lirone:7620,ophicleide:7670,cittern:7750,
+rackett:7860,gittern:7880,sackbut:8000,psaltery:8020,octobass:8040,serpent:8100,rebec:8150,hydraulophone:8230,shawm:8280,crumhorn:8300,
+sackbut horn:8410,pyrophone:8420,cornett:8540,nyckelharpa:8600,sarrusophone:8610,serpentine:8670,ondes martenot:8800,heckelphone:8800,
+ophicleide horn:8800,drums=drum,drum kit=drum,sax=saxophone,bagpipe=bagpipes,uke=ukulele,mbira=kalimba,dan tranh=koto,monochord=dan bau,
+hurdy gurdy=hurdy gurdy,steel drum=steelpan,steel pan=steelpan,cymbals=cymbal,bongos=bongo,contrabass=double bass,upright bass=double bass,
+bass=bass guitar,electric guitar=guitar,acoustic guitar=guitar,pan pipes=pan flute,panpipes=pan flute,kettle drum=timpani,snare=snare drum,
+synth=synthesizer,pipe organ=organ,hammond organ=organ,k long put=klong put,t rung=trung,dan ty ba=pipa,horsehead fiddle=morin khuur,
+glass armonica=glass harmonica,bells=bell,electric keyboard=keyboard,keyboards=keyboard,digital piano=electric piano,stage piano=electric piano,
+baby grand=grand piano,upright piano=piano,fiddle=violin,kick drum=bass drum,tom=tom tom,hihat=hi hat,hang drum=handpan,hang=handpan,
+mouth harp=jaw harp,jews harp=jaw harp,swanee whistle=slide whistle,chimes=tubular bells,english horn=cor anglais,baglama=saz,darabukka=darbuka,
+doumbek=darbuka,goblet drum=darbuka,bamboo flute=sao truc,log drum=slit drum,santour=santoor,dan da=lithophone,sao=sao truc,trong=drum,dan=guitar,
+dan ghi ta=guitar,dan piano=piano,dan vi cam=violin,ken=trumpet,ken harmonica=harmonica,electric violin=violin,alto sax=saxophone,tenor sax=saxophone,
+soprano sax=saxophone,alto saxophone=saxophone,tenor saxophone=saxophone,electric bass=bass guitar,maraca=maracas,recorders=recorder` },
+ { id: "dog", prompt: "A dog breed", words: `
+mixed breed:60,labrador:100,golden retriever:180,poodle:200,german shepherd:220,toy poodle:240,bulldog:250,chihuahua:350,beagle:400,
+miniature schnauzer:420,husky:450,pug:500,french bulldog:550,yorkshire terrier:600,spitz:600,pitbull:650,maltipoo:650,cavapoo:700,schnauzer:710,
+japanese spitz:760,springer spaniel:780,corgi:800,german spitz:810,bull terrier:840,tibetan terrier:870,dachshund:900,boston terrier:910,coonhound:920,
+scottish terrier:970,foxhound:970,shih tzu:1000,bernedoodle:1030,west highland terrier:1040,sheepadoodle:1080,rottweiler:1100,cocker spaniel:1100,
+mastiff:1100,aussiedoodle:1140,great pyrenees:1160,morkie:1190,dalmatian:1200,alaskan malamute:1230,puggle:1240,collie:1290,boxer:1300,
+jack russell:1300,rough collie:1300,bearded collie:1350,basset hound:1360,border collie:1400,german shorthaired pointer:1410,pekingese:1420,
+flat coated retriever:1460,lhasa apso:1490,great dane:1500,parson russell terrier:1510,havanese:1550,american staffordshire terrier:1570,doberman:1600,
+cane corso:1610,miniature pinscher:1620,shetland sheepdog:1680,rat terrier:1680,pomeranian:1700,neapolitan mastiff:1730,labradoodle:1740,
+dogue de bordeaux:1780,greyhound:1800,cockapoo:1810,english mastiff:1840,goldendoodle:1870,giant schnauzer:1890,old english sheepdog:1940,
+standard poodle:1950,saint bernard:2000,staffordshire bull terrier:2000,hmong dog:2000,pomsky:2100,hokkaido:2100,shikoku:2140,tibetan spaniel:2180,
+airedale terrier:2210,harrier:2220,plott hound:2260,bichon frise:2300,redbone coonhound:2300,bullmastiff:2330,bluetick coonhound:2340,
+scottish deerhound:2380,australian shepherd:2400,lurcher:2410,keeshond:2440,galgo:2450,podenco:2490,shiba inu:2500,cirneco:2530,dogo argentino:2560,
+ibizan hound:2570,maltese:2600,curly coated retriever:2610,chesapeake bay retriever:2650,belgian malinois:2670,nova scotia duck tolling retriever:2690,
+akita:2700,cavalier king charles spaniel:2700,field spaniel:2730,sussex spaniel:2770,kelpie:2790,bernese mountain dog:2800,clumber spaniel:2810,
+welsh springer spaniel:2850,irish water spaniel:2890,newfoundland:2900,australian cattle dog:2900,boykin spaniel:2930,german wirehaired pointer:2970,
+samoyed:3000,bloodhound:3000,gordon setter:3000,english setter:3010,portuguese water dog:3040,spanish water dog:3080,barbet:3120,irish setter:3130,
+miniature american shepherd:3160,chow chow:3200,tervuren:3200,pointer:3240,dutch shepherd:3240,white swiss shepherd:3280,czechoslovakian wolfdog:3320,
+brittany:3360,alaskan klee kai:3360,afghan hound:3400,greenland dog:3400,norwegian elkhound:3440,wire fox terrier:3470,affenpinscher:3480,
+shar pei:3500,brussels griffon:3520,toy fox terrier:3560,cairn terrier:3590,silky terrier:3600,australian terrier:3630,norfolk terrier:3670,
+border terrier:3700,norwich terrier:3710,skye terrier:3750,sealyham terrier:3790,whippet:3800,chinese crested:3810,kerry blue terrier:3830,
+soft coated wheaten terrier:3870,irish wolfhound:3900,irish terrier:3910,italian greyhound:3930,welsh terrier:3950,lakeland terrier:3990,papillon:4000,
+manchester terrier:4030,japanese chin:4040,patterdale terrier:4070,miniature bull terrier:4110,presa canario:4150,tosa:4160,fila brasileiro:4190,
+basenji:4200,great swiss mountain dog:4220,appenzeller:4260,kai ken:4270,akbash:4300,kuvasz:4340,maremma:4380,jindo:4390,rhodesian ridgeback:4400,
+pyrenean mastiff:4420,landseer:4460,weimaraner:4500,thai ridgeback:4500,bac ha dog:4500,carolina dog:4600,saarloos wolfdog:4600,tamaskan:4700,
+bedlington terrier:4730,vizsla:4800,canadian eskimo dog:4810,dandie dinmont terrier:4850,groenendael:4910,sloughi:4980,saluki:5000,laekenois:5020,
+tibetan mastiff:5100,chinook:5110,russian toy:5120,borzoi:5200,kooikerhondje:5230,prague ratter:5230,mountain cur:5330,spinone italiano:5360,
+treeing walker coonhound:5430,briard:5480,american english coonhound:5540,leonberger:5600,bouvier des flandres:5610,wetterhoun:5640,entlebucher:5740,
+stabyhoun:5750,drentsche patrijshond:5850,peruvian hairless dog:5860,schipperke:5900,small munsterlander:5960,swedish vallhund:5990,
+large munsterlander:6060,pharaoh hound:6100,finnish spitz:6120,pudelpointer:6170,karelian bear dog:6240,braque francais:6270,komondor:6300,laika:6370,
+bracco italiano:6370,slovensky cuvac:6480,kangal:6490,polish lowland sheepdog:6580,puli:6600,anatolian shepherd:6620,catahoula leopard dog:6690,
+caucasian shepherd:6750,blue lacy:6790,boerboel:6870,phu quoc ridgeback:6900,leopard hound:6900,beauceron:7000,dunker:7000,telomian:7100,
+norrbottenspets:7100,lapponian herder:7220,chippiparai:7270,otterhound:7300,finnish lapphund:7340,rajapalayam:7440,swedish lapphund:7460,
+icelandic sheepdog:7590,xoloitzcuintli:7600,mudhol hound:7610,norwegian buhund:7710,segugio italiano:7780,azawakh:7800,gotland hound:7830,
+lagotto romagnolo:7900,hovawart:7950,halden hound:7950,norwegian lundehund:8000,hygen hound:8070,sapsali:8120,schillerstovare:8190,bergamasco:8200,
+pumi:8290,tornjak:8310,mudi:8400,karst shepherd:8440,cesky terrier:8460,sarplaninac:8560,lancashire heeler:8630,armant:8680,catalburun:8700,
+thai bangkaew:8800,tazy:8800,labrador retriever=labrador,lab=labrador,siberian husky=husky,welsh corgi=corgi,sausage dog=dachshund,
+doberman pinscher=doberman,st bernard=saint bernard,alsatian=german shepherd,xolo=xoloitzcuintli,phu quoc=phu quoc ridgeback,shiba=shiba inu,
+yorkie=yorkshire terrier,frenchie=french bulldog,jack russell terrier=jack russell,cavalier=cavalier king charles spaniel,bernese=bernese mountain dog,
+lundehund=norwegian lundehund,pit bull=pitbull,american pit bull terrier=pitbull,staffy=staffordshire bull terrier,westie=west highland terrier,
+scottie=scottish terrier,malinois=belgian malinois,sheltie=shetland sheepdog,blue heeler=australian cattle dog,cattle dog=australian cattle dog,
+korean jindo=jindo,english bulldog=bulldog,sheepdog=old english sheepdog,peruvian inca orchid=peruvian hairless dog,great pyrenees dog=great pyrenees,
+malamute=alaskan malamute,mutt=mixed breed,mongrel=mixed breed,crossbreed=mixed breed,cho ta=mixed breed,cho co=mixed breed,
+mini schnauzer=miniature schnauzer,pomeranian spitz=german spitz,coon hound=coonhound,black and tan coonhound=coonhound,english foxhound=foxhound,
+american foxhound=foxhound,gsp=german shorthaired pointer,flatcoat=flat coated retriever,amstaff=american staffordshire terrier,
+min pin=miniature pinscher,french mastiff=dogue de bordeaux,bordeaux mastiff=dogue de bordeaux,mastino napoletano=neapolitan mastiff,
+standard schnauzer=schnauzer,bobtail hmong=hmong dog,cho hmong coc duoi=hmong dog,cho bac ha=bac ha dog,cho phu quoc=phu quoc ridgeback,
+toller=nova scotia duck tolling retriever,belgian tervuren=tervuren,wheaten terrier=soft coated wheaten terrier,kerry blue=kerry blue terrier,
+maremma sheepdog=maremma,belgian sheepdog=groenendael,pon=polish lowland sheepdog,catahoula=catahoula leopard dog,golden=golden retriever,
+gsd=german shepherd,doodle=goldendoodle,poodles=poodle,pugs=pug,beagles=beagle,corgis=corgi,huskies=husky` },
+ { id: "element", prompt: "A chemical element", words: `
+oxygen:100,hydrogen:120,carbon:150,gold:180,iron:200,silver:220,helium:260,nitrogen:300,copper:320,aluminium:450,sodium:500,calcium:550,lead:650,
+zinc:700,uranium:750,mercury:800,chlorine:850,potassium:900,magnesium:950,platinum:1000,neon:1050,sulfur:1100,silicon:1150,nickel:1200,tin:1250,
+iodine:1300,fluorine:1350,lithium:1400,titanium:1450,phosphorus:1600,cobalt:1700,argon:1800,plutonium:1900,radon:2000,radium:2100,chromium:2200,
+tungsten:2300,boron:2400,krypton:2500,xenon:2600,manganese:2700,arsenic:2800,bromine:2900,beryllium:3100,cadmium:3200,bismuth:3300,palladium:3400,
+osmium:3500,iridium:3600,gallium:3700,germanium:3800,selenium:3900,strontium:4000,barium:4100,caesium:4200,rubidium:4300,vanadium:4400,zirconium:4500,
+molybdenum:4600,antimony:4700,tellurium:4800,thallium:4900,polonium:5000,francium:5100,americium:5200,einsteinium:5300,scandium:5400,yttrium:5500,
+indium:5600,rhodium:5700,ruthenium:5800,astatine:5900,technetium:6000,niobium:6000,actinium:6100,thorium:6150,neptunium:6200,curium:6250,
+californium:6300,nobelium:6350,lanthanum:6400,cerium:6450,neodymium:6500,praseodymium:6800,promethium:6850,samarium:6900,europium:6950,gadolinium:7000,
+terbium:7050,dysprosium:7100,holmium:7150,erbium:7200,thulium:7250,ytterbium:7300,lutetium:7350,hafnium:7400,tantalum:7450,rhenium:7500,
+protactinium:7600,berkelium:7700,fermium:7750,mendelevium:7800,lawrencium:7850,rutherfordium:7900,dubnium:7950,seaborgium:8000,bohrium:8050,
+hassium:8100,meitnerium:8150,darmstadtium:8200,roentgenium:8250,copernicium:8300,nihonium:8400,flerovium:8450,moscovium:8500,livermorium:8550,
+tennessine:8650,oganesson:8800,aluminum=aluminium,sulphur=sulfur,cesium=caesium,wolfram=tungsten,oxi=oxygen,hidro=hydrogen,cacbon=carbon,vang=gold,
+sat=iron,bac=silver,dong=copper,nhom=aluminium,kem=zinc,chi=lead,thuy ngan=mercury,nito=nitrogen,luu huynh=sulfur,canxi=calcium,natri=sodium,
+kali=potassium,magie=magnesium,photpho=phosphorus,clo=chlorine,flo=fluorine,iot=iodine,urani=uranium,plutoni=plutonium,heli=helium,titan=titanium,
+coban=cobalt,niken=nickel,thiec=tin,platin=platinum,bach kim=platinum,silic=silicon,liti=lithium,radi=radium`,
+   not: {"water": "Water is a compound (H2O), not an element!", "salt": "Salt is a compound, not an element!", "steel": "Steel is an alloy, not an element!", "bronze": "Bronze is an alloy, not an element!", "brass": "Brass is an alloy, not an element!", "air": "Air is a mixture of gases, not an element!", "fire": "Fire is not an element in chemistry! Try the periodic table.", "earth": "Earth is not an element in chemistry! Try the periodic table.", "diamond": "Diamond is a form of carbon! Try the element name.", "vibranium": "Vibranium is from Marvel, not the periodic table!", "kryptonite": "Kryptonite is from Superman, not the periodic table!", "adamantium": "Adamantium is fictional! Try the periodic table."} },
+ { id: "dino", prompt: "A dinosaur", words: `
+tyrannosaurus:100,triceratops:200,velociraptor:300,stegosaurus:400,brachiosaurus:600,archaeopteryx:650,rex:650,diplodocus:800,spinosaurus:900,
+ankylosaurus:1000,allosaurus:1300,brontosaurus:1400,apatosaurus:1500,parasaurolophus:1800,iguanodon:1900,kentrosaurus:2000,ornithomimus:2100,
+torosaurus:2100,stegoceras:2180,dilophosaurus:2200,struthiomimus:2200,barosaurus:2270,camarasaurus:2310,massospondylus:2350,pachycephalosaurus:2400,
+saltasaurus:2410,giraffatitan:2430,alamosaurus:2510,ouranosaurus:2520,gallimimus:2600,cryolophosaurus:2600,herrerasaurus:2620,tenontosaurus:2680,
+megalosaurus:2700,eoraptor:2730,camptosaurus:2760,protoceratops:2800,lambeosaurus:2830,heterodontosaurus:2840,carnotaurus:2900,centrosaurus:2930,
+nodosaurus:2930,oviraptor:3000,edmontonia:3010,chasmosaurus:3040,saurolophus:3090,compsognathus:3100,sinosauropteryx:3140,hypacrosaurus:3180,
+styracosaurus:3200,psittacosaurus:3250,brachylophosaurus:3260,deinonychus:3300,megaraptor:3340,hypsilophodon:3350,giganotosaurus:3400,raptorex:3420,
+dromaeosaurus:3460,ceratosaurus:3500,nanotyrannus:3510,tarbosaurus:3560,rugops:3590,edmontosaurus:3600,daspletosaurus:3670,abelisaurus:3670,
+torvosaurus:3760,gorgosaurus:3770,coelophysis:3800,citipati:3840,acrocanthosaurus:3870,corythosaurus:3900,anchiornis:3920,carcharodontosaurus:3980,
+argentinosaurus:4000,shuvuuia:4000,titanosaurus:4080,leaellynasaura:4090,troodon:4100,muttaburrasaurus:4170,dreadnoughtus:4190,albertosaurus:4200,
+sauropelta:4250,patagotitan:4290,baryonyx:4300,omeisaurus:4330,plateosaurus:4400,supersaurus:4400,cetiosaurus:4420,sauroposeidon:4500,
+dicraeosaurus:4500,therizinosaurus:4600,scelidosaurus:4600,polacanthus:4600,hylaeosaurus:4620,saichania:4650,pinacosaurus:4670,utahraptor:4700,
+tarchia:4700,leptoceratops:4710,talarurus:4720,diabloceratops:4750,nasutoceratops:4770,utahceratops:4800,mapusaurus:4820,medusaceratops:4820,
+sinoceratops:4840,xenoceratops:4870,avaceratops:4890,pachyrhinosaurus:4900,shantungosaurus:4920,tyrannotitan:4930,tsintaosaurus:4940,olorotitan:4970,
+gryposaurus:4990,microraptor:5000,prosaurolophus:5020,alioramus:5040,kritosaurus:5040,charonosaurus:5070,dryosaurus:5090,majungasaurus:5100,
+thescelosaurus:5110,orodromeus:5140,concavenator:5150,lesothosaurus:5160,gasparinisaura:5190,prenocephale:5210,homalocephale:5240,guanlong:5250,
+euhelopus:5260,shunosaurus:5290,suchomimus:5300,vulcanodon:5310,melanorosaurus:5330,dilong:5360,riojasaurus:5360,thecodontosaurus:5380,maiasaura:5400,
+anchisaurus:5410,rapetosaurus:5430,ampelosaurus:5460,tianyulong:5470,isisaurus:5480,euoplocephalus:5500,nemegtosaurus:5510,opisthocoelicaudia:5530,
+puertasaurus:5560,kulindadromeus:5580,futalognkosaurus:5580,bajadasaurus:5600,brachytrachelopan:5630,australovenator:5650,neovenator:5680,
+sinornithosaurus:5690,siamotyrannus:5700,sinraptor:5730,yangchuanosaurus:5750,monolophosaurus:5780,caudipteryx:5800,coelurus:5800,ornitholestes:5820,
+tanycolagreus:5850,proceratosaurus:5870,lythronax:5900,beipiaosaurus:5910,teratophoneus:5920,zhuchengtyrannus:5950,eotyrannus:5970,mamenchisaurus:6000,
+aucasaurus:6000,gigantoraptor:6020,skorpiovenator:6020,ekrixinatosaurus:6040,rajasaurus:6070,elaphrosaurus:6090,amargasaurus:6100,noasaurus:6120,
+deinocheirus:6130,ichthyovenator:6140,oxalaia:6170,sigilmassasaurus:6190,afrovenator:6220,balaur:6240,eustreptospondylus:6240,piatnitzkysaurus:6270,
+saurornitholestes:6290,dracorex:6300,bambiraptor:6310,atrociraptor:6340,magyarosaurus:6350,dakotaraptor:6360,achillobator:6390,linheraptor:6410,
+tsaagan:6440,europasaurus:6450,zhenyuanlong:6460,changyuraptor:6490,nigersaurus:6500,xiaotingia:6510,aurornis:6530,stygimoloch:6560,khaan:6560,
+conchoraptor:6580,anzu:6610,nomingia:6630,avimimus:6660,achelousaurus:6670,saurornithoides:6680,zanabazar:6710,sinovenator:6730,byronosaurus:6760,
+einiosaurus:6780,alvarezsaurus:6780,linhenykus:6800,segnosaurus:6830,erlikosaurus:6850,nothronychus:6880,regaliceratops:6890,kosmoceratops:6900,
+falcarius:6900,alxasaurus:6930,harpymimus:6950,pelecanimimus:6980,minmi:7000,wendiceratops:7000,sinornithomimus:7000,yi qi:7100,mei:7100,
+velocisaurus:7190,yutyrannus:7200,ambopteryx:7220,indosuchus:7290,masiakasaurus:7300,epidexipteryx:7340,coronosaurus:7380,mononykus:7400,
+scansoriopteryx:7460,tianchisaurus:7480,jinfengopteryx:7570,haplocheirus:7590,irritator:7600,microvenator:7670,zuniceratops:7700,limusaurus:7710,
+nqwebasaurus:7760,eodromaeus:7830,aerosteon:7860,borealopelta:7900,buitreraptor:7950,orkoraptor:7950,tachiraptor:8040,austroraptor:8070,
+pegomastax:8100,daemonosaurus:8140,gargoyleosaurus:8190,tawa:8230,qianzhousaurus:8300,kunbarrasaurus:8310,chindesaurus:8330,halszkaraptor:8400,
+sanjuansaurus:8420,ozraptor:8440,pisanosaurus:8520,serendipaceratops:8560,nyasasaurus:8600,eocursor:8610,spinops:8680,fruitadens:8710,zalmoxes:8800,
+manidens:8800,t rex=tyrannosaurus,trex=tyrannosaurus,tyrannosaurus rex=tyrannosaurus,raptor=velociraptor,yi=yi qi,stego=stegosaurus,trike=triceratops,
+bronto=brontosaurus,seismosaurus=diplodocus,ultrasaurus=supersaurus,spino=spinosaurus,dilo=dilophosaurus,parasaur=parasaurolophus,
+pachy=pachycephalosaurus,giga=giganotosaurus,anky=ankylosaurus,brachio=brachiosaurus,raptors=velociraptor,velociraptors=velociraptor,
+khung long bao chua=tyrannosaurus,khung long ba sung=triceratops`,
+   not: {"pterodactyl": "Pterodactyls flew, but they were not dinosaurs!", "pteranodon": "Pteranodons were flying reptiles, not dinosaurs!", "plesiosaur": "Plesiosaurs were sea reptiles, not dinosaurs!", "mosasaur": "Mosasaurs were sea reptiles, not dinosaurs!", "mammoth": "Mammoths were mammals, millions of years later!", "dimetrodon": "Dimetrodon lived before the dinosaurs!", "indominus rex": "Indominus rex is from Jurassic World, not a real dinosaur!", "dimorphodon": "Dimorphodon was a flying reptile, not a dinosaur!", "quetzalcoatlus": "Quetzalcoatlus was a flying reptile, not a dinosaur!", "ichthyosaur": "Ichthyosaurs were sea reptiles, not dinosaurs!", "elasmosaurus": "Elasmosaurus was a sea reptile, not a dinosaur!", "sarcosuchus": "Sarcosuchus was a giant crocodile, not a dinosaur!", "megalodon": "Megalodon was a giant shark, not a dinosaur!", "godzilla": "Godzilla is a movie monster, not a dinosaur!", "sabertooth": "Sabre-toothed cats were mammals, not dinosaurs!", "dodo": "Dodos were birds that lived long after the dinosaurs!", "crocodile": "Crocodiles are reptiles, not dinosaurs!", "lizard": "Lizards are reptiles, not dinosaurs!", "komodo dragon": "Komodo dragons are lizards, not dinosaurs!", "dragon": "Dragons are mythical, not dinosaurs!"} },
+ { id: "spice", prompt: "A spice or herb", words: `
+spearmint:60,garlic powder:60,pepper:100,cinnamon:200,onion powder:200,garlic:250,ginger:300,chili flakes:330,chilli:350,mint:400,basil:450,
+cinnamon stick:460,parsley:600,peppermint:600,black sesame:600,cayenne:650,cassia:650,vanilla:700,jalapeno:780,turmeric:800,white pepper:840,
+oregano:900,chive:900,green peppercorn:920,paprika:1000,sesame:1040,italian seasoning:1060,rosemary:1100,lavender:1190,nutmeg:1200,mustard:1200,
+curry powder:1230,thyme:1300,chamomile:1320,cumin:1400,chili powder:1420,gochugaru:1460,coriander:1500,sage:1550,clove:1600,chipotle:1600,
+curry leaf:1610,bay leaf:1700,wasabi:1700,habanero:1730,lemongrass:1800,thai basil:1810,birds eye chilli:1860,dill:1900,cardamom:2000,pandan:2000,
+garlic chives:2000,saffron:2100,five spice:2100,betel leaf:2100,laksa leaf:2260,horseradish:2300,garam masala:2320,lemon basil:2420,star anise:2500,
+poppy seed:2540,elderflower:2580,fennel:2600,marjoram:2700,chaat masala:2740,makrut lime leaf:2750,anise:2800,tandoori masala:2900,lemon verbena:2970,
+harissa:3060,holy basil:3190,tarragon:3200,jerk seasoning:3220,cajun seasoning:3380,allspice:3400,vietnamese coriander:3410,bouquet garni:3540,
+mugwort:3630,ancho:3700,stevia:3850,ghost pepper:3860,scotch bonnet:4020,savory:4060,kashmiri chilli:4180,sumac:4200,black cardamom:4280,
+togarashi:4340,galangal:4500,licorice root:4500,vietnamese balm:4500,fenugreek:4600,celery seed:4600,mitsuba:4600,panch phoron:4730,caraway:4800,
+lemon balm:4870,fines herbes:4870,juniper:5000,lemon myrtle:5000,zaatar:5130,mastic:5130,mace:5200,timut pepper:5270,chervil:5300,sichuan pepper:5400,
+herbes de provence:5400,urfa biber:5400,piment d espelette:5530,sorrel:5600,ras el hanout:5670,guajillo:5670,mexican oregano:5800,aleppo pepper:5930,
+shiso flower:5930,nigella:6000,kinome:6070,asafoetida:6200,pink peppercorn:6200,yuzu kosho:6200,annatto:6300,dried tangerine peel:6330,fish mint:6470,
+sand ginger:6470,lovage:6500,perilla:6600,black lime:6600,catnip:6730,amchoor:6730,kasuri methi:6870,long pepper:7000,sumac powder:7000,
+celery salt:7000,borage:7100,pepperleaf:7100,ajwain:7200,hyssop:7210,mountain pepper:7220,culantro:7300,rue:7330,bush tomato:7340,angelica:7440,
+szechuan button:7460,amchur:7500,berbere:7550,sweet woodruff:7590,baharat:7670,meadowsweet:7710,dukkah:7780,grains of paradise:7800,costmary:7830,
+cubeb:7890,lady s bedstraw:7950,epazote:8000,kokum:8010,sweet cicely:8070,sansho:8100,anardana:8120,bog myrtle:8190,orris root:8230,mahleb:8300,
+alligator pepper:8310,file powder:8350,selim pepper:8440,shichimi:8460,calabash nutmeg:8560,fingerroot:8570,wattleseed:8600,uziza:8680,zedoary:8690,
+wormwood:8800,grains of selim:8800,black pepper=pepper,chili=chilli,chile=chilli,cloves=clove,cilantro=coriander,bay leaves=bay leaf,
+asafetida=asafoetida,tia to=perilla,ngo gai=culantro,shiso=perilla,szechuan pepper=sichuan pepper,mango powder=amchur,chives=chive,
+mustard seed=mustard,peppercorn=pepper,rau ram=vietnamese coriander,vietnamese mint=vietnamese coriander,diep ca=fish mint,
+kaffir lime leaf=makrut lime leaf,lime leaf=makrut lime leaf,la chanh=makrut lime leaf,sesame seed=sesame,cayenne pepper=cayenne,
+chilli powder=chili powder,tulsi=holy basil,kalonji=nigella,methi=fenugreek,carom=ajwain,achiote=annatto,smoked paprika=paprika,winter savory=savory,
+summer savory=savory,licorice=licorice root,liquorice=licorice root,sassafras=file powder,mint leaves=mint,la dua=pandan,chilli flakes=chili flakes,
+red pepper flakes=chili flakes,crushed red pepper=chili flakes,ceylon cinnamon=cinnamon,cinnamon bark=cinnamon,sesame seeds=sesame,
+black sesame seeds=black sesame,me den=black sesame,bird s eye chilli=birds eye chilli,thai chilli=birds eye chilli,ot hiem=birds eye chilli,
+chinese chives=garlic chives,he=garlic chives,la lot=betel leaf,kaffir lime=makrut lime leaf,shichimi togarashi=shichimi,espelette=piment d espelette,
+dried orange peel=dried tangerine peel,tran bi=dried tangerine peel,loomi=black lime,dried lime=black lime,dill seed=dill,fennel seed=fennel,
+fennel seeds=fennel,cumin seed=cumin,cumin seeds=cumin,coriander seed=coriander,coriander seeds=coriander,mustard seeds=mustard,yellow mustard=mustard,
+que=cinnamon,hoi=star anise,dinh huong=clove,nghe=turmeric,sa=lemongrass,rieng=galangal,tieu=pepper,hung que=thai basil,thi la=dill,ngo ri=coriander,
+kinh gioi=vietnamese balm,gung=ginger,toi=garlic`,
+   not: {"salt": "Salt is a mineral, not a spice or herb!", "sugar": "Sugar is a sweetener, not a spice or herb!", "msg": "MSG is a seasoning, not a spice or herb!", "ketchup": "Ketchup is a sauce, not a spice or herb!", "soy sauce": "Soy sauce is a sauce, not a spice or herb!", "fish sauce": "Fish sauce is a sauce, not a spice or herb!"} },
+ { id: "veg", prompt: "A vegetable", words: `
+garlic:60,green pepper:60,potato:100,red pepper:110,carrot:120,tomato:150,chilli:170,onion:180,corn:200,ginger:220,lettuce:250,baby corn:280,
+cabbage:300,cucumber:300,green bean:330,kidney bean:330,broccoli:350,black bean:380,spinach:400,bean:400,red onion:440,pea:450,pumpkin:450,romaine:490,
+mushroom:500,bell pepper:550,seaweed:550,cauliflower:600,squash:600,peanut:600,chickpea:650,snow pea:650,celery:700,sugar snap pea:750,eggplant:800,
+broad bean:840,lentil:880,sweet potato:900,zucchini:900,lima bean:940,mung bean:1040,asparagus:1100,soybean:1100,pinto bean:1130,beetroot:1200,
+red cabbage:1230,radish:1300,bean sprout:1320,kelp:1320,kale:1400,nori:1420,leek:1500,portobello:1520,spring onion:1550,brussels sprout:1600,
+button mushroom:1610,fennel:1710,iceberg lettuce:1780,artichoke:1800,rhubarb:1810,shallot:1900,jalapeno:1900,okra:2000,shiitake:2000,
+cherry tomato:2000,turnip:2100,edamame:2100,navy bean:2100,bok choy:2200,savoy cabbage:2220,arugula:2300,marrow:2340,napa cabbage:2400,
+pattypan squash:2460,yam:2500,spaghetti squash:2580,parsnip:2600,cassava:2700,butternut squash:2700,acorn squash:2700,kabocha:2820,taro:2900,
+purple yam:2940,daikon:3000,gourd:3000,straw mushroom:3060,bamboo shoot:3100,wakame:3180,bitter melon:3300,bottle gourd:3300,alfalfa sprouts:3300,
+watercress:3400,microgreens:3420,lotus root:3500,pimento:3540,winter melon:3600,banana pepper:3660,water spinach:3700,poblano:3780,endive:3800,
+chard:3900,water chestnut:3900,heart of palm:3900,nopal:4020,mustard greens:4100,celtuce:4140,collard greens:4200,enoki:4200,water celery:4260,
+malabar spinach:4380,rutabaga:4400,oyster mushroom:4500,taro stem:4500,kohlrabi:4600,luffa:4600,maitake:4600,scorzonera:4730,snake gourd:4760,
+jicama:4800,skirret:4870,moringa:4920,celeriac:5000,yacon:5000,banana blossom:5080,chinese artichoke:5130,chayote:5200,konjac:5240,
+hamburg parsley:5270,romanesco:5400,arrowroot:5400,jute mallow:5400,gai lan:5500,sea kale:5530,broccolini:5560,burdock:5600,good king henry:5670,
+choy sum:5720,sunchoke:5800,orache:5800,sweet potato leaves:5880,tiger nut:5930,chicory:6040,earth pea:6070,mizuna:6200,radicchio:6200,lotus stem:6200,
+fiddlehead:6300,banana stem:6330,tomatillo:6360,water mimosa:6470,tatsoi:6500,yardlong bean:6520,sesbania flower:6600,truffle:6680,pea shoots:6730,
+samphire:6800,wood ear:6840,turnip greens:6870,salsify:7000,king oyster mushroom:7000,beet greens:7000,ivy gourd:7100,oca leaves:7100,purslane:7240,
+hosta shoots:7250,amaranth greens:7380,cardoon:7400,pokeweed:7410,frisee:7520,glasswort:7560,mache:7670,sea purslane:7720,dandelion greens:7810,
+salicornia:7870,nettle:7950,oca:8000,crosne:8030,ramps:8090,ulluco leaves:8180,wild garlic:8230,achira:8340,winged bean:8380,arracacha:8490,
+ulluco:8500,morel:8520,mauka:8650,chanterelle:8660,mashua:8700,porcini:8800,maca:8800,aubergine=eggplant,courgette=zucchini,beet=beetroot,
+pak choi=bok choy,swede=rutabaga,jerusalem artichoke=sunchoke,bitter gourd=bitter melon,morning glory=water spinach,maize=corn,peas=pea,sweetcorn=corn,
+rau muong=water spinach,capsicum=bell pepper,rocket=arugula,swiss chard=chard,collards=collard greens,chinese broccoli=gai lan,manioc=cassava,
+bamboo shoots=bamboo shoot,chinese cabbage=napa cabbage,scallion=spring onion,green onion=spring onion,sweet pepper=bell pepper,ash gourd=winter melon,
+drumstick=moringa,lambs lettuce=mache,cep=porcini,bean sprouts=bean sprout,soya bean=soybean,garbanzo=chickpea,loofah=luffa,
+banana flower=banana blossom,long bean=yardlong bean,string bean=green bean,french bean=green bean,rau ngot=amaranth greens,mushrooms=mushroom,
+chili=chilli,chilli pepper=chilli,chili pepper=chilli,ot=chilli,gung=ginger,baby sweetcorn=baby corn,kidney beans=kidney bean,black beans=black bean,
+purple onion=red onion,cos=romaine,cos lettuce=romaine,romaine lettuce=romaine,rong bien=seaweed,lac=peanut,groundnut=peanut,mangetout=snow pea,
+snap pea=sugar snap pea,fava bean=broad bean,butter bean=lima bean,dau xanh=mung bean,green gram=mung bean,champignon=button mushroom,
+white mushroom=button mushroom,portabella=portobello,fennel bulb=fennel,ube=purple yam,khoai mo=purple yam,nam rom=straw mushroom,
+alfalfa=alfalfa sprouts,palm heart=heart of palm,cactus=nopal,nopales=nopal,stem lettuce=celtuce,rau can=water celery,mong toi=malabar spinach,
+bac ha=taro stem,molokhia=jute mallow,rau day=jute mallow,tigernut=tiger nut,dau rong=winged bean,hoa dien dien=sesbania flower,ngo sen=lotus stem,
+rau nhut=water mimosa,dau hu=pea shoots,ca rot=carrot,khoai tay=potato,ca chua=tomato,hanh tay=onion,bap cai=cabbage,dua chuot=cucumber,
+dua leo=cucumber,bi do=pumpkin,ca tim=eggplant,khoai lang=sweet potato,muop dang=bitter melon,kho qua=bitter melon,dau bap=okra,mang=bamboo shoot,
+su su=chayote,khoai mon=taro,cu cai=radish,sup lo=cauliflower,bong cai xanh=broccoli,rau cai=mustard greens,cai thia=bok choy,hanh la=spring onion,
+toi=garlic,ngo=corn,bap=corn,nam=mushroom,rau mong toi=malabar spinach` },
+ { id: "sport", prompt: "A sport", words: `
+walking:60,football:80,basketball:120,tennis:150,skipping:170,swimming:180,running:200,volleyball:250,dodgeball:280,badminton:300,cycling:350,
+pilates:380,baseball:400,golf:450,aerobics:490,boxing:500,table tennis:550,athletics:600,flag football:600,cricket:650,american football:650,
+tug of war:650,rugby:700,zumba:710,horse riding:740,skiing:750,crossfit:770,hockey:800,sailing:830,calisthenics:830,surfing:900,bungee jumping:900,
+bowling:920,karate:950,skydiving:960,gymnastics:1000,darts:1010,paragliding:1020,scuba diving:1080,judo:1100,billiards:1100,snorkelling:1140,
+snooker:1190,wrestling:1200,rafting:1200,horse racing:1260,esports:1280,archery:1300,mini golf:1320,chess:1370,rollerblading:1390,rowing:1400,
+trail running:1450,weightlifting:1460,skateboarding:1500,trampolining:1510,hiking:1550,cheerleading:1570,breakdancing:1630,fishing:1640,
+powerlifting:1690,fencing:1700,kickboxing:1730,wushu:1750,handball:1800,kung fu:1820,tai chi:1820,karting:1880,snowboarding:1900,ice skating:1910,
+go:1940,taekwondo:2000,yoga:2000,touch rugby:2000,diving:2100,bodybuilding:2100,abseiling:2100,base jumping:2190,climbing:2200,muay thai:2210,
+hang gliding:2280,kayaking:2300,aikido:2320,freediving:2380,jiu jitsu:2430,cliff diving:2470,pickleball:2500,mma:2540,bodyboarding:2560,
+water polo:2600,kendo:2650,paddleboarding:2650,triathlon:2700,shooting:2750,dragon boat racing:2750,rodeo:2840,motor racing:2860,polo:2900,
+kickball:2930,bmx:2970,squash:3000,rounders:3020,mountain biking:3080,krav maga:3120,parkour:3190,canoeing:3200,xiangqi:3210,lacrosse:3300,
+ultimate frisbee:3300,bridge:3300,drag racing:3390,softball:3410,ultramarathon:3480,sumo:3500,futsal:3520,orienteering:3580,bobsleigh:3600,
+beach volleyball:3630,obstacle racing:3670,netball:3740,roller derby:3760,curling:3800,figure skating:3850,freestyle skiing:3850,mountaineering:3950,
+jet skiing:3950,strongman:4040,javelin:4060,arm wrestling:4130,shot put:4170,rhythmic gymnastics:4220,discus:4280,dancesport:4320,long jump:4390,
+track cycling:4410,biathlon:4500,high jump:4500,cornhole:4500,capoeira:4600,real tennis:4600,luge:4700,sambo:4700,savate:4700,vovinam:4800,arnis:4800,
+pencak silat:4900,lethwei:4900,kabaddi:5000,dressage:5000,bokator:5000,show jumping:5100,iaido:5100,rally:5200,kyudo:5200,sepak takraw:5300,
+motocross:5300,speedway:5300,disc golf:5400,rogaining:5400,skeleton:5500,gaelic football:5500,ice climbing:5500,aussie rules:5600,
+underwater rugby:5600,speed skating:5700,canoe polo:5700,ski jumping:5800,footgolf:5800,cross country skiing:5900,kho kho:5900,hurling:6000,
+kitesurfing:6000,yabusame:6000,windsurfing:6100,ssireum:6100,da cau:6200,wakeboarding:6200,glima:6200,water skiing:6300,schwingen:6300,
+synchronised swimming:6400,hornussen:6400,korfball:6500,heptathlon:6500,caber toss:6500,decathlon:6600,eventing:6600,pole vault:6700,cyclo cross:6700,
+jai alai:6800,hammer throw:6800,skittles:6800,petanque:6900,basque pelota:6900,bandy:7000,padel:7000,vovinam viet vo dao:7000,canyoning:7100,
+bo taoshi:7100,underwater hockey:7200,caving:7200,wife carrying:7230,modern pentathlon:7300,cheese rolling:7360,bossaball:7400,steeplechase:7400,
+extreme ironing:7490,racewalking:7500,croquet:7600,sepak raga:7620,shuffleboard:7700,fierljeppen:7750,buzkashi:7800,quidditch:7800,toe wrestling:7880,
+kin ball:7900,footvolley:7900,teqball:8000,bog snorkelling:8020,racquetball:8100,stone skipping:8150,shinty:8200,cup stacking:8280,chess boxing:8300,
+camogie:8300,pesapallo:8400,zorbing:8410,sipa:8500,unicycle hockey:8540,cuju:8600,swamp soccer:8670,mallakhamb:8700,gilli danda:8800,
+mountain unicycling:8800,soccer=football,ping pong=table tennis,track and field=athletics,rock climbing=climbing,bouldering=climbing,ice hockey=hockey,
+field hockey=hockey,bobsled=bobsleigh,jogging=running,octopush=underwater hockey,jianzi=da cau,shuttlecock kicking=da cau,chessboxing=chess boxing,
+kinball=kin ball,formula one=motor racing,formula=motor racing,f=motor racing,motorsport=motor racing,horseback riding=horse riding,
+equestrian=horse riding,weight lifting=weightlifting,bjj=jiu jitsu,brazilian jiu jitsu=jiu jitsu,mixed martial arts=mma,frisbee=ultimate frisbee,
+skating=ice skating,quadball=quidditch,artistic swimming=synchronised swimming,synchronized swimming=synchronised swimming,pool=billiards,
+boules=petanque,bocce=petanque,marathon=running,sprinting=running,trekking=hiking,angling=fishing,rugby league=rugby,rugby union=rugby,
+gridiron=american football,australian rules football=aussie rules,vo thuat=vovinam,cau long=badminton,bong da=football,jump rope=skipping,
+rope skipping=skipping,flag=flag football,scuba=scuba diving,snorkeling=snorkelling,white water rafting=rafting,minigolf=mini golf,
+inline skating=rollerblading,roller skating=rollerblading,trampoline=trampolining,breaking=breakdancing,break dancing=breakdancing,taichi=tai chi,
+go kart=karting,go karting=karting,baduk=go,weiqi=go,rappelling=abseiling,sup=paddleboarding,stand up paddleboarding=paddleboarding,
+stand up paddle=paddleboarding,dragon boat=dragon boat racing,chinese chess=xiangqi,co tuong=xiangqi,ultra marathon=ultramarathon,
+obstacle course racing=obstacle racing,spartan race=obstacle racing,jetski=jet skiing,dance sport=dancesport,ballroom dancing=dancesport,eskrima=arnis,
+kali=arnis,cyclocross=cyclo cross,pelota=basque pelota,nascar=motor racing,superbike=motor racing,motogp=motor racing,ten pin bowling=bowling,
+tenpin=bowling,bong ro=basketball,bong chuyen=volleyball,boi=swimming,bong ban=table tennis,quan vot=tennis,dien kinh=athletics,co vua=chess,
+gym=bodybuilding,weight training=weightlifting,lifting=weightlifting,spinning=cycling,biking=cycling,road cycling=cycling` },
+ { id: "bird", prompt: "A bird", words: `
+dove:60,duckling:60,chicken:80,duck:120,pigeon:150,eagle:180,parrot:220,owl:250,penguin:280,swan:350,crow:400,sparrow:450,goose:500,turkey:550,
+flamingo:600,chick:600,peacock:650,cuckoo:650,jackdaw:650,ostrich:700,nightingale:730,seagull:750,rook:750,robin:800,lark:810,jay:840,wren:890,
+hummingbird:900,bluebird:940,woodpecker:950,finch:970,hawk:1000,mockingbird:1040,blue jay:1050,falcon:1100,cardinal:1130,canada goose:1130,
+pelican:1200,parakeet:1210,black swan:1230,macaw:1290,crane:1300,guinea fowl:1320,kestrel:1360,stork:1400,african grey parrot:1420,buzzard:1440,
+toucan:1500,quail:1520,peregrine falcon:1520,heron:1600,pheasant:1600,snowy owl:1610,partridge:1680,goldfinch:1710,dodo:1760,kingfisher:1800,
+king penguin:1810,mallard:1840,magpie:1900,skylark:1900,cockatiel:1920,vulture:2000,lovebird:2000,house sparrow:2000,canary:2100,kite:2100,
+nutcracker:2100,chough:2160,swallow:2200,catbird:2210,grouse:2260,grackle:2270,emu:2300,meadowlark:2330,junco:2390,budgerigar:2400,sandpiper:2420,
+waxwing:2440,cockatoo:2500,shrike:2500,flycatcher:2560,plover:2580,raven:2600,martin:2610,turaco:2670,conure:2730,cormorant:2740,amazon parrot:2790,
+starling:2800,rosella:2840,gannet:2900,galah:2900,ptarmigan:2960,albatross:3000,wood duck:3010,tern:3060,muscovy duck:3070,snow goose:3130,
+kittiwake:3190,puffin:3200,ibis:3220,avocet:3240,kiwi:3300,stilt:3300,curlew:3360,egret:3380,sea eagle:3410,caracara:3470,merlin:3530,roadrunner:3540,
+burrowing owl:3590,myna:3600,screech owl:3640,kookaburra:3700,chaffinch:3700,bullfinch:3760,greenfinch:3810,warbler:3860,crossbill:3870,osprey:3900,
+grosbeak:3930,bunting:3990,thrush:4020,white eye:4040,drongo:4100,magpie robin:4160,tit:4180,cassowary:4200,shama:4210,tailorbird:4270,condor:4300,
+munia:4330,swift:4340,bird of paradise:4390,pitta:4440,blackbird:4500,fairywren:4500,hornbill:4600,woodcock:4600,cowbird:4600,bobolink:4650,snipe:4670,
+towhee:4700,lapwing:4730,vireo:4760,oystercatcher:4800,phoebe:4810,kingbird:4860,booby:4870,flicker:4910,frigatebird:4930,sapsucker:4970,skua:5000,
+barbet:5020,petrel:5070,trogon:5070,motmot:5120,shearwater:5130,jacamar:5170,lyrebird:5200,guillemot:5200,coucal:5230,loon:5270,eclectus:5280,
+grebe:5330,corella:5330,caique:5380,spoonbill:5400,capercaillie:5430,bittern:5470,junglefowl:5490,coot:5530,curassow:5540,guan:5590,bowerbird:5600,
+moorhen:5600,chachalaca:5640,bustard:5670,pintail:5700,bee eater:5730,shoveler:5750,quetzal:5800,hoopoe:5800,canvasback:5800,bufflehead:5850,
+nuthatch:5870,scoter:5900,bulbul:5930,goldeneye:5960,oriole:6000,barnacle goose:6010,noddy:6060,tanager:6070,skimmer:6110,weaver:6130,godwit:6170,
+kakapo:6200,sunbird:6200,dunlin:6220,chickadee:6270,turnstone:6270,phalarope:6320,nightjar:6330,crake:6370,shoebill:6400,lorikeet:6400,gallinule:6430,
+kea:6470,tinamou:6480,rhea:6530,elephant bird:6530,hobby:6580,sparrowhawk:6600,gyrfalcon:6630,harrier:6670,pygmy owl:6690,frogmouth:6700,goshawk:6730,
+siskin:6740,babbler:6790,harpy eagle:6800,laughingthrush:6840,secretary bird:6870,fantail:6900,mandarin duck:6930,prinia:6950,teal:7000,pardalote:7000,
+lammergeier:7100,auk:7100,crested argus:7100,razorbill:7170,edwards pheasant:7230,rail:7250,hoatzin:7300,roller:7320,germain s peacock pheasant:7360,
+treecreeper:7400,honeyeater:7470,vietnamese pheasant:7490,nighthawk:7540,potoo:7600,kiskadee:7620,golden headed cisticola:7620,kaka:7690,
+sooty babbler:7750,takahe:7770,moa:7840,grey crowned crocias:7880,sunbittern:7900,griffon vulture:7910,merganser:7990,oilbird:8000,
+orange necked partridge:8020,eider:8060,wigeon:8130,saunders gull:8150,sarus crane:8210,jabiru:8280,spoon billed sandpiper:8280,kagu:8300,tui:8360,
+white winged duck:8410,bellbird:8430,wattlebird:8500,giant ibis:8540,cock of the rock:8580,umbrellabird:8650,white shouldered ibis:8670,tody:8730,
+jacana:8800,bengal florican:8800,hen=chicken,rooster=chicken,gull=seagull,peafowl=peacock,peahen=peacock,budgie=budgerigar,mynah=myna,
+bearded vulture=lammergeier,resplendent quetzal=quetzal,shoebill stork=shoebill,tawny frogmouth=frogmouth,blue tit=tit,great tit=tit,turtle dove=dove,
+wild duck=mallard,diver=loon,great auk=auk,ring necked pheasant=pheasant,eagle owl=owl,barn owl=owl,bald eagle=eagle,golden eagle=eagle,
+emperor penguin=penguin,ducklings=duckling,chicks=chick,african grey=african grey parrot,grey parrot=african grey parrot,peregrine=peregrine falcon,
+sky lark=skylark,eurasian jay=jay,house martin=martin,sand martin=martin,purple martin=martin,red junglefowl=junglefowl,japanese white eye=white eye,
+oriental white eye=white eye,oriental magpie robin=magpie robin,white rumped shama=shama,chich choe=magpie robin,chich choe lua=shama,
+greater bird of paradise=bird of paradise,superb fairywren=fairywren,blue wren=fairywren,ga=chicken,vit=duck,ngan=muscovy duck,ngong=goose,
+bo cau=pigeon,chim se=sparrow,chim sau=sunbird,dai bang=eagle,cu=owl,cu meo=owl,chim canh cut=penguin,thien nga=swan,qua=crow,chim khach=magpie,
+chim cong=peacock,cong=peacock,da dieu=ostrich,hong hac=flamingo,vet=parrot,co=stork,diec=heron,hac=crane,chim en=swallow,chim cut=quail,chim ung=hawk,
+chim sao=myna,chim hoa mi=laughingthrush,hoa mi=laughingthrush,chim chao mao=bulbul,chao mao=bulbul,chim bo cau=pigeon,chim ruoi=hummingbird,
+chim go kien=woodpecker,chim boi ca=kingfisher,boi ca=kingfisher,ca cuong=hornbill,ducks=duck,eagles=eagle,owls=owl,parrots=parrot,penguins=penguin,
+pigeons=pigeon,chickens=chicken` },
+ { id: "sea", prompt: "A sea creature", words: `
+fish:60,shark:100,dolphin:120,whale:150,octopus:200,jellyfish:250,crab:280,starfish:300,turtle:350,seal:400,squid:450,lobster:500,shrimp:520,
+clownfish:600,seahorse:650,cod:650,bull shark:650,tuna:700,salmon:750,stingray:800,reef shark:800,orca:850,eel:900,great white shark:920,
+elephant seal:950,oyster:1000,sea lion:1100,haddock:1100,whale shark:1190,walrus:1200,sea bream:1250,coral:1300,swordfish:1400,giant clam:1400,
+blue whale:1460,mussel:1500,clam:1550,polar bear:1550,sea urchin:1700,gray whale:1700,penguin:1730,sardine:1800,blue ringed octopus:1850,manatee:1900,
+anchovy:2000,sea horse:2000,sea snail:2000,barracuda:2100,mackerel:2100,mako shark:2100,blue shark:2160,scallop:2200,herring:2210,nurse shark:2220,
+lemon shark:2280,narwhal:2300,halibut:2330,basking shark:2350,manta ray:2400,thresher shark:2410,flounder:2440,greenland shark:2470,pufferfish:2500,
+minke whale:2530,sole:2560,fin whale:2590,hammerhead shark:2600,bowhead whale:2650,snapper:2670,beluga:2700,right whale:2720,pilot whale:2780,
+grouper:2790,spinner dolphin:2840,cuttlefish:2900,marlin:2900,leopard seal:2900,fur seal:2960,sea anemone:3000,sea bass:3010,leatherback turtle:3020,
+hawksbill turtle:3080,lionfish:3100,tiger shark:3130,loggerhead turtle:3150,plaice:3210,humpback whale:3240,turbot:3270,krill:3300,pollock:3330,
+sperm whale:3360,hake:3390,sea cucumber:3400,pompano:3450,porpoise:3470,nautilus:3500,mullet:3520,tarpon:3580,sea otter:3590,barnacle:3600,goby:3640,
+dugong:3700,hermit crab:3700,porcupinefish:3700,boxfish:3760,king crab:3810,conger eel:3820,electric ray:3880,anglerfish:3900,moray eel:3930,
+remora:3950,moon jellyfish:4010,flying fish:4040,lions mane jellyfish:4070,brittle star:4130,angelfish:4160,sand dollar:4190,snow crab:4250,
+sea sponge:4270,sunfish:4300,blue crab:4320,mud crab:4380,plankton:4390,fiddler crab:4440,conch:4500,spiny lobster:4500,mantis shrimp:4600,
+sailfish:4600,megamouth shark:4600,frilled shark:4680,mahi mahi:4730,wobbegong:4750,angel shark:4820,spider crab:4870,cookiecutter shark:4900,
+beaked whale:4980,blobfish:5000,horseshoe crab:5000,irrawaddy dolphin:5050,vaquita:5120,eagle ray:5130,oarfish:5200,monk seal:5200,sawfish:5270,
+bonefish:5280,blenny:5350,skate:5400,cowfish:5420,filefish:5500,parrotfish:5530,trumpetfish:5580,coelacanth:5600,cornetfish:5650,triggerfish:5670,
+garden eel:5720,surgeonfish:5800,ribbon eel:5800,chimaera:5880,goblin shark:5900,butterflyfish:5930,batfish:5950,frogfish:6000,lanternfish:6020,
+stonefish:6070,hatchetfish:6100,dragonfish:6180,giant squid:6200,barreleye:6250,pilot fish:6320,box jellyfish:6330,nudibranch:6400,
+crown of thorns starfish:6400,portuguese man o war:6470,feather star:6480,coconut crab:6550,dumbo octopus:6600,abalone:6600,slipper lobster:6620,
+pistol shrimp:6700,whelk:6730,cone snail:6780,sea pen:6800,sea hare:6850,limpet:6870,sea angel:6920,vampire squid:7000,cockle:7000,giant oarfish:7000,
+wahoo:7100,sixgill shark:7100,leafy sea dragon:7190,goblin octopus:7190,sea spider:7200,pipefish:7280,glass squid:7280,guitarfish:7370,
+bigfin squid:7370,sea butterfly:7400,damselfish:7460,flamingo tongue snail:7460,wrasse:7550,christmas tree worm:7550,scorpionfish:7640,
+feather duster worm:7640,siphonophore:7700,gulper eel:7730,bobbit worm:7730,comb jelly:7800,viperfish:7820,sea apple:7820,fangtooth:7910,sea toad:7910,
+hagfish:7990,psychedelic frogfish:7990,lamprey:8080,mandarinfish:8080,yeti crab:8100,colossal squid:8170,harlequin shrimp:8170,sea lily:8260,
+peacock mantis shrimp:8260,cowrie:8350,decorator crab:8350,sea pig:8400,periwinkle:8440,pom pom crab:8440,sea squirt:8530,boxer crab:8530,salp:8620,
+sea moth:8620,giant isopod:8710,ghost pipefish:8710,copepod:8800,weedy sea dragon:8800,sea star=starfish,killer whale=orca,sea turtle=turtle,
+mola=sunfish,mola mola=sunfish,blowfish=pufferfish,prawn=shrimp,hammerhead=hammerhead shark,beluga whale=beluga,manta=manta ray,sea slug=nudibranch,
+ctenophore=comb jelly,pteropod=sea butterfly,octopi=octopus,great white=great white shark,blue tang=surgeonfish,tang=surgeonfish,
+man o war=portuguese man o war,dorado=mahi mahi,sponge=sea sponge,cleaner wrasse=wrasse,humpback=humpback whale,sea dragon=leafy sea dragon,
+isopod=giant isopod,ca=fish,clown fish=clownfish,nemo=clownfish,leatherback=leatherback turtle,hawksbill=hawksbill turtle,loggerhead=loggerhead turtle,
+grey whale=gray whale,minke=minke whale,bottlenose dolphin=dolphin,harbour seal=seal,harbor seal=seal,blue ringed=blue ringed octopus,
+lion s mane jellyfish=lions mane jellyfish,sea biscuit=sand dollar,crown of thorns=crown of thorns starfish,mandarin fish=mandarinfish,
+mandarin dragonet=mandarinfish,weedy seadragon=weedy sea dragon,ratfish=chimaera,ca map=shark,ca heo=dolphin,ca voi=whale,bach tuoc=octopus,
+sua=jellyfish,cua=crab,sao bien=starfish,hai cau=seal,muc=squid,tom hum=lobster,tom=shrimp,ca he=clownfish,ca ngua=seahorse,ca ngu=tuna,ca hoi=salmon,
+ca duoi=stingray,luon=eel,hau=oyster,san ho=coral,ca kiem=swordfish,trai=mussel,ngao=clam,so=cockle,nhum=sea urchin,cau gai=sea urchin,ca moi=sardine,
+ca com=anchovy,so diep=scallop,ca noc=pufferfish,hai sam=sea cucumber,oc=sea snail,ca thu=mackerel,ca tram=hake,ca mu=grouper,ca chim=pompano,
+sharks=shark,whales=whale,dolphins=dolphin,crabs=crab,octopuses=octopus,jellyfishes=jellyfish`,
+   not: {"goldfish": "Goldfish live in fresh water, not the sea!", "frog": "Frogs live in fresh water or on land, not the sea!", "crocodile": "Most crocodiles live in rivers! Try a sea creature.", "mermaid": "Mermaids are mythical! Try a real sea creature.", "kraken": "The kraken is a legend! Try a real sea creature.", "piranha": "Piranhas live in rivers, not the sea!", "catfish": "Most catfish live in fresh water! Try a sea creature.", "carp": "Carp live in fresh water, not the sea!"} },
+ { id: "mammal", prompt: "A mammal", words: `
+dog:60,ox:60,cat:80,cow:90,horse:100,boar:100,pig:120,sheep:140,goat:150,mule:150,lion:160,tiger:180,elephant:200,hare:200,monkey:210,bear:220,
+rabbit:240,brown bear:240,mouse:260,rat:270,giraffe:280,grizzly bear:280,zebra:300,deer:320,fox:330,black bear:330,wolf:340,panda:360,kangaroo:380,
+panther:380,camel:390,gorilla:400,chimpanzee:420,lamb:420,squirrel:440,bat:450,hippopotamus:460,kitten:460,rhinoceros:480,whale:500,dolphin:510,
+puppy:510,koala:520,donkey:540,leopard:560,bull:560,cheetah:570,hamster:580,human:600,pony:600,buffalo:650,flying fox:650,bison:680,vampire bat:710,
+moose:720,otter:750,groundhog:770,beaver:790,hedgehog:820,prairie dog:830,raccoon:860,gopher:880,skunk:890,badger:930,lemming:940,mole:960,
+porcupine:1000,honey badger:1000,sloth:1030,sun bear:1060,armadillo:1070,llama:1100,bobcat:1120,alpaca:1130,jaguar:1170,arctic fox:1180,hyena:1200,
+polar bear:1240,fennec fox:1240,lynx:1270,bonobo:1300,orangutan:1310,baboon:1340,macaque:1350,lemur:1380,mongoose:1410,capuchin:1410,ferret:1450,
+howler monkey:1470,weasel:1480,guinea pig:1520,spider monkey:1530,chipmunk:1550,antelope:1580,marmoset:1590,gazelle:1620,yak:1650,mammoth:1650,
+reindeer:1690,porpoise:1710,seal:1720,walrus:1760,sea otter:1770,puma:1790,sugar glider:1820,meerkat:1830,gerbil:1860,mountain goat:1880,platypus:1900,
+anteater:1930,polar fox:1940,wombat:1970,possum:2000,red fox:2000,wildebeest:2100,muskrat:2100,warthog:2160,marten:2160,sable:2210,tapir:2220,
+polecat:2270,okapi:2280,sloth bear:2330,aardvark:2350,moon bear:2390,pangolin:2410,spectacled bear:2440,ocelot:2470,clouded leopard:2500,caracal:2530,
+fishing cat:2560,serval:2590,sand cat:2610,ibex:2650,pallas cat:2670,chamois:2720,wildcat:2730,gibbon:2780,african wild dog:2790,mandrill:2840,
+maned wolf:2840,tarsier:2900,raccoon dog:2900,capybara:2960,squirrel monkey:2960,tamarin:3010,chinchilla:3020,proboscis monkey:3070,marmot:3080,
+snub nosed monkey:3130,wolverine:3150,langur:3190,dingo:3210,douc:3240,jackal:3270,gelada:3300,coyote:3330,colobus:3360,red panda:3390,peccary:3410,
+snow leopard:3450,pygmy hippo:3470,mink:3520,sambar:3530,stoat:3580,chital:3590,vole:3640,gaur:3640,shrew:3700,banteng:3700,dormouse:3760,zebu:3760,
+eland:3810,wallaby:3820,nyala:3870,quokka:3880,bongo:3930,bandicoot:3950,bighorn sheep:3990,echidna:4010,mouflon:4040,manatee:4070,musk ox:4100,
+dugong:4130,mastodon:4160,narwhal:4190,sabre toothed cat:4210,oryx:4250,tree kangaroo:4270,kudu:4320,thylacine:4330,impala:4380,elephant shrew:4390,
+springbok:4440,nutria:4440,elk:4500,naked mole rat:4500,saola:4600,margay:4600,bilby:4670,bat eared fox:4700,numbat:4750,aardwolf:4790,quoll:4820,
+tasmanian devil:4890,siamang:4890,kinkajou:4960,addax:4980,coati:5040,hartebeest:5080,binturong:5110,fossa:5180,topi:5180,civet:5250,
+sable antelope:5270,genet:5330,klipspringer:5370,aye aye:5400,chiru:5460,slow loris:5470,galago:5550,argali:5560,colugo:5620,serow:5660,solenodon:5690,
+goral:5750,tenrec:5760,hyrax:5840,water deer:5850,dik dik:5910,mara:5940,gerenuk:5980,fisher:6040,markhor:6050,takin:6130,hinny:6140,duiker:6200,
+pudu:6230,sitatunga:6270,huemul:6330,pika:6350,jerboa:6420,dibatag:6420,degu:6490,beira:6520,agouti:6560,bharal:6620,paca:6640,vicuna:6710,tahr:6710,
+guanaco:6780,urial:6810,babirusa:6850,ili pika:6900,muntjac:6930,saiga:7000,bornean orangutan:7000,olinguito:7100,golden snub nosed monkey:7100,
+zorilla:7200,tonkin snub nosed monkey:7210,hirola:7300,delacours langur:7330,kouprey:7400,hatinh langur:7440,tamaraw:7500,annamite striped rabbit:7550,
+bontebok:7600,large antlered muntjac:7670,mountain beaver:7700,owston s civet:7780,desman:7800,leaf deer:7890,chevrotain:7900,cuscus:8000,
+giant muntjac:8010,potoroo:8100,heude s pig:8120,dhole:8200,javan rhino:8230,fanaloka:8300,sumatran rhino:8350,linsang:8400,amur leopard:8460,
+zokor:8500,iberian lynx:8570,gundi:8600,vaquita:8690,pacarana:8700,quagga:8800,baiji:8800,hippo=hippopotamus,rhino=rhinoceros,chimp=chimpanzee,
+cougar=puma,mountain lion=puma,gnu=wildebeest,opossum=possum,caribou=reindeer,bush baby=galago,mouse deer=chevrotain,water buffalo=buffalo,
+person=human,giant panda=panda,flying lemur=colugo,grizzly=grizzly bear,black panther=panther,wild boar=boar,bunny=rabbit,hares=hare,jackrabbit=hare,
+oxen=ox,kitty=kitten,pup=puppy,calf=cow,cattle=cow,stallion=horse,mare=horse,foal=horse,ram=sheep,ewe=sheep,piglet=pig,hog=pig,fruit bat=flying fox,
+woodchuck=groundhog,ratel=honey badger,manul=pallas cat,pallas s cat=pallas cat,tasmanian tiger=thylacine,smilodon=sabre toothed cat,
+saber toothed tiger=sabre toothed cat,sabre toothed tiger=sabre toothed cat,coypu=nutria,mole rat=naked mole rat,asiatic black bear=moon bear,
+red shanked douc=douc,douc langur=douc,dromedary=camel,bactrian camel=camel,african elephant=elephant,asian elephant=elephant,orca=whale,
+killer whale=whale,humpback whale=whale,blue whale=whale,bottlenose dolphin=dolphin,ermine=stoat,silverback=gorilla,orang utan=orangutan,
+orangutang=orangutan,racoon=raccoon,hedge hog=hedgehog,cheetahs=cheetah,meo=cat,cho=dog,bo=cow,trau=buffalo,ngua=horse,heo=pig,lon=pig,de=goat,
+cuu=sheep,ho=tiger,su tu=lion,voi=elephant,khi=monkey,gau=bear,tho=rabbit,chuot=mouse,soi=wolf,cao=fox,huou=deer,doi=bat,te te=pangolin,chon=weasel,
+nhim=porcupine,lac da=camel,ngua van=zebra,huou cao co=giraffe,ca heo=dolphin,ca voi=whale,sao la=saola`,
+   not: {"shark": "Sharks are fish, not mammals!", "penguin": "Penguins are birds, not mammals!", "crocodile": "Crocodiles are reptiles, not mammals!", "snake": "Snakes are reptiles, not mammals!", "frog": "Frogs are amphibians, not mammals!", "chicken": "Chickens are birds, not mammals!", "turtle": "Turtles are reptiles, not mammals!"} },
+ { id: "insect", prompt: "A bug or insect", words: `
+ant:60,fruit fly:60,bee:90,butterfly:120,fly:150,june bug:150,mosquito:180,spider:210,cockroach:240,grub:240,beetle:270,ladybird:300,grasshopper:330,
+larva:330,wasp:360,moth:390,dragonfly:420,jumping spider:420,caterpillar:450,cricket:480,worm:510,mite:510,snail:540,flea:570,termite:600,leech:600,
+firefly:650,fire ant:650,scorpion:720,centipede:780,millipede:850,monarch:880,louse:920,tick:990,hornet:1060,rhinoceros beetle:1100,bumblebee:1120,
+stick insect:1190,praying mantis:1260,earwig:1320,blowfly:1320,cicada:1390,aphid:1460,silkworm:1530,wolf spider:1550,slug:1600,maggot:1660,bedbug:1730,
+huntsman spider:1780,locust:1800,weevil:1860,gnat:1930,midge:2000,stink bug:2000,dung beetle:2100,carpenter bee:2100,stag beetle:2210,
+yellowjacket:2210,paper wasp:2320,horsefly:2330,giant hornet:2430,damselfly:2440,army ant:2540,mayfly:2560,bullet ant:2650,lacewing:2670,
+leafcutter ant:2750,leafhopper:2790,weaver ant:2860,katydid:2900,carpenter ant:2970,silverfish:3010,swallowtail:3080,woodlouse:3130,morpho:3190,
+tarantula:3240,hawk moth:3300,black widow:3360,tiger beetle:3410,mealworm:3470,longhorn beetle:3520,glow worm:3590,bark beetle:3630,water strider:3700,
+carpet beetle:3740,water boatman:3810,hissing cockroach:3850,caddisfly:3930,sandfly:3950,sawfly:4040,black fly:4060,thrips:4160,orb weaver:4170,
+crane fly:4270,funnel web spider:4280,hoverfly:4390,whitefly:4390,leaf insect:4500,shield bug:4500,assassin bug:4600,mason bee:4600,mud dauber:4700,
+bombardier beetle:4720,fig wasp:4790,goliath beetle:4840,birdwing:4890,hercules beetle:4960,painted lady:4980,atlas moth:5080,cabbage white:5080,
+tiger moth:5180,luna moth:5200,emperor moth:5270,orchid mantis:5320,atlas beetle:5370,scarab:5440,titan beetle:5460,antlion:5560,click beetle:5560,
+colorado potato beetle:5660,mole cricket:5680,diving beetle:5750,cockchafer:5800,whirligig beetle:5850,springtail:5920,flour beetle:5940,stonefly:6040,
+cave cricket:6040,dobsonfly:6140,scorpionfly:6160,robber fly:6230,whip scorpion:6280,bee fly:6330,velvet ant:6400,chigger:6420,tarantula hawk:6520,
+trapdoor spider:6520,giant water bug:6620,botfly:6640,backswimmer:6710,tsetse fly:6760,scale insect:6810,kissing bug:6880,mealybug:6900,
+harvestman:7000,firebrat:7000,snakefly:7100,jewel wasp:7100,ensign wasp:7190,webspinner:7250,owlfly:7280,mantisfly:7370,rock crawler:7410,
+thornbug:7460,giraffe weevil:7550,bristletail:7560,hummingbird hawk moth:7640,lanternfly:7720,death s head hawkmoth:7730,pirate bug:7820,
+treehopper:7870,toad bug:7910,velvet worm:7990,weta:8030,whip spider:8080,sun spider:8170,jewel beetle:8180,vinegaroon:8260,pseudoscorpion:8340,
+ogre faced spider:8350,bolas spider:8440,camel spider:8490,diving bell spider:8530,ant mimicking spider:8620,peacock spider:8650,trilobite beetle:8710,
+zorapteran:8800,violin beetle:8800,ladybug=ladybird,mantis=praying mantis,roach=cockroach,earthworm=worm,lightning bug=firefly,pill bug=woodlouse,
+daddy long legs=crane fly,bed bug=bedbug,lice=louse,stick bug=stick insect,walking stick=stick insect,honeybee=bee,honey bee=bee,housefly=fly,
+house fly=fly,monarch butterfly=monarch,rhino beetle=rhinoceros beetle,bluebottle=blowfly,greenbottle=blowfly,murder hornet=giant hornet,
+asian giant hornet=giant hornet,red ant=fire ant,leaf cutter ant=leafcutter ant,dust mite=mite,silk moth=silkworm,silkmoth=silkworm,hawkmoth=hawk moth,
+stinkbug=stink bug,madagascar hissing cockroach=hissing cockroach,yellow jacket=yellowjacket,larvae=larva,kien=ant,ong=bee,buom=butterfly,ruoi=fly,
+muoi=mosquito,nhen=spider,gian=cockroach,bo rua=ladybird,chau chau=grasshopper,chuon chuon=dragonfly,de men=cricket,sau=caterpillar,giun=worm,
+oc sen=snail,mot=termite,dom dom=firefly,bo cap=scorpion,ret=centipede,ve sau=cicada,bo ngua=praying mantis,ve=tick,chay=louse,bo xit=stink bug,
+ong vo ve=wasp,ong bap cay=hornet`,
+   not: {"bird": "Birds are not bugs!", "bat": "Bats are mammals, not bugs!"} },
+ { id: "flower", prompt: "A flower", words: `
+rose:60,cactus flower:60,sunflower:100,tulip:140,daisy:180,lily:210,orchid:250,lotus:290,lavender:330,clover:330,jasmine:370,daffodil:410,
+carnation:450,poppy:480,marigold:520,dandelion:560,hibiscus:600,poinsettia:600,violet:650,daylily:650,iris:690,peony:720,tiger lily:730,
+chrysanthemum:760,magnolia:800,canna:820,cherry blossom:840,lilac:880,fuchsia:900,hydrangea:910,gardenia:950,camellia:990,marguerite:990,begonia:1020,
+geranium:1060,narcissus:1070,petunia:1100,pansy:1140,goldenrod:1160,morning glory:1180,bluebell:1210,periwinkle:1240,buttercup:1250,crocus:1290,
+cosmos:1320,moonflower:1320,zinnia:1360,dahlia:1400,sweet william:1410,aster:1440,gerbera:1480,calendula:1490,bougainvillea:1510,frangipani:1550,
+portulaca:1580,snowdrop:1590,foxglove:1620,honeysuckle:1660,african violet:1660,azalea:1700,rhododendron:1740,black eyed susan:1750,freesia:1780,
+gladiolus:1810,dianthus:1830,lily of the valley:1850,forget me not:1890,primrose:1920,viola:1920,apricot blossom:1960,peach blossom:2000,
+lotus flower:2000,anemone:2100,muscari:2100,ranunculus:2190,fritillary:2230,larkspur:2270,delphinium:2360,stargazer lily:2370,snapdragon:2440,
+cymbidium:2500,sweet pea:2530,wisteria:2610,dendrobium:2630,hyacinth:2700,vanda:2770,amaryllis:2790,anthurium:2870,lady slipper:2900,
+bird of paradise:2960,california poppy:3030,calla lily:3040,protea:3130,cowslip:3170,edelweiss:3210,heather:3300,sweet alyssum:3300,clematis:3390,
+lobelia:3430,verbena:3470,impatiens:3560,banksia:3570,lantana:3640,crocosmia:3700,gypsophila:3730,chamomile:3810,ageratum:3830,cornflower:3900,
+gomphrena:3970,thistle:3990,water lily:4070,tansy:4100,oleander:4160,queen annes lace:4230,cyclamen:4240,nasturtium:4330,pelargonium:4370,
+alstroemeria:4410,lupin:4500,salvia:4500,hellebore:4600,waratah:4600,christmas cactus:4670,columbine:4720,gaillardia:4840,scabiosa:4960,astilbe:5080,
+lisianthus:5200,kniphofia:5320,agapanthus:5440,allium:5560,celosia:5680,gloxinia:5800,ylang ylang flower:5800,bleeding heart:5920,sea holly:5940,
+flannel flower:6010,campanula:6040,sturt s desert pea:6080,bush lily:6150,heliconia:6160,blood lily:6220,passionflower:6280,gloriosa:6290,
+flame lily:6360,saxifrage:6400,lycoris:6440,spider lily:6510,trillium:6520,ixora:6580,gentian:6640,hoya:6650,plumbago:6720,yarrow:6760,thunbergia:6790,
+torenia:6860,echinacea:6880,mussaenda:6930,statice:7000,champaca:7000,rafflesia:7100,quisqualis:7100,corpse flower:7250,tecoma:7290,ghost orchid:7410,
+rangoon creeper:7480,jade vine:7560,cat s whiskers:7670,middlemist red:7720,bat flower:7860,kadupul:7870,chocolate cosmos:8030,cobra lily:8040,
+gazania:8180,voodoo lily:8230,kangaroo paw:8340,parrot flower:8420,eremurus:8490,dancing girl ginger:8610,puya:8650,bletilla:8800,shrimp plant:8800,
+plumeria=frangipani,strelitzia=bird of paradise,titan arum=corpse flower,sakura=cherry blossom,hoa mai=apricot blossom,hoa dao=peach blossom,
+mum=chrysanthemum,gerbera daisy=gerbera,baby s breath=gypsophila,babys breath=gypsophila,waterlily=water lily,red hot poker=kniphofia,
+coneflower=echinacea,lupine=lupin,sea lavender=statice,hoa sen=lotus,hoa hong=rose,hoa cuc=chrysanthemum,hoa lan=orchid,hoa huong duong=sunflower,
+hoa ly=lily,hoa tulip=tulip,hoa nhai=jasmine,hoa lai=jasmine,hoa dam but=hibiscus,hoa giay=bougainvillea,hoa su=frangipani,hoa tra=camellia,
+hoa cam chuong=carnation,hoa thuoc duoc=dahlia,hoa cam tu cau=hydrangea,hoa mau don=peony,hoa oai huong=lavender,hoa bo cong anh=dandelion,
+hoa anh dao=cherry blossom,hoa sung=water lily,hoa loa ken=calla lily,hoa thien dieu=bird of paradise,hoa huong=jasmine,trang nguyen=poinsettia,
+christmas flower=poinsettia,oxeye daisy=daisy,shasta daisy=daisy,pot marigold=calendula,moss rose=portulaca,grape hyacinth=muscari,moth orchid=orchid,
+phalaenopsis=orchid,lady s slipper=lady slipper,corn poppy=poppy,red poppy=poppy,jonquil=narcissus,four leaf clover=clover,
+queen anne s lace=queen annes lace,hoa trang=ixora,red spider lily=lycoris,hoa bi ngan=lycoris,lotus blossom=lotus,roses=rose,lilies=lily,
+daisies=daisy`,
+   not: {"cactus": "A cactus is a plant; try a flower name!"} },
+ { id: "tree", prompt: "A tree", words: `
+oak:60,papaya:60,pine:100,guava:110,maple:150,avocado:170,palm:200,fig:220,birch:240,willow:280,peach:280,bamboo:330,plum:330,cherry:380,pear:380,
+apple:420,apricot:440,mango:460,lychee:490,coconut:510,durian:550,banana:560,christmas tree:600,longan:600,cedar:650,mulberry:650,fir:690,spruce:740,
+ficus:740,elm:780,ash:820,hickory:830,beech:870,cypress:910,douglas fir:920,redwood:950,eucalyptus:1000,persimmon:1010,baobab:1040,sequoia:1090,
+breadfruit:1100,poplar:1130,chestnut:1170,oil palm:1190,walnut:1220,olive:1260,areca palm:1280,magnolia:1300,teak:1350,casuarina:1370,mahogany:1390,
+banyan:1430,mimosa:1460,acacia:1480,sycamore:1520,bauhinia:1550,holly:1560,yew:1610,golden shower:1640,juniper:1650,alder:1700,redbud:1730,hazel:1740,
+linden:1780,crabapple:1820,larch:1830,hemlock:1870,rubber tree:1910,elder:1910,lemon:1960,orange:2000,live oak:2000,aspen:2100,sago palm:2100,
+hawthorn:2180,fan palm:2220,rowan:2250,hornbeam:2330,royal palm:2340,ginkgo:2410,strangler fig:2460,sandalwood:2490,ebony:2560,tabebuia:2580,
+rosewood:2640,butternut:2700,jacaranda:2720,flame tree:2800,catalpa:2820,neem:2870,paulownia:2940,tamarind:2950,jackfruit:3030,black locust:3060,
+cottonwood:3110,dogwood:3180,honey locust:3180,myrtle:3260,norfolk island pine:3300,laurel:3340,plane tree:3420,dawn redwood:3420,horse chestnut:3490,
+bald cypress:3540,monkey puzzle:3570,kapok:3650,arborvitae:3660,peepal:3730,deodar:3780,sal:3800,mangrove:3880,bay tree:3900,date palm:3960,
+box tree:4020,pecan:4040,almond:4110,cork tree:4140,cashew:4190,milkwood pine:4260,pistachio:4270,wattle:4350,star apple tree:4380,cork oak:4420,
+frangipani:4500,sapodilla tree:4500,dragon blood tree:4600,sacred fig:4600,bristlecone pine:4710,tamanu:4730,wollemi pine:4820,terminalia:4850,
+quiver tree:4930,lagerstroemia:4980,bunya pine:5040,dipterocarpus:5110,joshua tree:5150,sao den:5230,kauri:5250,rimu:5360,go do:5360,tulip tree:5470,
+lim xanh:5480,sweetgum:5580,cam lai:5610,sassafras:5690,trac:5740,tupelo:5800,sua do:5860,ironwood:5910,ironbark:5990,lignum vitae:6020,
+river red gum:6120,brazilwood:6130,balsa:6240,jarrah:6240,camphor:6350,karri:6370,agarwood:6450,blackwood:6490,cinchona:6560,huon pine:6620,
+frankincense:6670,kauri pine:6750,myrrh:6780,totara:6870,ylang ylang:6890,boab:7000,pohutukawa:7000,sandbox tree:7100,baobab digitata:7100,
+sausage tree:7250,pando:7290,cannonball tree:7410,general sherman:7480,rainbow eucalyptus:7560,methuselah:7670,upas:7720,hyperion:7860,manchineel:7870,
+ombu:8030,tule tree:8040,tembusu:8180,angel oak:8230,dipterocarp:8340,avenue of the baobabs:8420,dhak:8490,dragon tree:8610,jabuticaba tree:8650,
+mopane:8800,bottle tree:8800,bodhi tree=peepal,bodhi=peepal,royal poinciana=flame tree,phoenix tree=flame tree,phuong vi=flame tree,lime tree=linden,
+coconut palm=coconut,palm tree=palm,fir tree=fir,pine tree=pine,araucaria=monkey puzzle,lime=linden,gum tree=eucalyptus,silver birch=birch,
+weeping willow=willow,sakura=cherry,giant sequoia=sequoia,coast redwood=redwood,eagle wood=agarwood,tram huong=agarwood,cay da=banyan,da=banyan,
+cay bang=terminalia,bang=terminalia,cay phuong=flame tree,cay me=tamarind,cay xoai=mango,cay dua=coconut,cay tre=bamboo,tre=bamboo,cay thong=pine,
+thong=pine,cay soi=oak,cay bach dan=eucalyptus,cay lim=lim xanh,cay sua=milkwood pine,hoa sua=milkwood pine,cay go do=go do,cay sao=sao den,
+bang lang=lagerstroemia,crape myrtle=lagerstroemia,crepe myrtle=lagerstroemia,golden rain tree=golden shower,cassia fistula=golden shower,
+orchid tree=bauhinia,she oak=casuarina,sheoak=casuarina,thuja=arborvitae,boxwood=box tree,bay laurel=bay tree,cedar of lebanon=cedar,scots pine=pine,
+white oak=oak,sugar maple=maple,red maple=maple,japanese maple=maple,silver maple=maple,ficus tree=ficus,rubber plant=rubber tree,
+betel palm=areca palm,areca nut=areca palm,elderberry=elder` },
+ { id: "job", prompt: "A job", words: `
+teacher:60,principal:60,doctor:70,nurse:90,police officer:100,researcher:100,farmer:120,chef:130,technician:140,driver:150,engineer:160,lawyer:170,
+office worker:180,pilot:190,firefighter:200,painter:210,singer:220,actor:230,dentist:240,housekeeper:250,waiter:260,cleaner:270,builder:290,
+delivery driver:290,artist:300,scientist:320,writer:330,graphic designer:330,soldier:340,shopkeeper:360,cashier:370,fashion designer:370,secretary:390,
+manager:400,construction worker:410,accountant:420,photographer:430,mechanic:440,reporter:450,programmer:460,designer:470,ceo:480,journalist:490,
+pharmacist:500,vet:510,director:520,baker:530,hairdresser:540,tailor:560,barber:560,receptionist:570,banker:590,judge:600,footballer:600,plumber:650,
+civil engineer:650,electrician:680,mechanical engineer:680,electrical engineer:700,carpenter:710,architect:730,interior designer:730,librarian:760,
+ux designer:760,game developer:780,surgeon:790,data scientist:810,psychologist:820,psychiatrist:840,translator:850,nutritionist:870,interpreter:880,
+caregiver:890,tour guide:900,lab technician:920,flight attendant:930,teaching assistant:950,butcher:960,blogger:970,fisherman:990,labourer:1000,
+gardener:1020,janitor:1030,postman:1040,bodyguard:1060,security guard:1070,train driver:1080,lecturer:1100,miner:1110,professor:1130,dog walker:1140,
+economist:1160,personal assistant:1160,consultant:1180,clerk:1190,editor:1210,administrator:1220,model:1240,recruiter:1240,dancer:1270,
+business analyst:1270,musician:1300,bank teller:1300,comedian:1320,financial analyst:1320,athlete:1350,trader:1350,coach:1380,news anchor:1380,
+barista:1410,presenter:1410,poet:1430,bartender:1440,novelist:1460,cook:1470,optician:1490,travel agent:1490,hotel manager:1510,physiotherapist:1520,
+event planner:1540,paramedic:1550,film director:1570,midwife:1580,producer:1600,sailor:1610,dj:1620,astronaut:1630,composer:1650,detective:1660,
+tattoo artist:1680,politician:1690,makeup artist:1700,diplomat:1720,beautician:1730,entrepreneur:1750,referee:1760,real estate agent:1780,priest:1780,
+salesperson:1800,monk:1810,social worker:1830,counsellor:1840,therapist:1860,mayor:1860,data analyst:1890,president:1890,web developer:1920,
+civil servant:1920,nanny:1940,magician:1950,babysitter:1970,pastry chef:1970,youtuber:2000,warehouse worker:2000,auditor:2100,dental hygienist:2100,
+actuary:2150,radiographer:2150,surveyor:2210,chemical engineer:2210,welder:2260,ai engineer:2260,locksmith:2310,cybersecurity analyst:2320,
+plasterer:2370,air traffic controller:2370,bricklayer:2420,fishmonger:2430,roofer:2470,greengrocer:2480,upholsterer:2530,lumberjack:2540,florist:2580,
+rancher:2590,jeweller:2630,shepherd:2650,optometrist:2690,groomer:2700,radiologist:2740,landscaper:2750,anaesthetist:2790,investment banker:2810,
+dermatologist:2850,insurance agent:2860,cardiologist:2900,solicitor:2920,paediatrician:2950,barrister:2970,orthodontist:3010,screenwriter:3030,
+chiropractor:3060,videographer:3080,curator:3110,wedding planner:3140,archivist:3170,conductor:3190,archaeologist:3220,nail technician:3250,
+geologist:3270,stylist:3300,botanist:3330,yoga teacher:3350,zoologist:3380,sports commentator:3410,meteorologist:3430,nun:3460,cartographer:3490,
+pastor:3520,statistician:3540,park ranger:3570,stockbroker:3590,minister:3630,underwriter:3650,ambassador:3680,paralegal:3700,spy:3740,notary:3750,
+forensic scientist:3790,bailiff:3810,clown:3850,coroner:3860,stuntman:3900,undertaker:3910,busker:3950,choreographer:3970,brewer:4010,sculptor:4020,
+winemaker:4060,potter:4070,seamstress:4120,illustrator:4130,joiner:4170,animator:4180,copywriter:4230,stonemason:4230,tiler:4280,lifeguard:4290,
+zookeeper:4340,crane operator:4340,beekeeper:4390,forklift driver:4390,blacksmith:4450,supply chain manager:4450,logistics coordinator:4500,
+procurement officer:4500,cooper:4600,sonographer:4600,farrier:4680,imam:4680,chandler:4760,rabbi:4770,glazier:4840,gravedigger:4850,milliner:4920,
+ringmaster:4930,cobbler:5000,ventriloquist:5010,thatcher:5080,mime:5100,wheelwright:5160,distiller:5180,luthier:5240,tea taster:5260,taxidermist:5320,
+chocolatier:5340,embalmer:5400,glassblower:5430,lexicographer:5480,cabinetmaker:5510,etymologist:5560,customs broker:5590,epidemiologist:5640,
+freight forwarder:5680,ornithologist:5720,deckhand:5760,entomologist:5800,saddler:5840,seismologist:5880,tanner:5920,volcanologist:5960,weaver:6010,
+oceanographer:6040,dyer:6090,horologist:6120,engraver:6170,gemologist:6200,typesetter:6260,perfumer:6280,bookbinder:6340,sommelier:6360,
+cartoonist:6420,stevedore:6440,colourist:6500,steeplejack:6520,sound engineer:6590,falconer:6600,lighting technician:6670,ghostwriter:6680,
+prop maker:6750,stenographer:6760,set designer:6830,croupier:6840,puppeteer:6920,costume designer:6920,chimney sweep:7000,storyboard artist:7000,
+knocker upper:7100,lighthouse keeper:7100,lamplighter:7220,toll collector:7220,ostler:7340,switchboard operator:7340,cordwainer:7460,ice cutter:7460,
+fletcher:7590,rat catcher:7590,bowyer:7710,pinsetter:7710,scrivener:7830,human billboard:7830,mudlark:7950,professional mourner:7950,dowser:8070,
+water taster:8070,foley artist:8190,golf ball diver:8190,gaffer:8310,snake milker:8310,oenologist:8440,bed tester:8440,vexillologist:8560,
+crossword compiler:8560,ichthyologist:8680,ethical hacker:8680,speleologist:8800,hippotherapist:8800,police=police officer,policeman=police officer,
+policewoman=police officer,cop=police officer,fireman=firefighter,firewoman=firefighter,waitress=waiter,server=waiter,mail carrier=postman,
+postwoman=postman,veterinarian=vet,coder=programmer,software engineer=programmer,software developer=programmer,developer=programmer,
+estate agent=real estate agent,realtor=real estate agent,salesman=salesperson,saleswoman=salesperson,shop assistant=salesperson,
+stewardess=flight attendant,air hostess=flight attendant,cabin crew=flight attendant,jeweler=jeweller,anesthetist=anaesthetist,
+anesthesiologist=anaesthetist,pediatrician=paediatrician,physical therapist=physiotherapist,funeral director=undertaker,mortician=undertaker,
+longshoreman=stevedore,dock worker=stevedore,shoemaker=cobbler,watchmaker=horologist,lorry driver=driver,truck driver=driver,taxi driver=driver,
+bus driver=driver,personal trainer=coach,trainer=coach,tutor=teacher,content creator=youtuber,influencer=youtuber,logistician=logistics coordinator,
+headteacher=principal,head teacher=principal,headmaster=principal,headmistress=principal,research scientist=researcher,shipper=delivery driver,
+courier=delivery driver,delivery man=delivery driver,grab driver=delivery driver,office staff=office worker,decorator=painter,maid=housekeeper,
+chief executive=ceo,chief executive officer=ceo,carer=caregiver,dietitian=nutritionist,dietician=nutritionist,ta=teaching assistant,vlogger=blogger,
+laborer=labourer,caretaker=janitor,custodian=janitor,pa=personal assistant,hr=recruiter,headhunter=recruiter,teller=bank teller,anchor=news anchor,
+newsreader=news anchor,tv presenter=presenter,host=presenter,author=writer,film maker=film director,filmmaker=film director,disc jockey=dj,
+umpire=referee,counselor=counsellor,patissier=pastry chef,attorney=lawyer,actress=actor,ranger=park ranger,private investigator=detective,pi=detective,
+dressmaker=seamstress,mason=stonemason,stuntwoman=stuntman,stunt performer=stuntman,giao vien=teacher,bac si=doctor,y ta=nurse,ky su=engineer,
+luat su=lawyer,nong dan=farmer,dau bep=chef,tai xe=driver,cong an=police officer,canh sat=police officer,ca si=singer,dien vien=actor,
+nha bao=journalist,ke toan=accountant,tho may=tailor,tho cat toc=hairdresser,phi cong=pilot,boi ban=waiter,nhan vien van phong=office worker,
+lap trinh vien=programmer`,
+   not: {"student": "Being a student is hard work, but it is not a job title! Try another.", "unemployed": "Nice try! Name an actual job."} },
+ { id: "clothing", prompt: "A piece of clothing", words: `
+shirt:60,leather jacket:60,t shirt:80,jeans:100,dress:120,skirt:150,sun hat:150,jacket:170,coat:190,hat:210,shoes:230,helmet:240,socks:250,
+trousers:280,shorts:300,sweater:320,headband:330,hoodie:340,scarf:360,gloves:380,cap:410,jersey:420,boots:430,sandals:450,pyjamas:470,suit:490,tie:510,
+dress shirt:510,belt:540,uniform:560,underwear:580,vest:600,school uniform:600,blouse:650,fleece:650,cardigan:690,puffer jacket:700,raincoat:730,
+bomber jacket:750,blazer:770,tuxedo:810,denim jacket:810,leggings:850,overcoat:860,tights:900,maxi dress:910,slippers:940,miniskirt:960,sneakers:980,
+cargo pants:1010,high heels:1020,flip flops:1060,stockings:1070,beanie:1100,lingerie:1120,mittens:1140,cowboy boots:1170,swimsuit:1180,bikini:1220,
+hiking boots:1220,overalls:1260,sliders:1270,jumpsuit:1300,stilettos:1320,apron:1350,flats:1380,bow tie:1390,polo shirt:1430,bucket hat:1430,
+tank top:1470,straw hat:1480,crop top:1510,cowboy hat:1530,kimono:1550,hijab:1580,ao dai:1590,sari:1630,bandana:1640,poncho:1670,trunks:1690,
+bathrobe:1710,wetsuit:1740,nightgown:1750,onesie:1790,trench coat:1800,parka:1840,lab coat:1840,gown:1880,scrubs:1900,waistcoat:1920,turtleneck:1950,
+beret:1960,turban:2000,sports bra:2000,sarong:2100,peacoat:2100,kilt:2170,duffle coat:2190,cape:2230,gilet:2280,cloak:2300,shawl:2370,
+pencil skirt:2380,pashmina:2430,chelsea boots:2470,tunic:2500,combat boots:2560,kaftan:2570,toga:2630,ugg boots:2650,corset:2700,pumps:2750,
+bodysuit:2770,camisole:2830,wedges:2840,tracksuit:2900,oxfords:2930,windbreaker:2970,boat shoes:3020,anorak:3030,fedora:3100,mules:3120,
+bowler hat:3170,trilby:3210,sombrero:3230,top hat:3300,visor:3300,panama hat:3370,hard hat:3390,loafers:3430,yukata:3480,moccasins:3500,
+espadrilles:3570,lehenga:3580,clogs:3630,kebaya:3670,brogues:3700,thobe:3760,wellingtons:3770,chinos:3830,burqa:3850,culottes:3900,rash guard:3950,
+jodhpurs:3970,balaclava:4030,leotard:4040,earmuffs:4100,tutu:4130,legwarmers:4170,romper:4220,hanbok:4230,qipao:4300,boiler suit:4320,dashiki:4370,
+tube top:4410,lederhosen:4430,dirndl:4500,halter top:4500,cravat:4600,cagoule:4600,ascot:4680,derby shoes:4730,cummerbund:4750,gaiters:4830,
+sherwani:4850,spats:4910,niqab:4980,puttees:4990,bolero:5060,chador:5110,doublet:5140,jerkin:5220,unitard:5230,petticoat:5300,henley:5360,bustier:5370,
+negligee:5450,hanfu:5480,chemise:5530,plimsolls:5610,ao tu than:5610,galoshes:5680,khan dong:5740,pith helmet:5760,deerstalker:5840,khan ran:5860,
+tam o shanter:5920,fez:5990,yem:5990,keffiyeh:6070,sampot:6120,abaya:6150,djellaba:6230,longyi:6240,salwar kameez:6300,baju kurung:6370,kurta:6380,
+dhoti:6460,cheongsam dress:6490,lungi:6540,hakama:6610,changshan:6620,obi:6690,jeogori:6750,serape:6770,huipil:6850,happi coat:6870,mantilla:6920,
+non la:7000,hakama skirt:7000,farthingale:7100,tricorn:7100,ruff:7200,bicorne:7290,codpiece:7300,wimple:7400,kirtle:7480,cloche:7500,snood:7600,
+houppelande:7670,pelisse:7700,tabard:7800,surcoat:7860,hennin:7900,mukluks:8000,hauberk:8040,chullo:8100,zori:8200,cotehardie:8230,geta:8300,tabi:8400,
+justaucorps:8420,pareo:8500,barong tagalog:8600,banyan coat:8610,gho:8700,deel:8800,zoot suit:8800,tshirt=t shirt,tee=t shirt,tee shirt=t shirt,
+pants=trousers,jumper=sweater,pullover=sweater,trainers=sneakers,running shoes=sneakers,pajamas=pyjamas,heels=high heels,swimming costume=swimsuit,
+bathing suit=swimsuit,swimwear=swimsuit,dungarees=overalls,cheongsam=qipao,conical hat=non la,wellies=wellingtons,rubber boots=wellingtons,
+gumboots=wellingtons,robe=bathrobe,dressing gown=bathrobe,necktie=tie,singlet=tank top,baseball cap=cap,thongs=flip flops,denim=jeans,
+sweatshirt=hoodie,joggers=tracksuit,sweatpants=tracksuit,shoe=shoes,sock=socks,glove=gloves,boot=boots,sandal=sandals,slipper=slippers,
+sneaker=sneakers,mitten=mittens,knickers=underwear,boxers=underwear,briefs=underwear,ao ba ba=ao dai,down jacket=puffer jacket,puffer=puffer jacket,
+jean jacket=denim jacket,mini skirt=miniskirt,cargos=cargo pants,cargo trousers=cargo pants,slides=sliders,flip flop=flip flops,ballet flats=flats,
+headscarf=hijab,swimming trunks=trunks,swim trunks=trunks,board shorts=trunks,polo neck=turtleneck,roll neck=turtleneck,body warmer=gilet,
+puffer vest=gilet,ankle boots=boots,dishdasha=thobe,thawb=thobe,playsuit=romper,skinny jeans=jeans,slacks=trousers,button down=dress shirt,
+evening dress=gown,ball gown=gown,wedding dress=gown,mac=raincoat,rain jacket=raincoat,football shirt=jersey,uniforms=uniform,ao=shirt,ao so mi=shirt,
+ao thun=t shirt,ao phong=t shirt,quan=trousers,quan dai=trousers,quan jean=jeans,quan bo=jeans,quan short=shorts,quan dui=shorts,vay=skirt,dam=dress,
+ao khoac=jacket,mu=hat,non=hat,giay=shoes,dep=sandals,tat=socks,khan quang co=scarf,khan=scarf,gang tay=gloves,that lung=belt,ca vat=tie,
+do ngu=pyjamas,ao len=sweater,ao mua=raincoat,non bao hiem=helmet,mu bao hiem=helmet,hats=hat,shirts=shirt,dresses=dress,coats=coat,jackets=jacket` },
+ { id: "colour", prompt: "A colour", words: `
+red:60,light green:60,blue:100,green:150,yellow:200,dark green:200,black:240,white:280,orange:330,hot pink:330,purple:380,pink:420,brown:460,
+baby pink:460,grey:510,gold:560,silver:600,rose gold:600,navy:650,forest green:650,beige:710,sage:730,maroon:760,turquoise:820,blush:820,violet:880,
+tangerine:900,cream:930,olive:990,pearl:990,teal:1040,ebony:1070,lavender:1100,cyan:1160,chocolate:1160,magenta:1210,coffee:1240,indigo:1270,
+peach:1320,caramel:1320,lilac:1380,camel:1410,mint:1440,coral:1490,brick red:1490,burgundy:1550,wine:1580,khaki:1610,ivory:1660,cherry:1660,tan:1720,
+midnight blue:1750,crimson:1780,scarlet:1830,electric blue:1830,lime:1890,cinnamon:1920,sky blue:1940,rose:2000,honey:2000,amber:2100,seafoam:2100,
+aqua:2170,eggshell:2200,azure:2240,mauve:2310,mocha:2310,ochre:2370,tiffany blue:2410,sepia:2440,taupe:2510,prussian blue:2520,charcoal:2580,
+cadmium yellow:2620,emerald:2650,jade:2720,chrome yellow:2730,ruby:2790,cerise:2830,sapphire:2850,mustard:2920,bottle green:2930,salmon:2990,
+hunter green:3040,plum:3060,rust:3130,kelly green:3140,copper:3200,duck egg blue:3250,bronze:3270,aubergine:3330,powder blue:3350,periwinkle:3400,
+steel blue:3460,fuchsia:3470,cerulean:3540,lapis:3560,cobalt:3610,olive drab:3670,vermilion:3680,chartreuse:3750,butterscotch:3770,champagne:3810,
+marigold:3870,mahogany:3880,chestnut:3950,canary yellow:3980,sand:4020,avocado:4080,slate:4090,ultramarine:4160,pistachio:4190,burnt orange:4230,
+terracotta:4290,moss green:4290,lemon:4360,neon green:4400,apricot:4430,aquamarine:4500,neon pink:4500,puce:4600,alice blue:4600,saffron:4690,
+paynes grey:4730,carmine:4780,naples yellow:4850,cinnabar:4880,viridian:4970,hookers green:4980,celadon:5060,sap green:5110,gamboge:5150,
+phthalo blue:5230,heliotrope:5250,eau de nil:5340,racing green:5360,mulberry:5430,celeste:5480,oxblood:5520,tyrian purple:5610,umber:5620,
+burnt sienna:5710,fern green:5740,sienna:5800,pine green:5860,gunmetal:5890,pewter:5980,jungle green:5990,verdigris:6080,international klein blue:6120,
+zaffre:6170,persian blue:6240,smalt:6260,aureolin:6350,egyptian blue:6370,glaucous:6450,han purple:6490,cornflower blue:6540,maya blue:6620,
+persimmon:6630,isabelline:6720,indian red:6750,falu red:6820,venetian red:6870,amaranth:6910,byzantium:7000,lincoln green:7000,mikado yellow:7100,
+drab:7100,wenge:7220,eigengrau:7250,coquelicot:7340,arsenic:7410,smaragdine:7460,bole:7560,fulvous:7590,feldgrau:7710,cosmic latte:7720,
+caput mortuum:7830,heliotrope gray:7870,mummy brown:7950,incarnadine:8030,dun:8070,minium:8180,xanadu:8190,sarcoline:8310,orpiment:8340,
+gingerline:8440,realgar:8490,nankeen:8560,watchet:8650,vantablack:8680,fallow:8800,zinnwaldite:8800,gray=grey,navy blue=navy,golden=gold,
+eggplant=aubergine,light blue=sky blue,baby blue=sky blue,royal blue=blue,dark blue=navy,raw sienna=sienna,ochre yellow=ochre,ocher=ochre,
+off white=ivory,lightgreen=light green,pale green=light green,darkgreen=dark green,fuschia=fuchsia,british racing green=racing green,
+payne s grey=paynes grey,hooker s green=hookers green,ikb=international klein blue,klein blue=international klein blue,army green=olive drab,
+military green=olive drab,lapis lazuli=lapis,sage green=sage,mint green=mint,emerald green=emerald,lime green=lime,turquoise blue=turquoise,
+dusty pink=blush,cobalt blue=cobalt,rust red=rust,burnt umber=umber,raw umber=umber,jet black=black,pitch black=black,do=red,xanh duong=blue,
+xanh da troi=sky blue,xanh la=green,xanh la cay=green,vang=yellow,den=black,trang=white,cam=orange,tim=purple,hong=pink,nau=brown,xam=grey,bac=silver,
+xanh ngoc=turquoise,be=beige,kem=cream,do do=maroon,xanh navy=navy,tim than=indigo`,
+   not: {"transparent": "Transparent means no colour at all! Try a real one.", "rainbow": "A rainbow is many colours! Name just one.", "clear": "Clear means no colour at all! Try a real one."} },
+ { id: "asia", prompt: "A country in Asia", words: `
+china:60,japan:100,south korea:140,vietnam:180,india:230,thailand:270,singapore:310,indonesia:350,malaysia:390,philippines:430,russia:480,
+north korea:520,cambodia:560,laos:600,pakistan:650,bangladesh:750,saudi arabia:840,iran:940,iraq:1040,israel:1130,turkey:1230,afghanistan:1320,
+nepal:1420,sri lanka:1520,myanmar:1610,mongolia:1710,united arab emirates:1810,qatar:1900,taiwan:2000,kazakhstan:2100,uzbekistan:2240,syria:2380,
+jordan:2520,lebanon:2660,kuwait:2810,oman:2950,yemen:3090,bhutan:3230,maldives:3370,brunei:3510,timor leste:3650,georgia:3790,armenia:3940,
+azerbaijan:4080,palestine:4220,bahrain:4360,cyprus:4500,kyrgyzstan:4600,tajikistan:5800,turkmenistan:7000,korea=south korea,viet nam=vietnam,
+burma=myanmar,uae=united arab emirates,emirates=united arab emirates,east timor=timor leste,republic of korea=south korea,dprk=north korea,persia=iran,
+ceylon=sri lanka,siam=thailand,kampuchea=cambodia,trung quoc=china,nhat ban=japan,han quoc=south korea,singapura=singapore,lao=laos,lao pdr=laos,
+brunei darussalam=brunei,thai lan=thailand,an do=india,nga=russia,trieu tien=north korea,campuchia=cambodia,singapo=singapore,phi lip pin=philippines,
+indonexia=indonesia,mong co=mongolia,thai=thailand,philippine=philippines,the philippines=philippines,saudi=saudi arabia,ksa=saudi arabia,
+turkiye=turkey,kyrgyz republic=kyrgyzstan`,
+   not: {"hong kong": "Hong Kong is part of China, not a separate country. Try another!", "macau": "Macau is part of China, not a separate country. Try another!", "macao": "Macao is part of China, not a separate country. Try another!", "asia": "Nice try! Name a country in Asia."} },
+ { id: "africa", prompt: "A country in Africa", words: `
+egypt:60,south africa:150,nigeria:240,kenya:330,morocco:420,ethiopia:510,ghana:600,algeria:650,tunisia:720,libya:790,sudan:860,tanzania:930,
+uganda:1010,senegal:1080,cameroon:1150,ivory coast:1220,madagascar:1290,zimbabwe:1360,zambia:1430,angola:1500,somalia:1570,rwanda:1640,
+democratic republic of the congo:1720,mozambique:1790,namibia:1860,botswana:1930,mali:2000,republic of the congo:2100,niger:2220,chad:2340,
+burkina faso:2460,guinea:2580,sierra leone:2700,liberia:2820,togo:2940,benin:3060,gabon:3180,malawi:3300,eritrea:3420,south sudan:3540,mauritania:3660,
+mauritius:3780,seychelles:3900,cape verde:4020,gambia:4140,lesotho:4260,burundi:4380,djibouti:4500,eswatini:4600,equatorial guinea:5080,
+guinea bissau:5560,central african republic:6040,comoros:6520,sao tome and principe:7000,drc=democratic republic of the congo,
+dr congo=democratic republic of the congo,dem rep congo=democratic republic of the congo,congo=republic of the congo,
+congo brazzaville=republic of the congo,cote d ivoire=ivory coast,cote divoire=ivory coast,swaziland=eswatini,cabo verde=cape verde,
+sao tome=sao tome and principe,car=central african republic,ai cap=egypt,nam phi=south africa,ma roc=morocco,kenia=kenya,the gambia=gambia,
+somaliland=somalia`,
+   not: {"africa": "Africa is a continent! Name one of its countries.", "western sahara": "Western Sahara is a disputed territory. Try another country!", "zanzibar": "Zanzibar is part of Tanzania. Try another country!"} },
+ { id: "americas", prompt: "A country in the Americas", words: `
+united states:60,canada:150,mexico:240,brazil:330,argentina:420,cuba:510,colombia:600,chile:650,peru:760,venezuela:880,jamaica:990,ecuador:1100,
+bolivia:1210,uruguay:1320,paraguay:1440,panama:1550,costa rica:1660,guatemala:1780,haiti:1890,dominican republic:2000,honduras:2100,nicaragua:2400,
+el salvador:2700,bahamas:3000,trinidad and tobago:3300,barbados:3600,belize:3900,guyana:4200,suriname:4500,grenada:4600,dominica:5080,saint lucia:5560,
+antigua and barbuda:6040,saint kitts and nevis:6520,saint vincent and the grenadines:7000,usa=united states,us=united states,america=united states,
+united states of america=united states,my=united states,st lucia=saint lucia,st kitts and nevis=saint kitts and nevis,
+saint kitts=saint kitts and nevis,st vincent and the grenadines=saint vincent and the grenadines,saint vincent=saint vincent and the grenadines,
+trinidad=trinidad and tobago,antigua=antigua and barbuda,the bahamas=bahamas,brasil=brazil,the us=united states,the usa=united states,
+u s a=united states,u s=united states,mehico=mexico,argentine=argentina,colombie=colombia,the dominican republic=dominican republic,ca na da=canada`,
+   not: {"puerto rico": "Puerto Rico is a US territory, not a country. Try another!", "greenland": "Greenland is part of the Kingdom of Denmark. Try another!", "hawaii": "Hawaii is a US state. Try a country!", "california": "California is a US state. Try a country!", "south america": "That is a continent! Name a country.", "north america": "That is a continent! Name a country.", "latin america": "That is a region! Name a country."} },
+ { id: "language", prompt: "A language", words: `
+english:60,british english:60,vietnamese:100,chinese:140,japanese:180,korean:230,american english:240,french:270,spanish:310,german:350,russian:390,
+taiwanese:420,thai:430,italian:480,arabic:520,portuguese:560,hindi:600,creole:600,mandarin:650,azerbaijani:650,cantonese:700,indonesian:750,
+belarusian:760,malay:790,dutch:840,macedonian:880,turkish:890,greek:940,swedish:990,bosnian:990,polish:1040,filipino:1080,ancient greek:1100,
+khmer:1130,lao:1180,haitian creole:1210,burmese:1230,bengali:1280,urdu:1320,cebuano:1320,persian:1370,hebrew:1420,hakka:1440,latin:1470,norwegian:1520,
+hokkien:1550,danish:1570,finnish:1610,ukrainian:1660,assamese:1660,czech:1710,hungarian:1760,kannada:1780,romanian:1810,swahili:1860,malayalam:1890,
+punjabi:1900,tamil:1950,sign language:2000,odia:2000,catalan:2100,samoan:2100,basque:2160,welsh:2230,tongan:2240,irish:2290,scottish gaelic:2360,
+fijian:2380,icelandic:2420,croatian:2490,montenegrin:2520,serbian:2550,bulgarian:2620,tajik:2660,slovak:2680,slovenian:2750,lithuanian:2810,
+turkmen:2810,latvian:2880,estonian:2940,kyrgyz:2950,albanian:3010,armenian:3070,berber:3090,georgian:3140,mongolian:3200,twi:3230,nepali:3270,
+sinhala:3330,lingala:3370,telugu:3400,marathi:3460,kinyarwanda:3510,gujarati:3530,javanese:3590,luganda:3650,hmong:3660,zulu:3720,xhosa:3790,
+oromo:3790,yoruba:3850,hausa:3920,galician:3940,amharic:3980,somali:4050,old english:4080,afrikaans:4110,esperanto:4180,old norse:4220,sanskrit:4240,
+kurdish:4310,sundanese:4360,pashto:4370,uzbek:4440,kazakh:4500,patois:4500,maori:4600,teochew:4600,shanghainese:4650,hawaiian:4690,bislama:4710,
+chamorro:4760,quechua:4780,tahitian:4820,guarani:4870,ilocano:4870,tetum:4930,aymara:4960,shan:4980,navajo:5040,karen:5040,mon:5090,inuktitut:5130,
+tay:5150,nung:5200,tibetan:5220,ede:5250,uyghur:5310,jarai:5310,muong:5360,cham:5400,dzongkha:5420,divehi:5470,maltese:5490,konkani:5530,
+luxembourgish:5580,kashmiri:5580,sindhi:5640,faroese:5670,balochi:5690,tatar:5750,frisian:5760,bashkir:5800,breton:5840,chechen:5850,kabyle:5910,
+cornish:5930,fula:5960,manx:6020,ewe:6020,kirundi:6070,romansh:6110,sesotho:6130,setswana:6180,yiddish:6200,ndebele:6240,tigrinya:6290,papiamento:6290,
+asturian:6350,wolof:6380,sardinian:6400,corsican:6450,igbo:6470,sicilian:6510,shona:6560,neapolitan:6560,venetian:6620,malagasy:6640,friulian:6670,
+tok pisin:6730,middle english:6730,pali:6780,occitan:6820,balinese:6840,madurese:6890,nahuatl:6910,minangkabau:6950,cherokee:7000,acehnese:7000,
+ainu:7100,elvish:7100,sami:7200,dothraki:7290,livonian:7300,sorbian:7400,na vi:7480,aramaic:7500,coptic:7600,lojban:7670,sumerian:7700,akkadian:7800,
+volapuk:7860,etruscan:7900,piraha:8000,interlingua:8040,rotokas:8100,toki pona:8200,ido:8230,ladino:8300,tuvan:8400,high valyrian:8420,chukchi:8500,
+mapudungun:8600,newspeak:8610,klingon:8700,ubykh:8800,simlish:8800,farsi=persian,tagalog=filipino,cambodian=khmer,laotian=lao,myanmar=burmese,
+bahasa=indonesian,bahasa indonesia=indonesian,gaelic=scottish gaelic,chinese mandarin=mandarin,saami=sami,tieng viet=vietnamese,tieng anh=english,
+bangla=bengali,castilian=spanish,sinhalese=sinhala,asl=sign language,isizulu=zulu,kiswahili=swahili,english uk=british english,
+uk english=british english,us english=american english,min nan=hokkien,taiwanese hokkien=hokkien,azeri=azerbaijani,dari=persian,tamazight=berber,
+akan=twi,fulani=fula,pulaar=fula,tswana=setswana,sotho=sesotho,jamaican patois=patois,moldovan=romanian,visayan=cebuano,bisaya=cebuano,sindarin=elvish,
+quenya=elvish,valyrian=high valyrian,tay nung=tay,dhivehi=divehi,egyptian arabic=arabic,modern standard arabic=arabic,brazilian portuguese=portuguese,
+quebecois=french,flemish=dutch,swiss german=german,tieng phap=french,tieng trung=chinese,tieng nhat=japanese,tieng han=korean,tieng duc=german,
+tieng nga=russian,tieng thai=thai,tieng tay ban nha=spanish,tieng y=italian,putonghua=mandarin,zhongwen=chinese,nihongo=japanese,hangul=korean,
+espanol=spanish,francais=french,deutsch=german,italiano=italian,portugues=portuguese,russkiy=russian`,
+   not: {"python": "Python is a programming language! Try a human one.", "java": "Java is a programming language! Try a human one.", "javascript": "JavaScript is a programming language! Try a human one.", "html": "HTML is a coding language! Try a human one.", "braille": "Braille is a writing system, not a language! Try another.", "body language": "Nice one, but try a spoken or signed language!"} },
+ { id: "vehicle", prompt: "A vehicle or way to travel", words: `
+car:60,suv:60,bus:100,train:130,sports car:140,plane:170,bicycle:200,race car:210,motorbike:240,boat:280,electric car:290,ship:310,taxi:350,
+pickup truck:370,truck:380,helicopter:420,school bus:450,scooter:460,van:490,horse:520,subway:530,tram:560,ferry:600,walking:600,jeep:650,
+convertible:650,ambulance:690,garbage truck:690,tow truck:730,fire engine:740,police car:780,cement mixer:780,tractor:820,combine harvester:820,
+steamroller:860,submarine:870,buggy:900,yacht:910,canoe:950,go kart:950,minibus:990,kayak:1000,trailer:1030,rocket:1040,semi truck:1070,
+hot air balloon:1090,ice cream van:1110,limousine:1130,food truck:1160,minivan:1170,moped:1200,coach:1220,dirt bike:1240,double decker bus:1260,
+electric bike:1280,cable car:1300,mountain bike:1320,skateboard:1350,freight train:1370,roller skates:1390,chairlift:1410,sailboat:1430,
+container ship:1450,speedboat:1480,aircraft carrier:1490,cruise ship:1520,battleship:1540,tank:1560,private jet:1580,cyclo:1610,fighter jet:1620,
+rickshaw:1650,drone:1660,tuk tuk:1700,camel:1700,segway:1740,donkey:1750,glider:1780,carriage:1790,jet ski:1830,cart:1830,sleigh:1870,wagon:1870,
+raft:1910,hoverboard:1920,gondola:1960,rollerblades:1960,electric scooter:2000,xe om:2000,hovercraft:2100,mobile crane:2100,hydrofoil:2170,
+trolleybus:2230,catamaran:2240,trimaran:2310,airship:2370,humvee:2370,blimp:2440,armoured car:2500,monorail:2510,funicular:2580,road bike:2630,
+bulldozer:2650,excavator:2720,folding bike:2770,forklift:2790,dump truck:2850,cargo bike:2900,tanker:2920,freighter:2990,sleeper train:3030,
+tugboat:3060,barge:3130,pedalo:3170,dinghy:3200,rowing boat:3270,paddleboard:3300,paddle steamer:3330,steam train:3400,destroyer:3430,
+bullet train:3470,maglev:3540,frigate:3570,unicycle:3610,tricycle:3680,houseboat:3700,tandem:3750,quad bike:3810,longtail boat:3830,golf cart:3880,
+snowmobile:3950,viking ship:3970,space shuttle:4020,seaplane:4090,bomber:4100,jet:4160,hang glider:4230,lunar rover:4230,paraglider:4290,sidecar:4360,
+elephant:4370,campervan:4430,caravan:4500,zipline:4500,penny farthing:4600,narrowboat:4600,velomobile:4730,dugout canoe:4760,bathyscaphe:4850,
+trolley:4920,gyrocopter:4980,tuk tuk boat:5080,ekranoplan:5110,junk:5230,bamboo raft:5240,dhow:5360,ox cart:5400,sampan:5480,horse drawn carriage:5560,
+felucca:5610,rickshaw bicycle:5720,coracle:5740,outrigger:5860,water taxi:5880,trireme:5990,amphibious vehicle:6040,galleon:6120,snowcat:6200,
+chariot:6240,tracked vehicle:6360,stagecoach:6370,hansom cab:6490,hydrogen car:6520,palanquin:6620,solar car:6680,dog sled:6750,flying car:6840,
+handcar:6870,basket boat:7000,jetpack:7000,velocipede:7100,gyrocar:7100,bathysphere:7250,dymaxion car:7290,ornithopter:7410,bubble car:7480,
+tiltrotor:7560,sinclair c5:7670,landau:7720,peel p50:7860,phaeton:7870,brougham:8030,monowheel:8040,curricle:8180,dicycle:8230,troika:8340,
+quadricycle:8420,umiak:8490,steam carriage:8610,pirogue:8650,draisine:8800,horse tram:8800,aeroplane=plane,airplane=plane,aircraft=plane,bike=bicycle,
+cycle=bicycle,motorcycle=motorbike,motor bike=motorbike,xe may=motorbike,metro=subway,underground=subway,tube=subway,lorry=truck,
+fire truck=fire engine,zeppelin=airship,autogyro=gyrocopter,tuktuk=tuk tuk,pedicab=cyclo,xich lo=cyclo,double decker=double decker bus,cab=taxi,
+grab bike=motorbike,e scooter=electric scooter,sled=sleigh,sledge=sleigh,balloon=hot air balloon,sedan chair=palanquin,thuyen thung=basket boat,
+camper=campervan,rv=campervan,spaceship=rocket,spacecraft=rocket,automobile=car,high speed train=bullet train,shinkansen=bullet train,
+rowboat=rowing boat,lifeboat=boat,sail boat=sailboat,dragon boat=boat,sedan=car,saloon=car,hatchback=car,racing car=race car,formula one car=race car,
+f car=race car,ev=electric car,tesla=electric car,pickup=pickup truck,ute=pickup truck,bin lorry=garbage truck,dustcart=garbage truck,
+rubbish truck=garbage truck,trash truck=garbage truck,concrete mixer=cement mixer,road roller=steamroller,dune buggy=buggy,kart=go kart,atv=quad bike,
+motor home=campervan,motorhome=campervan,articulated lorry=semi truck,wheeler=semi truck,eighteen wheeler=semi truck,delivery van=van,vespa=scooter,
+kick scooter=scooter,e bike=electric bike,ebike=electric bike,bmx bike=bicycle,racing bike=road bike,ski lift=chairlift,cargo ship=freighter,
+container vessel=container ship,warship=battleship,jumbo jet=plane,airliner=plane,jet plane=jet,fighter plane=fighter jet,quadcopter=drone,
+horse and carriage=carriage,inline skates=rollerblades,motorbike taxi=xe om,motorcycle taxi=xe om,moon buggy=lunar rover,mars rover=lunar rover,
+longship=viking ship,paddle boat=pedalo,on foot=walking,xe hoi=car,o to=car,xe buyt=bus,tau hoa=train,may bay=plane,xe dap=bicycle,thuyen=boat,
+tau thuy=ship,xe tai=truck,truc thang=helicopter,tau ngam=submarine,ten lua=rocket,khinh khi cau=hot air balloon,xe lua=train,tau dien ngam=subway,
+xe cuu thuong=ambulance,xe cuu hoa=fire engine,xe tang=tank,du thuyen=yacht,cars=car,buses=bus,trains=train,planes=plane,bikes=bicycle,boats=boat,
+ships=ship`,
+   not: {"ufo": "UFO sightings do not count! Try a real way to travel.", "satellite": "Satellites orbit, but nobody rides them! Try another.", "elevator": "Lifts only go up and down a building! Try another.", "lift": "Lifts only go up and down a building! Try another.", "escalator": "Escalators only move you between floors! Try another.", "teleportation": "Teleportation is not real (yet)! Try another."} },
+ { id: "body", prompt: "A part of the body", words: `
+head:60,bottom:60,hand:80,foot:100,eye:120,ear:140,nose:160,earlobe:170,mouth:180,arm:210,leg:230,finger:250,toe:270,gum:280,hair:290,knee:310,
+neck:330,back:350,stomach:370,forearm:380,heart:390,tooth:410,lip:430,tongue:450,face:480,bicep:490,shoulder:500,brain:520,chest:540,elbow:560,
+skin:580,bone:600,torso:600,lung:650,molar:650,liver:690,incisor:710,kidney:730,wisdom tooth:770,wrist:780,ankle:820,taste bud:830,thumb:860,
+vocal cords:880,chin:900,adams apple:940,cheek:950,forehead:990,tricep:1000,eyebrow:1030,index finger:1060,eyelash:1070,eyelid:1110,ring finger:1120,
+nail:1160,pinky:1180,heel:1200,hip:1240,middle finger:1240,waist:1280,fingertip:1300,thigh:1320,fingerprint:1350,calf:1370,palm:1410,abs:1410,
+knuckle:1450,hamstring:1470,throat:1490,quadriceps:1530,muscle:1540,blood:1580,achilles tendon:1590,skull:1620,scalp:1650,spine:1660,rib:1700,
+cheekbone:1710,belly button:1750,joint:1770,jaw:1790,skeleton:1820,intestine:1830,bladder:1870,spinal cord:1880,vein:1920,vertebra:1940,artery:1960,
+nerve:2000,breast:2000,pancreas:2100,nape:2100,spleen:2160,appendix:2230,palate:2230,gallbladder:2290,canine:2350,oesophagus:2360,trachea:2420,
+arch:2480,larynx:2490,pharynx:2550,pectoral:2610,tonsil:2620,thyroid:2680,uterus:2730,diaphragm:2750,cartilage:2810,ovary:2860,tendon:2880,
+ligament:2940,adrenal gland:2980,pelvis:3010,femur:3070,lymph node:3110,tibia:3140,fibula:3200,bone marrow:3240,humerus:3270,radius:3330,dimple:3360,
+ulna:3400,clavicle:3460,capillary:3490,sternum:3530,patella:3590,eye socket:3620,scapula:3660,retina:3720,sinus:3740,cornea:3790,iris:3850,
+brainstem:3870,pupil:3920,eardrum:3980,cerebrum:3990,cochlea:4050,nostril:4110,ear canal:4120,temple:4180,armpit:4240,small intestine:4250,shin:4310,
+sole:4370,large intestine:4370,abdomen:4440,colon:4500,rectum:4500,hypothalamus:4600,prostate:4600,cortex:4680,pituitary gland:4690,cerebellum:4770,
+thalamus:4770,amygdala:4850,hippocampus:4860,medulla oblongata:4930,medulla:4940,corpus callosum:5010,adenoids:5030,cervix:5100,uvula:5110,
+fallopian tube:5180,epiglottis:5200,placenta:5260,duodenum:5290,umbilical cord:5340,jejunum:5370,bile duct:5430,ileum:5460,ureter:5510,alveoli:5540,
+urethra:5590,bronchi:5630,aorta:5680,philtrum:5710,vena cava:5760,lunula:5800,jugular vein:5840,cuticle:5890,carotid artery:5920,septum:5970,
+femoral artery:6010,sacrum:6060,sciatic nerve:6090,coccyx:6140,vagus nerve:6170,metacarpal:6230,trapezius:6260,metatarsal:6310,deltoid:6340,
+phalanges:6400,latissimus dorsi:6420,mandible:6490,gluteus maximus:6500,maxilla:6570,sartorius:6590,hyoid:6660,soleus:6670,stapes:6740,
+gastrocnemius:6750,incus:6830,masseter:6830,malleus:6910,orbicularis oculi:6920,pineal gland:7000,platysma:7000,glabella:7100,stapedius:7100,
+purlicue:7210,lunate:7210,axilla:7330,scaphoid:7330,popliteal fossa:7440,hamate:7440,canthus:7550,trapezoid bone:7550,tragus:7670,cuboid:7670,
+antihelix:7780,navicular:7780,nasion:7890,talus:7890,lacrimal caruncle:8010,calcaneus:8010,frenulum:8120,xiphoid process:8120,columella:8230,
+tympanic membrane:8230,hallux:8350,organ of corti:8350,pollex:8460,islets of langerhans:8460,thenar:8570,loop of henle:8570,hypothenar:8690,
+sphenoid:8690,vomer:8800,ethmoid:8800,tummy=stomach,belly=stomach,teeth=tooth,fingernail=nail,toenail=nail,navel=belly button,esophagus=oesophagus,
+windpipe=trachea,voice box=larynx,thighbone=femur,thigh bone=femur,kneecap=patella,collarbone=clavicle,collar bone=clavicle,shoulder blade=scapula,
+tailbone=coccyx,big toe=hallux,eyeball=eye,feet=foot,backbone=spine,ribs=rib,gut=intestine,guts=intestine,bowel=intestine,breastbone=sternum,
+eye lash=eyelash,eye brow=eyebrow,alveolus=alveoli,bronchus=bronchi,phalanx=phalanges,jawbone=mandible,lower jaw=mandible,upper jaw=maxilla,
+hammer=malleus,anvil=incus,stirrup=stapes,cupid s bow=philtrum,shinbone=tibia,lips=lip,buttocks=bottom,butt=bottom,bum=bottom,behind=bottom,
+ear lobe=earlobe,gums=gum,biceps=bicep,triceps=tricep,trunk=torso,taste buds=taste bud,vocal cord=vocal cords,adam s apple=adams apple,
+little finger=pinky,pinkie=pinky,pointer finger=index finger,forefinger=index finger,abdominal muscles=abs,six pack=abs,hamstrings=hamstring,
+quads=quadriceps,achilles=achilles tendon,cheek bone=cheekbone,joints=joint,vertebrae=vertebra,spinal column=spine,roof of the mouth=palate,
+roof of mouth=palate,canine tooth=canine,eye tooth=canine,pecs=pectoral,womb=uterus,lymph gland=lymph node,orbit=eye socket,sinuses=sinus,
+calf muscle=gastrocnemius,glutes=gluteus maximus,lats=latissimus dorsi,delts=deltoid,traps=trapezius,heel bone=calcaneus,ankle bone=talus,
+ear drum=eardrum,dau=head,dau goi=knee,tay=hand,chan=leg,ban chan=foot,mat=eye,tai=ear,mui=nose,mieng=mouth,rang=tooth,moi=lip,luoi=tongue,toc=hair,
+co=neck,vai=shoulder,bung=stomach,tim=heart,phoi=lung,gan=liver,than=kidney,nao=brain,xuong=bone,da=skin,ngon tay=finger,ngon chan=toe,khuyu tay=elbow,
+co tay=wrist,mat ca chan=ankle,cam=chin,ma=cheek,tran=forehead,long may=eyebrow,long mi=eyelash,mong tay=nail,mong=nail,ron=belly button,hong=throat,
+mau=blood,co bap=muscle,mach mau=vein,ruot=intestine,da day=stomach,eyes=eye,ears=ear,hands=hand,legs=leg,arms=arm,fingers=finger,toes=toe,
+kidneys=kidney,lungs=lung,cheeks=cheek,shoulders=shoulder,knees=knee,elbows=elbow` },
+ { id: "subject", prompt: "A school or university subject", words: `
+maths:60,foreign languages:60,english:100,science:140,technology:170,history:180,geography:210,art:250,social studies:280,music:290,physics:330,
+chemistry:370,art history:380,biology:410,literature:450,physical education:480,dance:490,computer science:520,economics:560,business:600,fine art:600,
+accounting:650,home economics:650,finance:700,health:710,marketing:750,humanities:770,law:790,environmental science:830,medicine:840,earth science:880,
+engineering:890,psychology:940,biotechnology:940,philosophy:990,civil engineering:1000,sociology:1040,mechanical engineering:1060,politics:1080,
+electrical engineering:1120,statistics:1130,architecture:1180,software engineering:1180,nursing:1230,artificial intelligence:1240,journalism:1280,
+mba:1300,drama:1320,human resources:1350,design:1370,entrepreneurship:1410,geology:1420,astronomy:1470,international relations:1470,ecology:1520,
+creative writing:1530,algebra:1570,nutrition:1590,geometry:1610,anatomy:1650,calculus:1660,information technology:1710,marine biology:1710,
+management:1760,performing arts:1770,international business:1810,banking:1820,logistics:1860,sports science:1880,tourism:1900,latin:1940,
+education:1950,linguistics:2000,graphic communication:2000,anthropology:2100,woodwork:2100,probability:2160,archaeology:2170,discrete maths:2220,
+criminology:2230,linear algebra:2280,theology:2300,further maths:2340,ethics:2370,mechanics:2400,pharmacy:2430,thermodynamics:2460,dentistry:2500,
+quantum physics:2520,veterinary science:2570,nuclear physics:2580,agriculture:2630,organic chemistry:2640,forestry:2700,materials science:2700,
+chemical engineering:2760,oceanography:2770,aerospace engineering:2820,meteorology:2830,biomedical engineering:2880,genetics:2900,
+machine learning:2940,biochemistry:2970,information systems:3000,microbiology:3030,web development:3060,neuroscience:3100,game design:3120,
+zoology:3170,animation:3180,botany:3230,interior design:3240,astrophysics:3300,product design:3300,real estate:3360,trigonometry:3370,e commerce:3420,
+robotics:3430,public policy:3480,data science:3500,public administration:3540,cybersecurity:3570,social work:3600,supply chain management:3630,
+asian studies:3660,actuarial science:3700,translation:3720,econometrics:3770,tesol:3780,public relations:3830,early childhood education:3840,
+media studies:3900,physiotherapy:3900,public health:3960,film studies:3970,physiology:4020,fashion design:4030,pharmacology:4080,graphic design:4100,
+food science:4140,photography:4170,event management:4200,culinary arts:4230,music production:4260,hospitality:4300,music theory:4320,aviation:4370,
+sculpture:4380,urban planning:4430,calligraphy:4440,civics:4500,international law:4500,epistemology:4600,needlework:4600,metaphysics:4680,
+nanotechnology:4700,semiotics:4770,industrial design:4810,phonetics:4850,landscape architecture:4910,philology:4930,palaeontology:5010,
+construction management:5020,entomology:5100,development studies:5120,ornithology:5180,gender studies:5230,ichthyology:5260,cultural studies:5330,
+mycology:5340,virology:5430,american studies:5430,immunology:5510,comparative literature:5540,pathology:5590,special education:5640,toxicology:5680,
+occupational therapy:5750,epidemiology:5760,cartography:5840,dietetics:5850,topology:5920,midwifery:5960,number theory:6010,optometry:6060,
+game theory:6090,cryptography:6170,radiography:6170,musicology:6260,paramedicine:6270,egyptology:6340,aquaculture:6370,sinology:6420,
+sport management:6480,classics:6500,maritime studies:6580,rhetoric:6590,logic:6670,textiles:6690,horticulture:6750,ceramics:6790,oenology:6830,
+printmaking:6900,viticulture:6920,kinesiology:7000,cosmology:7000,hermeneutics:7100,astrobiology:7100,numismatics:7200,biogeography:7210,heraldry:7300,
+palynology:7310,vexillology:7400,carcinology:7420,sigillography:7500,odontology:7520,palaeography:7600,ufology:7630,papyrology:7700,cryptozoology:7740,
+campanology:7800,pomology:7840,speleology:7900,bryology:7950,glaciology:8000,lichenology:8060,dendrochronology:8100,nematology:8160,limnology:8200,
+acarology:8270,malacology:8300,arachnology:8380,herpetology:8400,myrmecology:8480,cliometrics:8500,cetology:8590,ekistics:8600,primatology:8690,
+axiology:8700,tribology:8800,selenology:8800,math=maths,mathematics=maths,pe=physical education,p e=physical education,sport science=sports science,
+it=information technology,ict=information technology,cs=computer science,computing=computer science,political science=politics,government=politics,
+business studies=business,business administration=business,archeology=archaeology,paleontology=palaeontology,paleography=palaeography,
+religious studies=theology,religion=theology,econ=economics,bio=biology,chem=chemistry,lit=literature,english literature=literature,
+supply chain=supply chain management,digital marketing=marketing,global business=international business,pr=public relations,law school=law,
+languages=foreign languages,modern languages=foreign languages,design and technology=technology,dt=technology,food technology=home economics,
+home ec=home economics,health education=health,social science=social studies,environmental studies=environmental science,biotech=biotechnology,
+hrm=human resources,human resource management=human resources,ir=international relations,trig=trigonometry,further mathematics=further maths,
+discrete mathematics=discrete maths,quantum mechanics=quantum physics,ml=machine learning,ecommerce=e commerce,translation studies=translation,
+tefl=tesol,physio=physiotherapy,toan=maths,van=literature,ngu van=literature,tieng anh=english,vat ly=physics,vat li=physics,hoa hoc=chemistry,
+hoa=chemistry,sinh hoc=biology,sinh=biology,lich su=history,su=history,dia ly=geography,dia li=geography,dia=geography,tin hoc=information technology,
+tin=information technology,the duc=physical education,am nhac=music,my thuat=art,gdcd=civics,giao duc cong dan=civics,cong nghe=technology,
+kinh te=economics,triet hoc=philosophy,tam ly hoc=psychology,luat=law,y khoa=medicine,quan tri kinh doanh=business` },
+ { id: "drink", prompt: "A drink", words: `
+water:60,cold brew:60,milk:90,black coffee:90,coffee:120,milk coffee:120,tea:160,salt coffee:160,juice:190,coconut coffee:190,orange juice:220,
+hot water:220,cola:250,chocolate milk:250,lemonade:280,fruit tea:280,smoothie:310,lemon tea:310,milkshake:350,peach tea:350,hot chocolate:380,
+black tea:380,beer:410,oat milk:410,wine:440,mocktail:440,soda:470,punch:470,bubble tea:500,slushie:500,iced tea:540,iced chocolate:540,green tea:570,
+watermelon juice:570,coconut water:600,lime juice:600,latte:650,iced latte:650,iced americano:680,cappuccino:690,filter coffee:710,espresso:730,
+instant coffee:740,mocha:780,decaf:780,white coffee:810,americano:820,strawberry milk:840,iced coffee:860,banana milk:870,egg coffee:900,rice milk:900,
+buttermilk:930,matcha:950,protein shake:960,chai:990,sports drink:1000,oolong:1030,ginger tea:1030,honey lemon:1060,jasmine tea:1070,white tea:1090,
+herbal tea:1110,lotus tea:1120,chrysanthemum tea:1150,kombucha:1160,butterfly pea tea:1180,soy milk:1200,hibiscus tea:1220,almond milk:1240,
+mint tea:1250,sparkling water:1280,cheese tea:1280,taro milk tea:1310,tonic water:1320,passion fruit juice:1340,ginger ale:1370,carrot juice:1370,
+tomato juice:1400,root beer:1410,pineapple juice:1430,energy drink:1450,grape juice:1470,cider:1490,cranberry juice:1500,mango juice:1530,
+champagne:1540,avocado smoothie:1560,whisky:1580,matcha latte:1590,vodka:1620,chai latte:1620,ginger beer:1650,rum:1660,cream soda:1690,gin:1700,
+rose wine:1720,sake:1750,sparkling wine:1750,prosecco:1780,soju:1790,rice wine:1810,cocktail:1830,draught beer:1840,mojito:1870,craft beer:1870,
+stout:1910,lassi:1920,ipa:1940,sugarcane juice:1960,bourbon:1970,yogurt drink:2000,scotch:2000,flat white:2100,nitro cold brew:2100,
+espresso tonic:2160,macchiato:2180,dirty chai:2220,affogato:2250,golden milk:2280,cortado:2330,pu erh:2340,genmaicha:2400,frappe:2410,barley tea:2460,
+earl grey:2490,artichoke tea:2520,chamomile tea:2560,rose tea:2580,rooibos:2640,grass jelly drink:2640,green juice:2700,yerba mate:2720,
+malt drink:2760,kefir:2800,egg cream:2820,horchata:2870,mango lassi:2880,tamarind juice:2940,sangria:2950,agua fresca:3000,margarita:3030,
+plum wine:3060,martini:3110,umeshu:3120,daiquiri:3180,highball:3180,gin and tonic:3240,pina colada:3260,negroni:3300,tequila:3340,old fashioned:3360,
+brandy:3420,manhattan:3420,cosmopolitan:3480,cognac:3490,bloody mary:3540,port:3570,long island iced tea:3600,sherry:3650,aperol spritz:3660,
+mimosa:3720,mead:3730,bellini:3780,baijiu:3800,caipirinha:3840,makgeolli:3880,mai tai:3900,ayran:3960,irish coffee:3960,espresso martini:4020,
+kvass:4040,shochu:4080,sarsaparilla:4110,limoncello:4140,thai tea:4190,amaretto:4200,vermouth:4260,teh tarik:4270,moonshine:4320,milo:4350,
+hard seltzer:4380,mulled wine:4420,tom collins:4440,eggnog:4500,whisky sour:4500,pulque:4600,doogh:4600,agua de jamaica:4680,chicha:4730,
+chicha morada:4750,mate cocido:4820,tepache:4850,aguapanela:4900,boza:4980,horlicks:4980,turmeric latte:5050,salep:5110,yuanyang:5120,hojicha:5200,
+amazake:5230,sencha:5280,gyokuro:5350,sikhye:5360,lapsang souchong:5420,switchel:5480,darjeeling:5500,assam:5580,grog:5610,ceylon tea:5650,
+tieguanyin:5720,absinthe:5740,longjing:5800,ouzo:5860,bancha:5880,kukicha:5950,raki:5990,guayusa:6020,sake bomb:6100,arak:6120,soju bomb:6180,
+pisco:6240,boilermaker:6250,sidecar:6320,cachaca:6370,sazerac:6400,gimlet:6480,mezcal:6490,paloma:6550,tej:6620,pisco sour:6620,michelada:6700,
+kumis:6750,caesar:6780,grasshopper:6850,palm wine:6870,brandy alexander:6920,ruou can:7000,zombie:7000,kava:7100,sima:7100,tuak:7190,tuba:7270,
+ruou nep:7290,ruou de:7380,toddy:7440,chuflay:7480,bombardino:7570,chhaang:7610,glogg:7670,coquito:7760,lambanog:7780,tepache de pina:7860,mauby:7950,
+pozol:7950,tejate:8040,tiswin:8120,ponche:8140,salabat:8230,mampoer:8290,teh botol:8330,soda chanh:8420,atole:8460,sam bo luong:8520,nuoc sam:8610,
+sbiten:8630,che:8710,sahti:8800,rau ma juice:8800,coke=cola,pepsi=cola,boba=bubble tea,milk tea=bubble tea,pearl milk tea=bubble tea,
+tra sua=bubble tea,soft drink=soda,fizzy drink=soda,pop=soda,whiskey=whisky,hot cocoa=hot chocolate,cocoa=hot chocolate,ca phe=coffee,
+ca phe trung=egg coffee,ca phe sua da=iced coffee,tra da=iced tea,nuoc mia=sugarcane juice,mate=yerba mate,koumiss=kumis,airag=kumis,
+mineral water=water,soda water=sparkling water,fizzy water=sparkling water,club soda=sparkling water,red wine=wine,white wine=wine,lager=beer,ale=beer,
+red bull=energy drink,coconut juice=coconut water,nuoc dua=coconut water,apple juice=juice,fruit juice=juice,frappuccino=frappe,shake=milkshake,
+sinh to=smoothie,ruou=wine,bia=beer,cha=chai,masala chai=chai,coldbrew=cold brew,cold brew coffee=cold brew,ca phe den=black coffee,
+ca phe sua=milk coffee,bac xiu=white coffee,ca phe muoi=salt coffee,ca phe dua=coconut coffee,cocoa milk=chocolate milk,choc milk=chocolate milk,
+tra trai cay=fruit tea,tra chanh=lemon tea,tra dao=peach tea,oatmilk=oat milk,slushy=slushie,slurpee=slushie,drip coffee=filter coffee,
+pour over=filter coffee,decaffeinated coffee=decaf,nuoc gung=ginger tea,tra gung=ginger tea,tra sen=lotus tea,tra hoa cuc=chrysanthemum tea,
+blue tea=butterfly pea tea,tra atiso=artichoke tea,milk foam tea=cheese tea,taro bubble tea=taro milk tea,sinh to bo=avocado smoothie,
+nuoc chanh day=passion fruit juice,nuoc ep dua hau=watermelon juice,nuoc cam=orange juice,rose=rose wine,bubbly=sparkling wine,cava=sparkling wine,
+bia hoi=draught beer,draft beer=draught beer,india pale ale=ipa,scotch whisky=scotch,bourbon whiskey=bourbon,g and t=gin and tonic,
+gin tonic=gin and tonic,spritz=aperol spritz,long island=long island iced tea,sprite=soda,fanta=soda,up=soda,seven up=soda,coca cola=cola,
+diet coke=cola,sting=energy drink,monster=energy drink,gatorade=sports drink,pocari=sports drink,pocari sweat=sports drink,yakult=yogurt drink,
+ovaltine=malt drink,tra xanh=green tea,hard cider=cider,turmeric milk=golden milk,haldi doodh=golden milk,sugar cane juice=sugarcane juice,
+sugarcane=sugarcane juice,soya milk=soy milk,sua dau nanh=soy milk,lemon juice=lime juice,sua chua uong=yogurt drink`,
+   not: {"ice": "Ice is frozen water, but you cannot really drink it! Try another.", "soup": "Soup is food, not a drink! Try another.", "ice cream": "Ice cream is a dessert, not a drink!"} }
+];
+
+</script>
+<script>
+// ---------- Peak Goat: name the rarest word you can, and the goat climbs ----------
+const GOAT_MAX = 8848, ROUNDS = 5, LIVES = 3, TOPIC_SECONDS = 30;
+const GOAT_ZONES = [
+  { from: 0, name: 'Meadow' }, { from: 1000, name: 'Pine Forest' }, { from: 3000, name: 'Above the Clouds' },
+  { from: 5500, name: 'Snow Line' }, { from: 8000, name: 'Summit' }
+];
+const GOAT_RANKS = [[0, 'Day Tripper'], [500, 'Trailblazer'], [1000, 'Forest Ranger'], [3000, 'Alpine Explorer'], [5500, 'Snow Leopard'], [8000, 'Certified G.O.A.T.']];
+const zoneOf = m => [...GOAT_ZONES].reverse().find(z => m >= z.from).name;
+const rankOf = m => [...GOAT_RANKS].reverse().find(r => m >= r[0])[1];
+const metres = m => Math.round(m).toLocaleString('en-US') + ' m';
+const gNorm = s => String(s).toLowerCase().replace(/đ/g, 'd').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z ]+/g, ' ').replace(/\s+/g, ' ').trim();
+
+// Word lists, ready for look-up: key -> { name, m }.
+const GOAT = (() => {
+  const out = {};
+  for (const c of window.GOAT_CATS || []) {
+    const words = {}, alias = {};
+    for (const item of c.words.split(',').map(x => x.trim()).filter(Boolean)) {
+      if (item.includes('=')) { const [a, b] = item.split('='); alias[gNorm(a)] = gNorm(b); continue; }
+      const [name, m] = item.split(':'); words[gNorm(name)] = { name: name.trim(), m: +m };
+    }
+    // also accept a multi-word answer typed without spaces: coldbrew, dragonfruit, icedtea
+    for (const k of Object.keys(words)) { const joined = k.replace(/ /g, ''); if (joined !== k && !words[joined] && !alias[joined]) alias[joined] = k; }
+    out[c.id] = { ...c, words, alias, not: Object.fromEntries(Object.entries(c.not || {}).map(([k, v]) => [gNorm(k), v])) };
+  }
+  return out;
+})();
+// "Did you mean…?": the closest real answers to a misspelt word. Compares both the spelling and
+// a rough sound-alike version (ph=f, c=k/s, double letters as one), so "gaat" finds "goat".
+function editDistance(a, b) {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) {
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+  }
+  return d[a.length][b.length];
+}
+const soundKey = s => s.replace(/ /g, '').replace(/ph/g, 'f').replace(/ck/g, 'k').replace(/q/g, 'k').replace(/c(?=[eiy])/g, 's').replace(/c/g, 'k')
+  .replace(/z/g, 's').replace(/x/g, 'ks').replace(/y/g, 'i').replace(/gh/g, 'g').replace(/(.)\1+/g, '$1');
+function goatSuggest(catId, typed, used = []) {
+  const c = GOAT[catId], n = gNorm(typed);
+  if (n.length < 2) return [];
+  const max = n.length <= 3 ? 1 : n.length <= 6 ? 2 : 3, nk = soundKey(n), flat = n.replace(/ /g, ''), best = new Map();
+  const consider = (spelling, key) => {
+    if (used.includes(key) || !c.words[key]) return;
+    let raw = Math.min(editDistance(n, spelling), editDistance(flat, spelling.replace(/ /g, ''))), sound = editDistance(nk, soundKey(spelling));
+    if (n.length >= 5 && spelling.startsWith(n)) { raw = Math.min(raw, 1); sound = Math.min(sound, 1); }
+    if (Math.min(raw, sound) > max) return;
+    const score = raw + sound;   // closest in spelling and in sound
+    if (!best.has(key) || score < best.get(key)) best.set(key, score);
+  };
+  for (const k of Object.keys(c.words)) consider(k, k);
+  for (const [a, k] of Object.entries(c.alias)) if (a.length >= 4) consider(a, k);
+  const top = Math.min(...best.values());
+  return [...best].filter(([, d]) => d === top).sort((x, y) => c.words[x[0]].m - c.words[y[0]].m).slice(0, 3).map(([k]) => c.words[k].name);
+}
+function goatLookup(catId, typed) {
+  const c = GOAT[catId], n = gNorm(typed);
+  if (!n) return { empty: true };
+  const tries = [n, n.replace(/ies$/, 'y'), n.replace(/es$/, ''), n.replace(/s$/, ''), n.replace(/ /g, ''), n.replace(/^(a|an|the) /, ''), n.replace(/ (tree|trees|flower|flowers|language|colour|color|dog|breed|bird|plant)$/, '')];
+  for (const t of tries) {
+    if (c.not[t]) return { nope: c.not[t] };
+    const k = c.words[t] ? t : c.alias[t];
+    if (k && c.words[k]) return { key: k, ...c.words[k] };
+  }
+  return { bad: true };
+}
+
+// ---------- the mountain scene ----------
+const G_SKY = [[0, '#7cc4ff', '#ffe6bf'], [1500, '#5ea9f0', '#d3ecff'], [3500, '#3f74d6', '#a9c8f2'], [6000, '#22418f', '#7ea8ea'], [8848, '#141f55', '#ffcf73']];
+const G_ROCK = [[0, '#7cc56b'], [900, '#5aa65a'], [1200, '#3f7d4e'], [2800, '#4e6a55'], [3200, '#7d8594'], [5200, '#9aa3b4'], [5700, '#d7e0ec'], [6500, '#f4f8ff']];
+const hex = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16));
+const mix = (a, b, t) => { const A = hex(a), B = hex(b); return `rgb(${A.map((v, i) => Math.round(v + (B[i] - v) * t)).join(',')})`; };
+function ramp(stops, e, idx = 1) {
+  if (e <= stops[0][0]) return stops[0][idx];
+  for (let i = 1; i < stops.length; i++) if (e <= stops[i][0]) { const [a, b] = [stops[i - 1], stops[i]]; return mix(a[idx], b[idx], (e - a[0]) / (b[0] - a[0])); }
+  return stops[stops.length - 1][idx];
+}
+// Seeded random numbers so the mountain looks the same every visit.
+const seeded = s => () => { s = (s * 9301 + 49297) % 233280; return s / 233280; };
+
+function drawGoat(c, x, y, dir, legPhase, size = 1) {
+  c.save(); c.translate(x, y); c.scale(dir * size, size);
+  c.lineCap = 'round'; c.lineJoin = 'round';
+  const leg = (lx, a) => { c.beginPath(); c.moveTo(lx, -14); c.lineTo(lx + Math.sin(a) * 4, -2 - Math.max(0, Math.cos(a)) * 3); c.stroke(); };
+  c.strokeStyle = '#3a3128'; c.lineWidth = 3.2;
+  leg(-9, legPhase); leg(-5, legPhase + 2); leg(6, legPhase + 1); leg(10, legPhase + 3);
+  c.fillStyle = '#f6f1e7'; c.strokeStyle = '#3a3128'; c.lineWidth = 1.6;
+  c.beginPath(); c.ellipse(0, -19, 15, 9, 0, 0, 7); c.fill(); c.stroke();          // body
+  c.beginPath(); c.moveTo(-14, -22); c.lineTo(-19, -26); c.lineTo(-15, -19); c.fill(); c.stroke(); // tail
+  c.beginPath(); c.moveTo(8, -24); c.lineTo(13, -31); c.lineTo(18, -27); c.lineTo(12, -19); c.closePath(); c.fill(); c.stroke(); // neck
+  c.beginPath(); c.ellipse(17, -32, 6.5, 5, -0.4, 0, 7); c.fill(); c.stroke();   // head
+  c.fillStyle = '#e9e1d2'; c.beginPath(); c.moveTo(20, -28); c.lineTo(22, -21); c.lineTo(18, -26); c.fill(); // beard
+  c.strokeStyle = '#6b5a44'; c.lineWidth = 2.6; c.beginPath(); c.moveTo(14, -36); c.quadraticCurveTo(8, -46, 3, -40); c.stroke(); // horn
+  c.beginPath(); c.moveTo(16, -37); c.quadraticCurveTo(12, -47, 7, -43); c.stroke();
+  c.fillStyle = '#2a231c'; c.beginPath(); c.arc(19, -33, 1.3, 0, 7); c.fill(); // eye
+  c.restore();
+}
+
+// Draws the mountain around the goat. get() returns { goat, cam, flags, hop, dir }.
+function goatScene(canvas, get, { calm = false, goatEl = null } = {}) {
+  const ctx = canvas.getContext('2d'), rnd = seeded(7);
+  const deco = [];
+  for (let e = 40; e < 8900; e += 32) {
+    const f = rnd() * 1.8 - 0.9;
+    deco.push({ e: e + rnd() * 25, f, kind: e < 1000 ? (rnd() < 0.5 ? 'flower' : 'tuft') : e < 3000 ? 'pine' : e < 5500 ? 'rock' : 'drift', s: 0.7 + rnd() * 0.6, h: rnd() });
+  }
+  const clouds = [];
+  for (let i = 0; i < 18; i++) clouds.push({ e: 2700 + rnd() * 900, x: rnd(), v: 0.004 + rnd() * 0.01, s: 0.7 + rnd() * 0.8 });
+  for (let i = 0; i < 8; i++) clouds.push({ e: 300 + rnd() * 2200, x: rnd(), v: 0.006 + rnd() * 0.01, s: 0.5 + rnd() * 0.5 });
+  for (let i = 0; i < 6; i++) clouds.push({ e: 6200 + rnd() * 2200, x: rnd(), v: 0.012 + rnd() * 0.02, s: 0.4 + rnd() * 0.4, thin: true });
+  const snow = [], dust = [];
+  let W = 0, H = 0, raf = 0, last = performance.now(), prevHop = 0;
+  const K = 0.34;
+  function fit() {
+    const r = canvas.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1);
+    W = r.width; H = r.height; canvas.width = W * d; canvas.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+  }
+  const ro = new ResizeObserver(fit); ro.observe(canvas); fit();
+  const halfW = e => { const base = W * (0.46 - 0.3 * Math.min(1, e / 9000)) + 14; return e < 8600 ? base : base * Math.max(0.02, 1 - (e - 8600) / 360); };
+  const cx = e => W * 0.5 + W * 0.05 * Math.sin(e / 1700);
+  const pathX = e => cx(e) + halfW(e) * 0.5 * Math.sin(e / 480 + 0.6);
+  function frame(now) {
+    const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    const s = get(), cam = s.cam, off = (s.peak || 0) * GOAT_MAX;
+    const A = W < 600 ? 0.36 : 0.44, Y = e => H * A - (e - cam) * K;
+    const eBot = cam - (H * (1 - A)) / K - 50, eTop = cam + (H * A) / K + 50;
+    // sky
+    const sky = ctx.createLinearGradient(0, 0, 0, H);
+    sky.addColorStop(0, ramp(G_SKY, cam, 1)); sky.addColorStop(1, ramp(G_SKY, cam, 2));
+    ctx.fillStyle = sky; ctx.fillRect(0, 0, W, H);
+    if (cam > 5000) { const a = Math.min(1, (cam - 5000) / 3500); const g = ctx.createRadialGradient(W * 0.8, H * 0.12, 4, W * 0.8, H * 0.12, 120); g.addColorStop(0, `rgba(255,236,170,${0.95 * a})`); g.addColorStop(0.25, `rgba(255,214,110,${0.5 * a})`); g.addColorStop(1, 'rgba(255,214,110,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); }
+    // distant peaks move slowly (parallax)
+    ctx.fillStyle = 'rgba(255,255,255,.22)';
+    for (let i = 0; i < 6; i++) {
+      const bx = (i / 5) * W, by = H * 0.95 + cam * K * 0.12 - (i % 2) * 40, ht = 150 + (i * 37) % 90;
+      ctx.beginPath(); ctx.moveTo(bx - 120, by); ctx.lineTo(bx, by - ht); ctx.lineTo(bx + 120, by); ctx.fill();
+    }
+    // the mountain
+    const pts = [];
+    const from = Math.max(0, eBot), to = Math.min(8960, eTop);
+    if (to > from) {
+      for (let e = from; e <= to; e += 20) pts.push([cx(e) - halfW(e), Y(e)]);
+      for (let e = to; e >= from; e -= 20) pts.push([cx(e) + halfW(e), Y(e)]);
+      const g = ctx.createLinearGradient(0, Y(to), 0, Y(from));
+      for (let i = 0; i <= 10; i++) { const e = to - (to - from) * i / 10; g.addColorStop(i / 10, ramp(G_ROCK, e)); }
+      ctx.fillStyle = g; ctx.beginPath(); pts.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.closePath(); ctx.fill();
+      // shade the right-hand face
+      ctx.fillStyle = 'rgba(10,20,40,.10)'; ctx.beginPath();
+      for (let e = from; e <= to; e += 20) ctx.lineTo(cx(e) + halfW(e) * 0.15, Y(e));
+      for (let e = to; e >= from; e -= 20) ctx.lineTo(cx(e) + halfW(e), Y(e));
+      ctx.fill();
+      if (from <= 0) { ctx.fillStyle = '#6cb85c'; ctx.fillRect(0, Y(0), W, H); }
+      // the trail
+      ctx.strokeStyle = cam > 5500 ? 'rgba(120,140,170,.55)' : 'rgba(90,62,34,.45)'; ctx.lineWidth = 3; ctx.setLineDash([7, 7]);
+      ctx.beginPath(); for (let e = Math.max(0, from); e <= Math.min(GOAT_MAX, to); e += 15) { const x = pathX(e), y = Y(e); e === Math.max(0, from) ? ctx.moveTo(x, y) : ctx.lineTo(x, y); } ctx.stroke(); ctx.setLineDash([]);
+      for (let e = Math.ceil(from / 220) * 220; e <= Math.min(GOAT_MAX, to); e += 220) { ctx.fillStyle = e > 5500 ? '#c9d4e4' : e > 3000 ? '#5f6775' : '#6b4f35'; ctx.beginPath(); ctx.roundRect(pathX(e) - 14, Y(e) - 2, 28, 5, 2); ctx.fill(); }
+      // decorations by zone
+      for (const d of deco) {
+        if (d.e < from || d.e > to) continue;
+        const x = cx(d.e) + d.f * halfW(d.e), y = Y(d.e);
+        if (Math.abs(x - pathX(d.e)) < 26 || Math.abs(d.f) > 0.95) continue;
+        ctx.save(); ctx.translate(x, y); ctx.scale(d.s, d.s);
+        if (d.kind === 'pine') { ctx.fillStyle = d.h > 0.5 ? '#2d5e3d' : '#24503a'; ctx.beginPath(); ctx.moveTo(0, -30); ctx.lineTo(10, -8); ctx.lineTo(5, -8); ctx.lineTo(12, 2); ctx.lineTo(-12, 2); ctx.lineTo(-5, -8); ctx.lineTo(-10, -8); ctx.closePath(); ctx.fill(); ctx.fillStyle = '#5a3d27'; ctx.fillRect(-2, 2, 4, 5); }
+        else if (d.kind === 'flower') { ctx.strokeStyle = '#3f8a3a'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -8); ctx.stroke(); ctx.fillStyle = ['#ffd43b', '#ff6b9a', '#ffffff', '#b197fc'][Math.floor(d.h * 4)]; ctx.beginPath(); ctx.arc(0, -9, 3, 0, 7); ctx.fill(); }
+        else if (d.kind === 'tuft') { ctx.strokeStyle = '#4c9a45'; ctx.lineWidth = 1.6; for (const a of [-0.4, 0, 0.4]) { ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(Math.sin(a) * 8, -8); ctx.stroke(); } }
+        else if (d.kind === 'rock') { ctx.fillStyle = d.h > 0.5 ? '#5d6573' : '#6c7584'; ctx.beginPath(); ctx.moveTo(-10, 2); ctx.lineTo(-6, -8); ctx.lineTo(3, -11); ctx.lineTo(10, 2); ctx.closePath(); ctx.fill(); }
+        else { ctx.fillStyle = 'rgba(255,255,255,.9)'; ctx.beginPath(); ctx.ellipse(0, 0, 14, 4, 0, 0, 7); ctx.fill(); }
+        ctx.restore();
+      }
+      // zone signs
+      for (const z of GOAT_ZONES.slice(1)) if (z.from > from && z.from < to) {
+        const x = cx(z.from) - halfW(z.from) * 0.8, y = Y(z.from);
+        ctx.strokeStyle = '#5a3d27'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y - 26); ctx.stroke();
+        ctx.font = "700 11px 'Bricolage Grotesque', system-ui, sans-serif"; const label = `${z.name} ${metres(z.from + off)}`, tw = ctx.measureText(label).width;
+        ctx.fillStyle = '#f7e6c4'; ctx.beginPath(); ctx.roundRect(x - 4, y - 42, tw + 12, 18, 4); ctx.fill(); ctx.fillStyle = '#4a321d'; ctx.fillText(label, x + 2, y - 29);
+      }
+      // summit flag
+      if (GOAT_MAX > from && GOAT_MAX < to + 200) {
+        const x = cx(GOAT_MAX), y = Y(GOAT_MAX + 40);
+        ctx.strokeStyle = '#3a3128'; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y - 40); ctx.stroke();
+        ctx.fillStyle = '#e63946'; ctx.beginPath(); ctx.moveTo(x, y - 40); ctx.lineTo(x + 26, y - 33); ctx.lineTo(x, y - 26); ctx.fill();
+        ctx.font = "800 12px 'Bricolage Grotesque', system-ui, sans-serif"; ctx.fillStyle = '#fff'; ctx.fillStyle = 'rgba(10,16,40,.55)'; ctx.beginPath(); ctx.roundRect(x - 66, y - 22, 60, 30, 6); ctx.fill(); ctx.fillStyle = '#fff'; ctx.fillText('Summit', x - 60, y - 9); ctx.fillText(metres(GOAT_MAX + off), x - 60, y + 4);
+      }
+    }
+    // clouds drift across; the sea of clouds sits around 3,000 m
+    for (const cl of clouds) {
+      if (!calm) cl.x = (cl.x + cl.v * dt) % 1.2;
+      const y = Y(cl.e); if (y < -60 || y > H + 60) continue;
+      const x = cl.x * (W + 200) - 100;
+      ctx.fillStyle = cl.thin ? 'rgba(255,255,255,.45)' : 'rgba(255,255,255,.88)';
+      ctx.beginPath(); for (const [dx, dy, r] of [[0, 0, 22], [20, -8, 18], [38, 0, 20], [-18, 2, 16]]) { ctx.moveTo(x + dx * cl.s + r * cl.s, y + dy * cl.s); ctx.arc(x + dx * cl.s, y + dy * cl.s, r * cl.s, 0, 7); } ctx.fill();
+    }
+    // planted flags: every word climbed in this expedition
+    ctx.font = "700 11px 'Bricolage Grotesque', system-ui, sans-serif";
+    for (const fl of s.flags || []) {
+      if (fl.m < from - 50 || fl.m > to + 50) continue;
+      const x = pathX(fl.m) + 18, y = Y(fl.m);
+      ctx.strokeStyle = '#3a3128'; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y - 24); ctx.stroke();
+      const tw = ctx.measureText(fl.word).width; ctx.fillStyle = fl.best ? '#ffd43b' : '#ffffff';
+      ctx.beginPath(); ctx.roundRect(x, y - 25, tw + 10, 15, 3); ctx.fill(); ctx.fillStyle = '#1b1f3b'; ctx.fillText(fl.word, x + 5, y - 14);
+    }
+    // the goat
+    const gx = pathX(s.goat), gy = Y(s.goat), hop = s.hop || 0;
+    const lift = Math.abs(Math.sin(hop)) * 9;
+    if (!calm && s.climbing && Math.sin(hop) * Math.sin(prevHop) < 0) { const snowy = s.goat > 5500; for (let i = 0; i < (snowy ? 7 : 4); i++) dust.push({ x: gx + (Math.random() - 0.5) * 16, y: gy, vx: (Math.random() - 0.5) * (snowy ? 60 : 40), vy: -Math.random() * (snowy ? 45 : 30), life: snowy ? 0.8 : 0.6, c: snowy ? '255,255,255' : s.goat > 3000 ? '150,156,168' : '160,120,80' }); }
+    prevHop = hop;
+    for (const p of dust) { p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 40 * dt; p.life -= dt; ctx.fillStyle = `rgba(${p.c},${Math.max(0, p.life)})`; ctx.beginPath(); ctx.arc(p.x, p.y, 3 + (0.6 - p.life) * 6, 0, 7); ctx.fill(); }
+    while (dust.length && dust[0].life <= 0) dust.shift();
+    const dir = pathX(s.goat + 30) >= gx ? 1 : -1;
+    ctx.fillStyle = 'rgba(0,0,0,.18)'; ctx.beginPath(); ctx.ellipse(gx, gy + 1, 14 - lift * 0.5, 3, 0, 0, 7); ctx.fill();
+    const gs = Math.min(1.25, Math.max(0.9, W / 520));
+    if (goatEl) { goatEl.style.transform = `translate(${gx}px, ${gy - lift}px) scale(${dir * gs}, ${gs})`; goatEl.classList.toggle('walking', !!s.climbing); }
+    else drawGoat(ctx, gx, gy - lift, dir, s.climbing ? hop * 2 : 0, gs);
+    // snow and wind high up
+    if (!calm && cam > 4800) {
+      const want = Math.min(140, (cam - 4800) / 25);
+      while (snow.length < want) snow.push({ x: Math.random() * W, y: Math.random() * H, r: 1 + Math.random() * 2.2, v: 30 + Math.random() * 50 });
+      ctx.fillStyle = 'rgba(255,255,255,.85)';
+      for (const p of snow) { p.y += p.v * dt; p.x += (25 + Math.sin(now / 900 + p.r) * 20) * dt; if (p.y > H) { p.y = -4; p.x = Math.random() * W; } if (p.x > W) p.x = 0; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 7); ctx.fill(); }
+    } else snow.length = 0;
+    // altitude ruler
+    ctx.fillStyle = 'rgba(10,20,40,.35)'; ctx.fillRect(W - 46, 0, 46, H);
+    ctx.font = "700 10px 'Bricolage Grotesque', system-ui, sans-serif"; ctx.fillStyle = '#fff'; ctx.strokeStyle = 'rgba(255,255,255,.7)'; ctx.lineWidth = 1;
+    for (let e = Math.ceil(Math.max(0, eBot) / 250) * 250; e < eTop; e += 250) { const y = Y(e); ctx.beginPath(); ctx.moveTo(W - (e % 1000 ? 8 : 16), y); ctx.lineTo(W, y); ctx.stroke(); if (!(e % 1000)) ctx.fillText(((e + off) / 1000).toFixed(off ? 1 : 0) + 'k', W - 40, y + 3); }
+    raf = requestAnimationFrame(frame);
+  }
+  raf = requestAnimationFrame(frame);
+  const stop = () => { cancelAnimationFrame(raf); ro.disconnect(); };
+  onLeave(stop);
+  return stop;
+}
+
+// The goat itself: an SVG drawn over the mountain, anchored at its hooves.
+const GOAT_SVG = `<svg viewBox="-34 -58 68 60" aria-hidden="true">
+<g class="gleg back"><path d="M-10-13 L-11 0 M7-13 L8 0" /></g>
+<path class="gtail" d="M-15-24 q-6-5-4 2 z" />
+<ellipse class="gbody" cx="0" cy="-20" rx="16" ry="9.5" />
+<path class="gbody" d="M8-25 L13-33 L19-29 L13-19 Z" />
+<ellipse class="gbody" cx="18" cy="-34" rx="7" ry="5.2" transform="rotate(-22 18 -34)" />
+<path class="gbeard" d="M20-29 l3 8 -5-5 z" />
+<path class="ghorn" d="M14-38 q-6-11-11-5 M17-39 q-4-11-9-7" />
+<path class="gear" d="M12-36 l-7 1 5 3 z" />
+<circle class="geye" cx="20" cy="-35" r="1.4" />
+<g class="gleg front"><path d="M-6-13 L-6 0 M11-13 L12 0" /></g>
+</svg>`;
+
+// ---------- the game page ----------
+function peakGoat() {
+  const KEY = 'goat.run', calm = store.get('calm', false) === true;
+  let R = store.get(KEY, null);
+  const save = () => store.set(KEY, R);
+  // The run's total elevation keeps growing across every answer. The mountain is 8,848 m tall,
+  // so a total above that carries on up the next peak (peak 2 starts at 8,848 m, and so on).
+  const split = T => { if (T <= 0) return { peak: 0, v: 0 }; const peak = Math.ceil(T / GOAT_MAX) - 1; return { peak, v: T - peak * GOAT_MAX }; };
+  const climbs = () => R ? R.rounds.flatMap(r => r.climbs) : [];
+  const total = () => climbs().reduce((s, c) => s + c.m, 0);
+  const highest = () => [...climbs()].sort((a, b) => b.m - a.m)[0];
+  const view = { goat: 0, cam: 0, hop: 0, climbing: false, flags: [], peak: 0 };
+  // A flag for each answer, planted at the total it reached; only the current peak's flags show.
+  const flagsFor = () => { let run = 0; const all = climbs(); return all.map((c, i) => { run += c.m; return { at: run, word: `${c.name} +${metres(c.m)}`, best: i === all.length - 1 }; }).filter(f => split(f.at).peak === view.peak).map(f => ({ m: split(f.at).v, word: f.word, best: f.best })); };
+
+  const canvas = h('canvas', { className: 'goatcanvas', role: 'img', 'aria-label': 'A mountain goat on a mountain trail' });
+  const goatEl = h('div', { className: 'goatsprite', innerHTML: GOAT_SVG });
+  const meter = h('div', { className: 'goatmeter', 'aria-live': 'polite' }, h('b', {}, '0 m'), h('span', {}, GOAT_ZONES[0].name));
+  const glow = h('div', { className: 'goatglow', hidden: true });
+  const flash = h('div', { className: 'goatflash', hidden: true });
+  const toast = h('div', { className: 'goattoast', role: 'alert', hidden: true });
+  const dock = h('div', { className: 'goatdock' });
+  const result = h('div', { className: 'goatresult', hidden: true });
+  const panel = h('div', { className: 'goatpanel' });
+  const records = h('div', { className: 'goatrecords' });
+  goatScene(canvas, () => view, { calm, goatEl });
+
+  let toastTimer = 0;
+  const showToast = t => { toast.textContent = t; toast.hidden = false; toast.classList.remove('in'); void toast.offsetWidth; toast.classList.add('in'); clearTimeout(toastTimer); toastTimer = setTimeout(() => { toast.hidden = true; }, 2800); };
+  onLeave(() => clearTimeout(toastTimer));
+  const zoneLine = T => { const s = split(T); return (s.peak ? `Peak ${s.peak + 1}: ` : '') + zoneOf(s.v); };
+  // Put the goat, camera, zone and counter at total elevation T.
+  function place(T, snapCam) {
+    if (!Number.isFinite(T)) return;
+    const s = split(T);
+    if (s.peak !== view.peak) {
+      view.peak = s.peak; view.cam = s.v; view.flags = flagsFor();
+      if (!snapCam) { flash.textContent = `Summit reached! On to peak ${s.peak + 1}`; flash.hidden = false; flash.classList.remove('on'); void flash.offsetWidth; flash.classList.add('on'); }
+    }
+    view.goat = s.v; if (snapCam) view.cam = s.v;
+    meter.firstChild.textContent = metres(T); meter.lastChild.textContent = zoneLine(T);
+  }
+  function drawRecords() {
+    const pb = store.get('goat.pb', null), ex = store.get('goat.exp', 0), en = store.get('goat.endless', null);
+    fill(records, h('span', {}, h('small', {}, 'Highest single answer'), h('b', {}, pb ? metres(pb.m) : 'None yet'), pb ? h('em', {}, `“${pb.word}”`) : null),
+      h('span', {}, h('small', {}, 'Best expedition total'), h('b', {}, ex ? metres(ex) : 'None yet')),
+      h('span', {}, h('small', {}, 'Best endless climb'), h('b', {}, en ? metres(en.m) : 'None yet'), en ? h('em', {}, `${en.n} ${en.n === 1 ? 'topic' : 'topics'}`) : null));
+  }
+
+  // The only place the total goes back to 0.
+  const shuffle = a => a.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+  const endless = () => R && R.mode === 'endless';
+  function newRun(mode) {
+    stopTimer();
+    if (mode === 'endless') {
+      // Endless: every topic once in a random order, then a fresh shuffle, and so on.
+      const ids = shuffle(Object.keys(GOAT));
+      R = { mode: 'endless', lives: LIVES, cats: ids, i: 0, rounds: ids.map(() => ({ climbs: [] })), used: [], over: false };
+    } else {
+      const last = store.get('goat.lastcats', []);
+      const ids = [...shuffle(Object.keys(GOAT).filter(id => !last.includes(id))), ...shuffle(last)].slice(0, ROUNDS);
+      store.set('goat.lastcats', ids);
+      R = { mode: 'expedition', cats: ids, i: 0, rounds: ids.map(() => ({ climbs: [] })), used: [], over: false };
+    }
+    save(); view.peak = 0; view.flags = []; place(0, true); result.hidden = true; glow.hidden = true; draw();
+  }
+
+  // Climb from the current total to the new total. The counter speeds up, then crawls near the
+  // target so big climbs build suspense. Passing 8,848 m flashes "Summit reached" and carries on.
+  function climb(from, to, done) {
+    result.hidden = true; glow.hidden = true;
+    if (calm || to === from) { place(to, true); done(); return; }
+    const gain = to - from, up = 1500 + 4300 * Math.min(1, gain / GOAT_MAX) + (split(to).peak !== split(from).peak ? 900 : 0);
+    const t0 = performance.now();
+    (function step(now) {
+      if (!canvas.isConnected) return;
+      const k = Math.min(1, Math.max(0, (now - t0) / up));
+      const e = k < 0.3 ? 0.391 * Math.pow(k / 0.3, 2) : 1 - 0.609 * Math.pow((1 - k) / 0.7, 3);
+      view.climbing = k < 1; view.hop += 0.32;
+      place(from + gain * e); view.cam += (view.goat - view.cam) * 0.25;
+      if (k >= 1) { place(to, true); view.climbing = false; done(); return; }
+      requestAnimationFrame(step);
+    })(t0);
+  }
+
+  function celebrate(hit) {
+    if (hit.m < 8000) return;
+    glow.hidden = false; glow.classList.remove('on'); void glow.offsetWidth; glow.classList.add('on');
+    if (typeof confetti === 'function') { const b = canvas.getBoundingClientRect(); confetti(b.left + b.width / 2, b.top + b.height * 0.4, 140); }
+  }
+
+  function showResult(hit, isPb) {
+    const tot = total();
+    fill(result, h('span', { className: 'gzone' }, zoneLine(tot)), h('b', { className: 'grank' }, rankOf(hit.m)),
+      h('div', { className: 'ggain' }, h('span', {}, h('small', {}, 'This answer'), h('b', {}, `+${metres(hit.m)}`)), h('span', {}, h('small', {}, 'Total elevation'), h('b', {}, metres(tot)))),
+      h('p', {}, `“${hit.name}” is worth ${metres(hit.m)}.`), isPb ? h('p', { className: 'gpb' }, 'Your highest single answer yet!') : null,
+      h('div', { className: 'bar' },
+        h('button', { type: 'button', className: 'primary', onclick: nextRound }, !endless() && R.i === ROUNDS - 1 ? 'Finish the expedition' : 'Next prompt'),
+        endless() ? h('button', { type: 'button', onclick: finish }, 'End climb') : null));
+    dock.hidden = true; result.hidden = false;
+    celebrate(hit);
+  }
+
+  // The goat stays where it is; the next prompt climbs on from the same total.
+  function nextRound() {
+    const r = R.rounds[R.i];
+    R.missed = missedPeaks(R.cats[R.i], r.climbs.length ? Math.max(...r.climbs.map(c => c.m)) : 0);
+    if (!endless() && R.i === ROUNDS - 1) { finish(); return; }
+    R.i++;
+    if (endless() && R.i >= R.cats.length) {
+      let more = shuffle(Object.keys(GOAT));
+      if (more[0] === R.cats[R.cats.length - 1]) more.push(more.shift());
+      R.cats.push(...more); R.rounds.push(...more.map(() => ({ climbs: [] })));
+    }
+    save(); result.hidden = true; glow.hidden = true; draw();
+  }
+  // Teach new words: a few answers from higher up the mountain.
+  function missedPeaks(catId, best) {
+    const all = Object.values(GOAT[catId].words).filter(w => w.m > best).sort((a, b) => a.m - b.m);
+    const pick = [all[0], all[Math.floor(all.length / 2)], all[all.length - 1]].filter(Boolean);
+    return { prompt: GOAT[catId].prompt, words: [...new Map(pick.map(w => [w.name, w])).values()] };
+  }
+  const missedLine = () => R.missed?.words.length ? h('p', { className: 'note goatmissed' }, `Higher up “${R.missed.prompt}”: ${R.missed.words.map(w => `${w.name} (${metres(w.m)})`).join(', ')}.`) : null;
+
+  // Endless mode: a heart is lost for a skip or when the timer runs out. No hearts left ends the climb.
+  let timer = 0;
+  function stopTimer() { clearInterval(timer); timer = 0; }
+  onLeave(stopTimer);
+  function startTimer(bar, label) {
+    stopTimer();
+    // the deadline is saved, so reloading the page does not reset the clock
+    if (R.tFor !== R.i || !R.tEnd) { R.tFor = R.i; R.tEnd = Date.now() + TOPIC_SECONDS * 1000; save(); }
+    const end = R.tEnd;
+    const tick = () => {
+      const left = Math.max(0, end - Date.now()), secs = Math.ceil(left / 1000);
+      bar.style.width = (100 * left / (TOPIC_SECONDS * 1000)) + '%';
+      bar.parentNode.classList.toggle('low', secs <= 10);
+      label.textContent = `${secs}s`;
+      if (!canvas.isConnected) stopTimer();
+      else if (left <= 0 && !view.climbing) { stopTimer(); loseHeart("Time's up!"); }
+    };
+    tick(); timer = setInterval(tick, 100);
+  }
+  function loseHeart(why) {
+    stopTimer();
+    R.lives--; R.rounds[R.i].lost = why; save();
+    showToast(R.lives > 0 ? `${why} You lost a heart: ${R.lives} left.` : `${why} No hearts left. The climb is over.`);
+    if (R.lives <= 0) { R.missed = missedPeaks(R.cats[R.i], 0); finish(); }
+    else nextRound();
+  }
+
+  function finish() {
+    stopTimer();
+    R.over = true; save();
+    const tot = total(), answered = R.rounds.filter(r => r.climbs.length).length;
+    let newEx;
+    if (endless()) {
+      const best = store.get('goat.endless', null);
+      newEx = !best || tot > best.m;
+      if (newEx) store.set('goat.endless', { m: tot, n: answered });
+      recordResult({ k: 'goat', i: 'Peak Goat endless', s: answered, t: R.i + 1 });
+    } else {
+      newEx = tot > store.get('goat.exp', 0);
+      if (newEx) store.set('goat.exp', tot);
+      recordResult({ k: 'goat', i: 'Peak Goat expedition', s: answered, t: ROUNDS });
+    }
+    result.hidden = true; draw();
+    if (newEx && tot > 0 && typeof confetti === 'function') { const b = canvas.getBoundingClientRect(); confetti(b.left + b.width / 2, b.top + b.height / 2, 120); }
+  }
+
+  function draw(focus) {
+    stopTimer();
+    drawRecords();
+    dock.hidden = false;
+    if (!R) {
+      fill(panel, h('h3', {}, 'How to play'),
+        h('ol', { className: 'goatrules' },
+          h('li', {}, 'You get a category, like ', h('b', {}, 'A fruit'), '.'),
+          h('li', {}, 'Type a correct answer. Rarer words are worth more: ', h('i', {}, 'apple'), ' adds 120 m, ', h('i', {}, 'jabuticaba'), ' adds 8,450 m.'),
+          h('li', {}, 'You get one answer per topic. Every answer adds to your total, and the goat keeps climbing from where it stopped.'),
+          h('li', {}, h('b', {}, 'Expedition: '), `${ROUNDS} random topics, and the next expedition picks different ones.`),
+          h('li', {}, h('b', {}, 'Endless climb: '), `topics keep coming for as long as you last. You have ${LIVES} hearts, and skipping a topic or running out of time (${TOPIC_SECONDS} seconds) costs one.`)),
+        h('p', { className: 'note' }, `${Object.keys(GOAT).length} categories and ${Object.values(GOAT).reduce((n, c) => n + Object.keys(c.words).length, 0).toLocaleString('en-US')} words to find.`));
+      fill(dock, h('div', { className: 'goatstarts' },
+        h('button', { type: 'button', className: 'cta goatstart', onclick: () => newRun('expedition') }, h('span', { className: 'ctaicon', innerHTML: GOAT_ICON }), `Expedition (${ROUNDS} topics)`),
+        h('button', { type: 'button', className: 'cta goatstart endlessbtn', onclick: () => newRun('endless') }, h('span', { className: 'ctaicon', innerHTML: ENDLESS_ICON }), 'Endless climb')));
+      return;
+    }
+    if (R.over) {
+      dock.hidden = true;
+      const tot = total(), top = highest(), done = R.rounds.filter(r => r.climbs.length).length;
+      const played = R.rounds.slice(0, R.i + 1);
+      const note = h('p', { className: 'note', role: 'status' });
+      const share = h('button', { type: 'button', className: 'primary', onclick: () => {
+        const text = endless()
+          ? `I climbed ${metres(tot)} in PEAK GOAT Endless, answering ${done} topics! Highest find: '${top ? top.name : 'none'}' (${top ? metres(top.m) : '0 m'}) 🐐🏔️`
+          : `I climbed ${metres(tot)} in PEAK GOAT! Highest find: '${top ? top.name : 'none'}' (${top ? metres(top.m) : '0 m'}) 🐐🏔️`;
+        const ok = () => { note.textContent = 'Copied. Paste it anywhere to share.'; }, fail = () => { note.textContent = text; };
+        navigator.clipboard ? navigator.clipboard.writeText(text).then(ok, fail) : fail();
+      } }, 'Share climb');
+      fill(panel, h('h3', {}, endless() ? 'Endless climb over' : 'Expedition complete'),
+        h('div', { className: 'goatbig' }, h('small', {}, 'Total elevation'), h('b', {}, metres(tot))),
+        endless() ? h('p', {}, h('b', {}, `${done} ${done === 1 ? 'topic' : 'topics'} answered`), R.lives > 0 ? ', and you stopped with hearts to spare.' : '.') : null,
+        top ? h('p', {}, 'Highest find: ', h('b', {}, `“${top.name}”`), ` at ${metres(top.m)}: ${rankOf(top.m).replace(/\.$/, '')}.`) : h('p', {}, 'No climbs this time.'),
+        h('ul', { className: 'goatlog' + (played.length > 8 ? ' long' : '') }, played.map((r, i) => h('li', {}, h('span', {}, GOAT[R.cats[i]].prompt, r.climbs.length ? h('small', {}, r.climbs.map(c => c.name).join(', ')) : null),
+          h('b', {}, r.climbs.length ? `+${metres(r.climbs.reduce((s, c) => s + c.m, 0))}` : r.lost === "Time's up!" ? 'Out of time' : r.lost ? 'Skipped' : 'Not answered')))),
+        missedLine(),
+        h('div', { className: 'bar' }, share, endless()
+          ? [h('button', { type: 'button', onclick: () => newRun('endless') }, 'Play endless again'), h('button', { type: 'button', onclick: () => newRun('expedition') }, 'New expedition')]
+          : [h('button', { type: 'button', onclick: () => newRun('expedition') }, 'New expedition'), h('button', { type: 'button', onclick: () => newRun('endless') }, 'Endless climb')]), note);
+      return;
+    }
+    const r = R.rounds[R.i], cat = GOAT[R.cats[R.i]], answered = r.climbs.length > 0;
+    const input = h('input', { type: 'text', autocomplete: 'off', spellcheck: false, placeholder: 'Type a rare answer', 'aria-label': `Your answer: ${cat.prompt}`, enterKeyHint: 'go' });
+    const sugg = h('div', { className: 'goatsuggest', 'aria-live': 'polite' });
+    const climbBtn = h('button', { type: 'submit', className: 'cta goatgo' }, h('span', { className: 'ctaicon', innerHTML: GOAT_ICON }), 'Climb!');
+    const form = h('form', { className: 'goatform', onsubmit: e => {
+      e.preventDefault();
+      if (view.climbing || r.climbs.length) return;
+      const got = goatLookup(cat.id, input.value);
+      const fail = (t, ideas = []) => { showToast(t); fill(sugg, ideas.length ? [h('span', {}, 'Did you mean:'), ...ideas.map(w => h('button', { type: 'button', className: 'goatchip', onclick: () => { input.value = w; fill(sugg); form.requestSubmit(); } }, w))] : null); form.classList.remove('shake'); void form.offsetWidth; form.classList.add('shake'); input.select(); };
+      if (got.empty) return fail('Type an answer first.');
+      if (got.nope) return fail(got.nope);
+      if (got.bad) { const ideas = goatSuggest(cat.id, input.value, R.used.filter(u => u.startsWith(cat.id + ':')).map(u => u.slice(cat.id.length + 1))); return fail(ideas.length ? 'That rock slipped: not a valid answer! Did you mean the word below?' : 'That rock slipped: not a valid answer! Check the spelling or try another word.', ideas); }
+      if (R.used.includes(cat.id + ':' + got.key) || R.used.includes(got.key) && !R.used.some(u => u.includes(':'))) return fail(`You already climbed with “${got.name}”. Try a different word.`);
+      const startElevation = total();
+      R.used.push(cat.id + ':' + got.key); r.climbs.push({ name: got.name, m: got.m }); save();
+      const targetElevation = startElevation + got.m;
+      const pb = store.get('goat.pb', null), isPb = !pb || got.m > pb.m;
+      if (isPb) store.set('goat.pb', { m: got.m, word: got.name, cat: cat.prompt });
+      view.flags = flagsFor(); toast.hidden = true; fill(sugg);
+      input.disabled = climbBtn.disabled = true;
+      stopTimer(); timeBox.hidden = true;
+      climb(startElevation, targetElevation, () => { view.flags = flagsFor(); draw(false); showResult(got, isPb); });
+    } }, input, climbBtn);
+    const timeBar = h('i'), timeLabel = h('span', { className: 'goatsecs' }), timeBox = h('div', { className: 'goattimer', role: 'timer', 'aria-label': 'Time left for this topic' }, h('b', {}, timeBar), timeLabel);
+    fill(dock, h('div', { className: 'goatcue' }, h('span', {}, 'Name…'), h('b', {}, cat.prompt), endless() && !answered ? timeBox : null), answered ? h('p', { className: 'note' }, 'Answered. Press Next prompt to keep climbing.') : form, answered ? null : sugg);
+    if (endless() && !answered) startTimer(timeBar, timeLabel);
+    fill(panel,
+      endless() ? h('div', { className: 'goatround' }, h('span', {}, `Endless climb: topic ${R.i + 1}`), h('span', { className: 'goathearts', 'aria-label': `${R.lives} of ${LIVES} hearts left` }, Array.from({ length: LIVES }, (_, i) => h('i', { className: i < R.lives ? '' : 'lost', innerHTML: HEART_SVG }))))
+      : h('div', { className: 'goatround' }, h('span', {}, `Topic ${R.i + 1} of ${ROUNDS}`), h('span', { className: 'goattries', 'aria-label': `${R.i + (answered ? 1 : 0)} of ${ROUNDS} topics done` }, R.cats.map((_, i) => h('i', { className: i < R.i || (i === R.i && answered) ? '' : 'used' })))),
+      h('h3', { className: 'goatprompt' }, cat.prompt),
+      r.climbs.length ? h('ul', { className: 'goatlog' }, r.climbs.map(c => h('li', {}, h('span', {}, c.name), h('b', {}, `+${metres(c.m)}`)))) : h('p', { className: 'note' }, 'Type your answer in the box under the mountain.'),
+      h('div', { className: 'goatfoot' }, h('span', {}, 'Total elevation: ', h('b', {}, metres(total()))),
+        !answered ? h('button', { type: 'button', className: 'linkbtn', onclick: () => { if (endless()) loseHeart('Skipped.'); else { r.lost = 'Skipped.'; nextRound(); } } }, endless() ? 'Skip (costs a heart)' : 'Skip this prompt') : null,
+        endless() ? h('button', { type: 'button', className: 'linkbtn', onclick: finish }, 'End climb') : null),
+      R.i > 0 ? missedLine() : null);
+    if (focus !== false && !answered) setTimeout(() => input.focus({ preventScroll: true }), 0);
+  }
+
+  app.append(h('div', { className: 'goathead' }, h('div', {}, h('h2', {}, 'Peak Goat'), h('p', { className: 'lead' }, 'One answer per topic, and rarer words climb higher. Common answers barely leave the meadow; niche ones push you towards the summit.')), records),
+    h('div', { className: 'goatgame' }, h('div', { className: 'goatview' }, canvas, glow, goatEl, meter, flash, toast, dock, result), panel));
+  // Coming back to the page: the goat waits at the run's total.
+  if (R) { const s = split(total()); view.peak = s.peak; view.flags = flagsFor(); place(total(), true); }
+  draw(false);
+  if (R && !R.over && R.rounds[R.i].climbs.length) { const r = R.rounds[R.i]; showResult(r.climbs[r.climbs.length - 1], false); glow.hidden = true; }
+}
+
+const ENDLESS_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.5c-2 0-3.5 1.6-3.5 3.5s1.5 3.5 3.5 3.5c3 0 8-7 11-7 2 0 3.5 1.6 3.5 3.5s-1.5 3.5-3.5 3.5c-3 0-8-7-11-7z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
+const HEART_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.3C1.1 8.3 3.2 4.5 6.9 4.5c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.7 0 5.8 3.8 4.4 7.2C19.5 16.4 12 21 12 21z" fill="currentColor"/></svg>';
+const GOAT_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21l7-12 4 6 3-4 6 10z" fill="currentColor" opacity=".35"/><path d="M2 21l7-12 4 6 3-4 6 10z M7.2 12.2l1.8 1.3 1.6-1.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>';
+
+// ---------- the Games page ----------
+const GAMES = [
+  { id: 'hunt', href: '#reading-hunt', name: 'Night Hunt', skill: 'Reading', about: 'Read three passages while zombies close in. Every right answer loads a silver bullet, and gold buys better weapons.', how: 'Choose a gun, bow or sword. 3 passages, 40 questions.', best: () => { const n = Math.max(0, ...HUNT_IDS().map(id => store.get('stars.' + id, 0))); return n ? '★'.repeat(n) + '☆'.repeat(3 - n) : ''; } },
+  { id: 'rescue', href: '#listening-game', name: 'Radio Rescue', skill: 'Listening', about: 'Guide a lost ship home through a storm. Clear answers send strong signals; wrong ones let the waves hit.', how: 'Listen to each transmission once. 4 parts, 40 questions.', best: () => { const n = store.get('stars.radio', 0); return n ? '★'.repeat(n) + '☆'.repeat(3 - n) : ''; } },
+  { id: 'goat', href: '#games-goat', name: 'Peak Goat', skill: 'Vocabulary', about: 'Name the rarest word you can in each category. Common words stay at base camp; niche words send the goat towards the summit.', how: '26 topics, 5,000+ words. Play a 5-topic expedition or an endless climb.', best: () => { const pb = store.get('goat.pb', null); return pb ? `Best ${metres(pb.m)}` : ''; } }
+];
+function gameArt(id) {
+  if (id === 'hunt') { const c = stage('A hunter facing a wave of zombies at night'); animate(c, () => ({ hp: 100, monsters: WAVES[1].make().slice(0, 5) })); return c; }
+  if (id === 'rescue') { const c = rrStage('A small ship in a storm heading for a lighthouse'); rescueLoop(c, () => ({ pts: 10, hull: 100, storm: 0.6, sending: true })); return c; }
+  const c = h('canvas', { className: 'goatthumb', role: 'img', 'aria-label': 'A mountain goat climbing above the clouds' });
+  const v = { goat: 2950, cam: 2950, hop: 0, climbing: true, flags: [] };
+  goatScene(c, () => { v.hop += 0.12; return v; }, { calm: store.get('calm', false) === true });
+  return c;
+}
+function gamesPage() {
+  app.append(h('div', { className: 'games gamespage' },
+    h('div', { className: 'gameshead' }, h('h2', {}, 'Games'), h('p', {}, 'Practise with real exam skills while you play. Pick a game.')),
+    h('div', { className: 'gamegrid three' }, GAMES.map(g => h('a', { className: 'gamecard ' + g.id, href: g.href },
+      h('div', { className: 'gameart' }, gameArt(g.id), h('span', { className: 'gameskill' }, g.skill)),
+      h('div', { className: 'gamebody' }, h('b', {}, g.name), h('p', {}, g.about), h('p', { className: 'gamehow' }, g.how),
+        h('div', { className: 'gamefoot' }, g.best() ? h('span', { className: 'gstars' }, g.best()) : h('span', { className: 'gstars none' }, 'Not played yet'), h('span', { className: 'btn primary' }, 'Play'))))))));
+}
 
 </script>
 <script>setTheme(document.documentElement.dataset.theme)</script>
